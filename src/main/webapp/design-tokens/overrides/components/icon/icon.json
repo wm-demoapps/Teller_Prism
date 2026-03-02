@@ -1,0 +1,185 @@
+{
+  "icon" : {
+    "appearances" : {
+      "increase" : {
+        "mapping" : {
+          "color" : {
+            "value" : "{color.on-success.container.@.value}"
+          },
+          "font-size" : {
+            "value" : "{icon.size.xs.value}"
+          },
+          "min-width" : {
+            "value" : "{icon.size.xs.value}"
+          },
+          "width" : {
+            "value" : "{icon.size.xs.value}"
+          },
+          "height" : {
+            "value" : "{icon.size.xs.value}"
+          },
+          "gap" : {
+            "value" : "{space.1.value}"
+          }
+        }
+      },
+      "decrease" : {
+        "mapping" : {
+          "color" : {
+            "value" : "{color.error.@.value}"
+          },
+          "font-size" : {
+            "value" : "{icon.size.xs.value}"
+          },
+          "min-width" : {
+            "value" : "{icon.size.xs.value}"
+          },
+          "width" : {
+            "value" : "{icon.size.xs.value}"
+          },
+          "height" : {
+            "value" : "{icon.size.xs.value}"
+          },
+          "gap" : {
+            "value" : "{space.1.value}"
+          }
+        }
+      },
+      "rowaction" : {
+        "mapping" : {
+          "color" : {
+            "value" : "{color.on-background.@.value}"
+          },
+          "font-size" : {
+            "value" : "{icon.size.sm.value}"
+          },
+          "min-width" : {
+            "value" : "{icon.size.sm.value}"
+          },
+          "width" : {
+            "value" : "{icon.size.sm.value}"
+          },
+          "height" : {
+            "value" : "{icon.size.sm.value}"
+          },
+          "gap" : {
+            "value" : "{space.1.value}"
+          }
+        }
+      },
+      "sm-mutedcolor" : {
+        "mapping" : {
+          "color" : {
+            "value" : "{color.primary.fixed.@.value}"
+          },
+          "font-size" : {
+            "value" : "{icon.size.sm.value}"
+          },
+          "min-width" : {
+            "value" : "{icon.size.@.value}"
+          },
+          "width" : {
+            "value" : "{icon.size.@.value}"
+          },
+          "height" : {
+            "value" : "{icon.size.@.value}"
+          },
+          "gap" : {
+            "value" : "{space.1.value}"
+          }
+        }
+      },
+      "sm-muted" : {
+        "mapping" : {
+          "color" : {
+            "value" : "{color.surface.container.lowest.@.value}"
+          },
+          "font-size" : {
+            "value" : "{icon.size.sm.value}"
+          },
+          "min-width" : {
+            "value" : "{icon.size.sm.value}"
+          },
+          "width" : {
+            "value" : "{icon.size.sm.value}"
+          },
+          "height" : {
+            "value" : "{icon.size.sm.value}"
+          },
+          "gap" : {
+            "value" : "{space.1.value}"
+          }
+        }
+      },
+      "bank" : {
+        "mapping" : {
+          "color" : {
+            "value" : "{color.surface.tint.@.value}"
+          },
+          "font-size" : {
+            "value" : "{icon.size.2x.value}"
+          },
+          "min-width" : {
+            "value" : "{icon.size.2x.value}"
+          },
+          "width" : {
+            "value" : "{icon.size.2x.value}"
+          },
+          "height" : {
+            "value" : "{icon.size.2x.value}"
+          },
+          "gap" : {
+            "value" : "{space.1.value}"
+          }
+        }
+      },
+      "xs-secondary" : {
+        "mapping" : {
+          "color" : {
+            "value" : "{color.secondary.@.value}"
+          },
+          "font-size" : {
+            "value" : "{icon.size.xs.value}"
+          },
+          "min-width" : {
+            "value" : "{icon.size.xs.value}"
+          },
+          "width" : {
+            "value" : "{icon.size.xs.value}"
+          },
+          "height" : {
+            "value" : "{icon.size.xs.value}"
+          },
+          "gap" : {
+            "value" : "{space.1.value}"
+          }
+        }
+      }
+    },
+    "meta" : {
+      "appearances" : {
+        "increase" : {
+          "source" : "user"
+        },
+        "decrease" : {
+          "source" : "user"
+        },
+        "rowaction" : {
+          "source" : "user"
+        },
+        "sm-mutedcolor" : {
+          "source" : "user"
+        },
+        "sm-muted" : {
+          "source" : "user"
+        },
+        "bank" : {
+          "source" : "user"
+        },
+        "xs-secondary" : {
+          "source" : "user"
+        }
+      }
+    }
+  }
+}

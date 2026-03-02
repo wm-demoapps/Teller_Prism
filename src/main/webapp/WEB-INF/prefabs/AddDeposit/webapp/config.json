@@ -1,0 +1,54 @@
+{
+  "displayName" : "addDeposit",
+  "group" : "",
+  "iconUrl" : "/resources/images/imagelists/prefab-icon.png",
+  "resources" : {
+    "styles" : [ "/pages/Main/Main.css" ],
+    "scripts" : [ ]
+  },
+  "properties" : {
+    "updateaccountid" : {
+      "type" : "string",
+      "displayName" : "Update AccountId",
+      "description" : "Prefab variable to store the account ID to be updated",
+      "bindable" : "out-bound",
+      "widget" : "string",
+      "show" : false,
+      "showAt" : "",
+      "disabled" : true
+    },
+    "landingpage" : {
+      "type" : "string",
+      "displayName" : "Landing page",
+      "description" : "Landing page on success",
+      "bindable" : "in-bound",
+      "value" : "CustomerSearch",
+      "widget" : "string",
+      "show" : true,
+      "showAt" : "",
+      "disabled" : false
+    },
+    "allowmanagerupdate" : {
+      "type" : "boolean",
+      "displayName" : "Allow manager update",
+      "description" : "Allow admin to update manager of a customer?",
+      "bindable" : "in-bound",
+      "value" : true,
+      "widget" : "checkbox",
+      "show" : true,
+      "showAt" : "",
+      "disabled" : false
+    },
+    "accountnumberinput" : {
+      "type" : "string",
+      "displayName" : "Account number input",
+      "description" : "Account number that needs a new deposit account",
+      "bindable" : "in-bound",
+      "widget" : "string",
+      "show" : true,
+      "disabled" : false
+    }
+  },
+  "methods" : { },
+  "events" : { }
+}

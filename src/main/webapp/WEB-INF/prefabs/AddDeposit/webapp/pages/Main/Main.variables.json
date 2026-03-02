@@ -1,0 +1,274 @@
+{
+  "depositSuccessToaster" : {
+    "_id" : "wm-depositSuccessToaster-wm.NotificationVariable-1730108627473",
+    "name" : "depositSuccessToaster",
+    "owner" : "Page",
+    "category" : "wm.NotificationVariable",
+    "dataBinding" : [ {
+      "target" : "content",
+      "value" : "inline",
+      "type" : "string"
+    }, {
+      "target" : "text",
+      "value" : "Deposit details are saved successfully",
+      "type" : "string"
+    }, {
+      "target" : "duration",
+      "value" : "2000",
+      "type" : "number"
+    }, {
+      "target" : "class",
+      "value" : "Success",
+      "type" : "string"
+    }, {
+      "target" : "toasterPosition",
+      "value" : "bottom right",
+      "type" : "string"
+    } ],
+    "operation" : "toast"
+  },
+  "stvAccountType" : {
+    "_id" : "wm-stvAccountStatus-wm.Variable-1730095332281",
+    "name" : "stvAccountType",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "key" : "Single"
+    }, {
+      "key" : "Joint"
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvAccountUpdate" : {
+    "_id" : "wm-stvAccountUpdate-wm.Variable-1729838477691",
+    "name" : "stvAccountUpdate",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : {
+      "accountNumber" : 1000010010,
+      "firstName" : "Daniel",
+      "lastName" : "Vettorio",
+      "status" : "active",
+      "type" : "Joint",
+      "activatedFrom" : "2020-01-01",
+      "activateTo" : "2050-01-01",
+      "customerId" : "ID-5233",
+      "branchId" : 10,
+      "managerId" : "MG-1228",
+      "createdAt" : "2024-10-21T11:08:56",
+      "updatedAt" : "2024-10-25T16:56:15"
+    },
+    "type" : "entry",
+    "isList" : false,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvAddDepositObject" : {
+    "_id" : "wm-stvAddDepositObject-wm.Variable-1729761239562",
+    "name" : "stvAddDepositObject",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "termDeposit" : null,
+      "maturityAmount" : null,
+      "depositedAt" : "",
+      "maturedAt" : "",
+      "accountNumber" : null,
+      "status" : "",
+      "rateOfInterest" : null,
+      "createdAt" : "",
+      "updatedAt" : ""
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "supportedLocale" : {
+    "_id" : "wm-wm.Variable1402640443182",
+    "name" : "supportedLocale",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataSet" : {
+      "en" : "English"
+    },
+    "type" : "string",
+    "isList" : false,
+    "saveInPhonegap" : false
+  },
+  "svcreateNewDepositAccount" : {
+    "_id" : "wm-svcreateNewDepositAccount-wm.CrudVariable-1730109383716",
+    "name" : "svcreateNewDepositAccount",
+    "owner" : "Page",
+    "category" : "wm.CrudVariable",
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.DepositAccount",
+    "service" : "createDepositAccount",
+    "operation" : "DepositAccount",
+    "operationId" : "DepositAccount",
+    "crudOperationId" : "createDepositAccount.DepositAccountController",
+    "operationType" : "list",
+    "serviceType" : "OpenAPIService",
+    "dataSet" : [ ],
+    "isList" : true,
+    "maxResults" : 20,
+    "onSuccess" : "svcreateNewDepositAccountonSuccess(variable, data, options)",
+    "startUpdate" : false,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "DepositAccount",
+    "dataBinding" : {
+      "create" : [ {
+        "isList" : false,
+        "target" : "DepositAccount",
+        "value" : "bind:Widgets.stvAddDepositObjectForm1.dataoutput",
+        "type" : "com.wavemaker.adddeposit.createDepositAccount.DepositAccount"
+      } ]
+    }
+  },
+  "svEditAccountDetails" : {
+    "_id" : "wm-svEditAccountDetails-wm.ServiceVariable-1730105041818",
+    "name" : "svEditAccountDetails",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "isList" : false,
+      "target" : "Account",
+      "value" : "bind:Widgets.stvAccountUpdateForm1.dataoutput",
+      "type" : "com.wavemaker.adddeposit.createDepositAccount.Account"
+    }, {
+      "target" : "id",
+      "value" : "bind:updateaccountid",
+      "type" : "integer"
+    } ],
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.Account",
+    "service" : "createDepositAccount",
+    "operation" : "createDepositAccount_AccountController_editAccount",
+    "operationId" : "createDepositAccount_AccountController_editAccount",
+    "operationType" : "update",
+    "serviceType" : "OpenAPIService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onSuccess" : "svEditAccountDetailsonSuccess(variable, data, options)",
+    "startUpdate" : false,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "Account"
+  },
+  "svGetAccountByNumber" : {
+    "_id" : "wm-svGetAccountByNumber-wm.ServiceVariable-1730099688488",
+    "name" : "svGetAccountByNumber",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "target" : "accountNumber",
+      "value" : "bind:Widgets.stvAccountUpdateForm1.formWidgets.accountNumber.datavalue",
+      "type" : "integer"
+    } ],
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.Account",
+    "service" : "createDepositAccount",
+    "operation" : "createDepositAccount_AccountController_getByAccountNumber",
+    "operationId" : "createDepositAccount_AccountController_getByAccountNumber",
+    "serviceType" : "OpenAPIService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onSuccess" : "svGetAccountByNumberonSuccess(variable, data, options)",
+    "startUpdate" : false,
+    "autoUpdate" : true,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "Account"
+  },
+  "svGetAccountNumbers" : {
+    "_id" : "wm-svGetAccountNumbers-wm.CrudVariable-1730095771640",
+    "name" : "svGetAccountNumbers",
+    "owner" : "Page",
+    "category" : "wm.CrudVariable",
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.Account",
+    "service" : "createDepositAccount",
+    "operation" : "Account",
+    "operationId" : "Account",
+    "crudOperationId" : "createDepositAccount.AccountController",
+    "operationType" : "list",
+    "serviceType" : "OpenAPIService",
+    "dataSet" : [ ],
+    "isList" : true,
+    "maxResults" : 20,
+    "onSuccess" : "svGetAccountNumbersonSuccess(variable, data, options)",
+    "startUpdate" : true,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "Account",
+    "dataBinding" : { }
+  },
+  "svGetBranchDetails" : {
+    "_id" : "wm-svGetBranchDetails-wm.CrudVariable-1730098283506",
+    "name" : "svGetBranchDetails",
+    "owner" : "Page",
+    "category" : "wm.CrudVariable",
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.Branch",
+    "service" : "createDepositAccount",
+    "operation" : "Branch",
+    "operationId" : "Branch",
+    "crudOperationId" : "createDepositAccount.BranchController",
+    "operationType" : "list",
+    "serviceType" : "OpenAPIService",
+    "dataSet" : [ ],
+    "isList" : true,
+    "maxResults" : 20,
+    "startUpdate" : true,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "Branch",
+    "dataBinding" : { }
+  },
+  "svGetManagerDetails" : {
+    "_id" : "wm-svGetManagerDetails-wm.CrudVariable-1730098314207",
+    "name" : "svGetManagerDetails",
+    "owner" : "Page",
+    "category" : "wm.CrudVariable",
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.Manager",
+    "service" : "createDepositAccount",
+    "operation" : "Manager",
+    "operationId" : "Manager",
+    "crudOperationId" : "createDepositAccount.ManagerController",
+    "operationType" : "list",
+    "serviceType" : "OpenAPIService",
+    "dataSet" : [ ],
+    "isList" : true,
+    "maxResults" : 20,
+    "startUpdate" : true,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "Manager",
+    "dataBinding" : { }
+  },
+  "timerAction1" : {
+    "_id" : "wm-timerAction1-wm.TimerVariable-1730108687553",
+    "name" : "timerAction1",
+    "owner" : "Page",
+    "category" : "wm.TimerVariable",
+    "startUpdate" : false,
+    "repeating" : false,
+    "delay" : 3000,
+    "onTimerFire" : "timerAction1onTimerFire(variable, data, options)"
+  }
+}

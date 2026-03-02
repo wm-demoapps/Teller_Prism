@@ -1,0 +1,325 @@
+{
+  "stvAccountTransactionHistory" : {
+    "_id" : "wm-stvAccountTransactionHistory-wm.Variable-1765274815275",
+    "name" : "stvAccountTransactionHistory",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "accountNumber" : "",
+      "amount" : "",
+      "status" : "",
+      "totalAmount" : "",
+      "transactedAt" : "",
+      "transactionType" : "",
+      "formattedTransactedAt" : ""
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvChartRange" : {
+    "_id" : "wm-stvCharts-wm.Variable-1762433737214",
+    "name" : "stvChartRange",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "name" : "3 Months",
+      "dataValue" : "3M"
+    }, {
+      "name" : "6 Months",
+      "dataValue" : "6M"
+    }, {
+      "name" : "1 Year",
+      "dataValue" : "12M"
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvCustomerViewDetails" : {
+    "_id" : "wm-stvCustomerViewDetails-wm.Variable-1762431074541",
+    "name" : "stvCustomerViewDetails",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "name" : "Term Deposit",
+      "type" : "Single",
+      "termDeposit" : "$25,000",
+      "maturityAmount" : "$48,000",
+      "currentValue" : "$26,117.01",
+      "maturityDate" : "10/10/2027",
+      "timeToMaturity" : "3Y 4M 13D",
+      "image" : "images/term_deposit1.png",
+      "accountNumber" : "1000010001-31"
+    }, {
+      "name" : "Term Deposit",
+      "type" : "Joint",
+      "termDeposit" : "$30,000",
+      "maturityAmount" : "$55,500",
+      "currentValue" : "$32,430.25",
+      "maturityDate" : "03/15/2028",
+      "timeToMaturity" : "2Y 10M 20D",
+      "image" : "images/term_deposit2.png",
+      "accountNumber" : "1000010001-32"
+    }, {
+      "name" : "Fixed Deposit",
+      "type" : "Single",
+      "termDeposit" : "$20,000",
+      "maturityAmount" : "$36,000",
+      "currentValue" : "$22,580.40",
+      "maturityDate" : "07/22/2026",
+      "timeToMaturity" : "1Y 8M 5D",
+      "image" : "images/fixed_depositA.png",
+      "accountNumber" : "1000010001-33"
+    }, {
+      "name" : "Investment Plan",
+      "type" : "Joint",
+      "termDeposit" : "$40,000",
+      "maturityAmount" : "$72,000",
+      "currentValue" : "$44,230.80",
+      "maturityDate" : "01/05/2029",
+      "timeToMaturity" : "4Y 2M 9D",
+      "image" : "images/investment_planB.png",
+      "accountNumber" : "1000010001-34"
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvSelectedAccountDetails" : {
+    "_id" : "wm-stvSelectedAccountDetails-wm.Variable-1765274949262",
+    "name" : "stvSelectedAccountDetails",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "accountId" : 0,
+      "accountNumber" : 0,
+      "accountStatus" : "string",
+      "accountType" : "string",
+      "activatedFrom" : "string",
+      "activateTo" : "string",
+      "accountBranchName" : "string",
+      "accountBranchCode" : "string",
+      "accountBranchAddress" : {
+        "id" : 0,
+        "address1" : "string",
+        "address2" : "string",
+        "city" : "string",
+        "state" : "string",
+        "pin" : "string",
+        "createdAt" : {
+          "date" : {
+            "year" : 0,
+            "month" : 0,
+            "day" : 0
+          },
+          "time" : {
+            "hour" : "string",
+            "minute" : "string",
+            "second" : "string",
+            "nano" : 0
+          }
+        },
+        "updatedAt" : {
+          "date" : {
+            "year" : 0,
+            "month" : 0,
+            "day" : 0
+          },
+          "time" : {
+            "hour" : "string",
+            "minute" : "string",
+            "second" : "string",
+            "nano" : 0
+          }
+        }
+      },
+      "customerId" : "string",
+      "firstName" : "string",
+      "lastName" : "string",
+      "phone" : "string",
+      "email" : "string",
+      "residentStatus" : "string",
+      "timeZone" : "string",
+      "idProof" : "string",
+      "customerAddress" : {
+        "id" : 0,
+        "address1" : "string",
+        "address2" : "string",
+        "city" : "string",
+        "state" : "string",
+        "pin" : "string",
+        "createdAt" : {
+          "date" : {
+            "year" : 0,
+            "month" : 0,
+            "day" : 0
+          },
+          "time" : {
+            "hour" : "string",
+            "minute" : "string",
+            "second" : "string",
+            "nano" : 0
+          }
+        },
+        "updatedAt" : {
+          "date" : {
+            "year" : 0,
+            "month" : 0,
+            "day" : 0
+          },
+          "time" : {
+            "hour" : "string",
+            "minute" : "string",
+            "second" : "string",
+            "nano" : 0
+          }
+        }
+      },
+      "managerId" : "string",
+      "managerName" : "string",
+      "managerBranchAddress" : {
+        "id" : 0,
+        "address1" : "string",
+        "address2" : "string",
+        "city" : "string",
+        "state" : "string",
+        "pin" : "string",
+        "createdAt" : {
+          "date" : {
+            "year" : 0,
+            "month" : 0,
+            "day" : 0
+          },
+          "time" : {
+            "hour" : "string",
+            "minute" : "string",
+            "second" : "string",
+            "nano" : 0
+          }
+        },
+        "updatedAt" : {
+          "date" : {
+            "year" : 0,
+            "month" : 0,
+            "day" : 0
+          },
+          "time" : {
+            "hour" : "string",
+            "minute" : "string",
+            "second" : "string",
+            "nano" : 0
+          }
+        }
+      },
+      "noOfDepositAccounts" : 0,
+      "depositAccountStatus" : {
+        "additionalProp1" : 0,
+        "additionalProp2" : 0,
+        "additionalProp3" : 0
+      },
+      "currentBalance" : 0
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "svDepositAccounts" : {
+    "_id" : "wm-GetDepositAccountsDepositAccountController-wm.CrudVariable-1765192710067",
+    "name" : "svDepositAccounts",
+    "owner" : "Page",
+    "category" : "wm.CrudVariable",
+    "type" : "com.wavemaker.teller_aira_prism.teller_db.DepositAccount",
+    "service" : "teller_db",
+    "operation" : "DepositAccount",
+    "operationId" : "DepositAccount",
+    "crudOperationId" : "teller_db.DepositAccountController",
+    "operationType" : "list",
+    "serviceType" : "OpenAPIService",
+    "dataSet" : [ ],
+    "isList" : true,
+    "maxResults" : 20,
+    "onSuccess" : "svDepositAccountsonSuccess(variable, data, options)",
+    "startUpdate" : true,
+    "autoUpdate" : true,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "DepositAccount",
+    "dataBinding" : {
+      "list" : [ {
+        "target" : "sort",
+        "value" : "id desc",
+        "type" : "string"
+      } ]
+    }
+  },
+  "svgetByAccountNumber" : {
+    "_id" : "wm-svgetByAccountNumber-wm.CrudVariable-1771934442895",
+    "name" : "svgetByAccountNumber",
+    "owner" : "Page",
+    "category" : "wm.CrudVariable",
+    "type" : "com.wavemaker.teller_aira_prism.teller_db.Account",
+    "service" : "teller_db",
+    "operation" : "Account",
+    "operationId" : "Account",
+    "crudOperationId" : "teller_db.AccountController",
+    "operationType" : "list",
+    "serviceType" : "OpenAPIService",
+    "dataSet" : [ ],
+    "isList" : true,
+    "maxResults" : 20,
+    "onSuccess" : "svgetByAccountNumberonSuccess(variable, data, options)",
+    "startUpdate" : false,
+    "autoUpdate" : true,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "Account",
+    "dataBinding" : {
+      "list" : [ {
+        "target" : "q",
+        "value" : "bind:'accountNumber='+pageParams.accNumber",
+        "type" : "string"
+      } ]
+    }
+  },
+  "svTransactionHistoryPage" : {
+    "_id" : "wm-svTransactionHistoryPage-wm.CrudVariable-1765274293050",
+    "name" : "svTransactionHistoryPage",
+    "owner" : "Page",
+    "category" : "wm.CrudVariable",
+    "type" : "com.wavemaker.teller_aira_prism.teller_db.TransactionHistory",
+    "service" : "teller_db",
+    "operation" : "TransactionHistory",
+    "operationId" : "TransactionHistory",
+    "crudOperationId" : "teller_db.TransactionHistoryController",
+    "operationType" : "list",
+    "serviceType" : "OpenAPIService",
+    "dataSet" : [ ],
+    "isList" : true,
+    "maxResults" : 20,
+    "onSuccess" : "svTransactionHistoryPageonSuccess(variable, data, options)",
+    "startUpdate" : true,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "TransactionHistory",
+    "dataBinding" : {
+      "list" : [ {
+        "target" : "size",
+        "value" : "500",
+        "type" : "integer"
+      } ]
+    }
+  }
+}

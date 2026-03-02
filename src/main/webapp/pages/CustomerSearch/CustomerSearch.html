@@ -1,0 +1,261 @@
+<wm-page name="page" pagetitle="Customer Search">
+    <wm-left-panel columnwidth="2" content="leftnav" name="leftpanel" class="app-left-panel" navheight="full"
+        navtype="rail"></wm-left-panel>
+    <!-- <wm-container direction="row" alignment="top-left" gap="4" width="fill" name="containerTop"
+        class="app-container-default" variant="default">
+<wm-container direction="row" alignment="middle-center" gap="4" width="335px" name="container49"
+            class="app-container-default" variant="default" padding="unset 24px" height="fill">
+<wm-container direction="row" alignment="middle-center" gap="4" width="fill" name="container51"
+                class="app-container-default" variant="default">
+<wm-picture resizemode="cover" name="picture1" class="img-rounded" variant="default:rounded"
+                    width="36px" height="36px" picturesource="./resources/images/imagelists/assets/img.png"></wm-picture>
+<wm-container direction="column" alignment="top-left" gap="4" width="fill" name="container52"
+                    class="app-container-default" variant="default" wrap="false">
+<wm-label padding="unset" class="p h5 bold" type="p" name="label44" variant="default:p"
+                        caption="Rodney Neymer"></wm-label>
+<wm-label padding="unset" class="p h6" type="p" name="label43_1" variant="default:p"
+                        caption="1112229991"></wm-label></wm-container></wm-container>
+<wm-container direction="row" alignment="middle-right" gap="4" width="hug" name="container50"
+                class="app-container-default" variant="default" padding="5px">
+<wm-picture resizemode="cover" name="picture2" class="img-rounded" variant="default:rounded"
+                    picturesource="https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile/MenuIcon.svg"
+                    on-click="Actions.goToPage_addDepositAccount.invoke()"></wm-picture></wm-container></wm-container>
+<wm-container direction="row" alignment="top-left" gap="4" width="fill" name="container48"
+            class="app-container-default" variant="default"></wm-container></wm-container> -->
+    <wm-content name="content">
+        <wm-header content="header" name="header1_1">
+            <wm-param name="isCustomersSerch" value="true" type="boolean"></wm-param>
+        </wm-header>
+        <wm-page-content columnwidth="11" name="pagecontent">
+            <wm-container direction="row" alignment="top-left" gap="4" width="fill" name="container1"
+                class="app-container-default" variant="default">
+                <wm-container direction="column" alignment="top-left" gap="4" width="fill" name="container2"
+                    class="container-main" variant="main" wrap="false" padding="12px 20px 20px 20px">
+                    <wm-label padding="unset" class="h3 bold" type="p" name="label1" variant="default:h3"
+                        caption="Customers" show="false"></wm-label>
+                    <wm-container direction="row" alignment="top-left" gap="4" width="fill" name="container7"
+                        class="app-container-default" variant="default">
+                        <wm-accordion type="static" statehandler="URL" name="accordion1"
+                            class="accordion-customer panel" variant="customer">
+                            <wm-accordionpane name="accordionpane1" class="panel-customerSearch"
+                                variant="customerSearch" title="Search" badgetype="success">
+                                <wm-container direction="column" alignment="middle-center" gap="4" width="fill"
+                                    name="container4" class="app-container-default" variant="default" wrap="false">
+                                    <wm-container direction="row" alignment="top-left" gap="4" width="fill"
+                                        name="container8" class="app-container-default" variant="default">
+                                        <wm-container direction="row" alignment="top-left" gap="4" width="fill"
+                                            name="container5" class="app-container-default" variant="default">
+                                        </wm-container>
+                                        <wm-container direction="row" alignment="bottom-right" gap="4" width="fill"
+                                            name="container10" class="container-search" variant="search">
+                                            <wm-label padding="unset" class="p" type="p" name="label2"
+                                                variant="default:p"
+                                                caption="Define your search criteria to see the results" show="false">
+                                            </wm-label>
+                                            <wm-label padding="unset" class="label-result" type="p" name="label3"
+                                                variant="result"
+                                                caption="bind:Variables.stvAccountDetails.dataSet.length+&quot; results&quot;">
+                                            </wm-label>
+                                        </wm-container>
+                                    </wm-container>
+                                    <wm-container direction="row" alignment="top-left" gap="4" width="fill"
+                                        name="container7_1" class="app-container-default" variant="default">
+                                        <wm-container direction="column" alignment="top-left" gap="4" width="fill"
+                                            name="container8_1" wrap="false" class="app-container-default"
+                                            variant="default">
+                                            <wm-form errormessage="" captionposition="top" title=""
+                                                enctype="application/x-www-form-urlencoded" method="post"
+                                                dataset="bind:Variables.svGetAccountDetail.dataSet" captionalign="left"
+                                                name="getDetailsForm4" class="panel-customersform" postmessage="">
+                                                <wm-layoutgrid columns="3" name="layoutgrid5">
+                                                    <wm-gridrow name="gridrow22">
+                                                        <wm-gridcolumn columnwidth="3" name="gridcolumn30">
+                                                            <wm-form-field name="CustomerSearchDTO_firstName"
+                                                                displayname="Customer First Name" show="true"
+                                                                placeholder="Enter customer first name" type="string"
+                                                                key="CustomerSearchDTO.firstName" widget="text"
+                                                                inputtype="text" readonly="false"
+                                                                class="form-repdetailsform" variant="repdetailsform">
+                                                            </wm-form-field>
+                                                        </wm-gridcolumn>
+                                                        <wm-gridcolumn columnwidth="3" name="gridcolumn31">
+                                                            <wm-form-field name="CustomerSearchDTO_lastName"
+                                                                displayname="Customer Last Name" show="true"
+                                                                placeholder="CustomerSearchDTO_lastName" type="string"
+                                                                key="CustomerSearchDTO.lastName" widget="text"
+                                                                inputtype="text" readonly="false"
+                                                                class="form-repdetailsform" variant="repdetailsform">
+                                                            </wm-form-field>
+                                                        </wm-gridcolumn>
+                                                        <wm-gridcolumn columnwidth="3" name="gridcolumn32">
+                                                            <wm-form-field name="CustomerSearchDTO_branchId"
+                                                                displayname="Branch" show="true" placeholder="All"
+                                                                type="integer" key="CustomerSearchDTO.branchId"
+                                                                widget="select" readonly="false"
+                                                                class="form-repdetailsform" variant="repdetailsform"
+                                                                dataset="bind:Variables.svGetBranchDetails.dataSet"
+                                                                datafield="name" displayfield="name"></wm-form-field>
+                                                        </wm-gridcolumn>
+                                                        <wm-gridcolumn columnwidth="3" name="gridcolumn37">
+                                                            <wm-form-field name="CustomerSearchDTO_type"
+                                                                displayname="Account Type" show="true" placeholder="All"
+                                                                type="string" key="CustomerSearchDTO.type"
+                                                                widget="select" readonly="false"
+                                                                class="form-repdetailsform" variant="repdetailsform"
+                                                                dataset="bind:Variables.svAccountDetails.dataSet"
+                                                                datafield="type" displayfield="type"></wm-form-field>
+                                                        </wm-gridcolumn>
+                                                    </wm-gridrow>
+                                                    <wm-gridrow name="gridrow23">
+                                                        <wm-gridcolumn columnwidth="3" name="gridcolumn33">
+                                                            <wm-form-field name="CustomerSearchDTO_activatedFrom"
+                                                                displayname="Acc. Activation From" show="true"
+                                                                placeholder="Select year" type="string"
+                                                                key="CustomerSearchDTO.activatedFrom" widget="select"
+                                                                readonly="false" class="form-repdetailsform"
+                                                                variant="repdetailsform"
+                                                                dataset="bind:Variables.svAccountDetails.dataSet"
+                                                                datafield="activatedFrom" displayfield="activatedFrom"
+                                                                displayexpression="bind:$[activatedFrom].split('-')[0]"
+                                                                orderby="activatedFrom:desc"></wm-form-field>
+                                                        </wm-gridcolumn>
+                                                        <wm-gridcolumn columnwidth="3" name="gridcolumn34">
+                                                            <wm-form-field name="CustomerSearchDTO_activateTo"
+                                                                displayname="Acc. Activation To" show="true"
+                                                                placeholder="Select year" type="string"
+                                                                key="CustomerSearchDTO.activateTo" widget="select"
+                                                                readonly="false" class="form-repdetailsform"
+                                                                variant="repdetailsform"
+                                                                dataset="bind:Variables.svAccountDetails.dataSet"
+                                                                datafield="activateTo" displayfield="activateTo"
+                                                                displayexpression="bind:$[activateTo].split('-')[0]"
+                                                                orderby="activateTo:desc"></wm-form-field>
+                                                        </wm-gridcolumn>
+                                                        <wm-gridcolumn columnwidth="3" name="gridcolumn35">
+                                                            <wm-form-field name="CustomerSearchDTO_status"
+                                                                displayname="Status" show="false"
+                                                                placeholder="Enter text" type="string"
+                                                                key="CustomerSearchDTO.status" widget="text"
+                                                                inputtype="text" readonly="false"
+                                                                class="form-repdetailsform" variant="repdetailsform">
+                                                            </wm-form-field>
+                                                        </wm-gridcolumn>
+                                                    </wm-gridrow>
+                                                </wm-layoutgrid>
+                                                <wm-form-action key="reset" name="reset" display-name="Clear"
+                                                    show="true" class="btn-filled btn-default" iconclass=""
+                                                    title="Reset" action="getDetailsForm4_resetAction($event)"
+                                                    disabled="false" widget-type="button" type="reset"
+                                                    update-mode="true"></wm-form-action>
+                                                <wm-form-action key="save" name="save" display-name="Search" show="true"
+                                                    class="btn-filled btn-primary" iconclass="" title="Save"
+                                                    action="getDetailsForm4_saveAction($event)" disabled="false"
+                                                    widget-type="button" type="button" update-mode="true">
+                                                </wm-form-action>
+                                            </wm-form>
+                                        </wm-container>
+                                    </wm-container>
+                                </wm-container>
+                            </wm-accordionpane>
+                        </wm-accordion>
+                    </wm-container>
+                    <wm-container direction="row" alignment="top-left" gap="4" width="fill" name="container9_1"
+                        class="container-bg-white" variant="bg-white">
+                        <wm-table editmode="inline" statehandler="URL" name="stvAccountDetailsTable1" title=""
+                            dataset="bind:Variables.stvAccountDetails.dataSet" navigation="Basic" variant="customer"
+                            formposition="top" navigationalign="center"
+                            on-rowselect="stvAccountDetailsTable1Rowselect($event, widget, row);Actions.goToPage_customerDetails.invoke()"
+                            nodatamessage="No accounts found." class="data-table-customer" enablesort="false">
+                            <wm-table-column binding="firstName" caption="Name" widget-type="label" width="13%"
+                                edit-widget-type="text" show="true" type="string" showineditmode="true"
+                                readonly="false">
+                                <wm-container direction="row" alignment="top-left" gap="8" width="fill"
+                                    name="container10" class="app-container-default" variant="default">
+                                    <wm-label caption="bind:row.getProperty('firstName')" class="p bold"
+                                        conditionalclass="" conditionalstyle=""></wm-label>
+                                    <br>
+                                </wm-container>
+                                <wm-anchor caption="bind:row.getProperty('customerId')" class="bold" name="customerID"
+                                    variant="standard"></wm-anchor>
+                            </wm-table-column>
+                            <wm-table-column binding="phone" caption="Contact" widget-type="label" width="20%"
+                                edit-widget-type="text" show="true" type="string" showineditmode="true"
+                                readonly="false">
+                                <wm-container direction="row" alignment="top-left" gap="8" width="fill"
+                                    name="container10" class="app-container-default" variant="default">
+                                    <wm-label caption="bind:row.getProperty('phone')" class="p bold" conditionalclass=""
+                                        conditionalstyle=""></wm-label>
+                                </wm-container>
+                                <wm-label caption="bind:row.getProperty('email')" class="text-muted" conditionalclass=""
+                                    conditionalstyle=""></wm-label>
+                            </wm-table-column>
+                            <wm-table-column binding="currentBalance" caption="Balance" widget-type="label" width="13%"
+                                edit-widget-type="text" show="true" type="string" showineditmode="true"
+                                readonly="false">
+                                <wm-container direction="row" alignment="top-left" gap="8" width="fill"
+                                    name="container9" class="app-container-default" variant="default">
+                                    <wm-label caption="bind:row.getProperty('currentBalance')| toCurrency: '$': '2'"
+                                        class="p bold" conditionalclass="" conditionalstyle=""></wm-label>
+                                    <wm-icon name="icon1" iconclass="teller fs-graph-increase icon-increase"
+                                        show="bind:row.getProperty('balanceMovement')== &quot;Increased&quot;">
+                                    </wm-icon>
+                                    <wm-icon name="icon2" iconclass="teller fs-graph-decrease icon-decrease"
+                                        show="bind:row.getProperty('balanceMovement')== &quot;Decreased&quot;">
+                                    </wm-icon>
+                                    <br>
+                                </wm-container>
+                                <wm-label caption="bind:row.getProperty('balanceMovement')" class="text-muted"
+                                    conditionalclass="" conditionalstyle=""></wm-label>
+                            </wm-table-column>
+                            <wm-table-column binding="accountBranchName" caption="Branch" widget-type="label"
+                                width="15%" edit-widget-type="text" show="true" type="string" showineditmode="true"
+                                readonly="false">
+                                <wm-container direction="row" alignment="top-left" gap="8" width="fill"
+                                    name="container10" class="app-container-default" variant="default">
+                                    <wm-label caption="bind:row.getProperty('accountBranchName').split(' Branch')[0]"
+                                        class="p bold" conditionalclass="" conditionalstyle=""></wm-label>
+                                    <br>
+                                </wm-container>
+                                <wm-label caption="bind:row.getProperty('accountBranchAddress.state')"
+                                    class="text-muted" conditionalclass="" conditionalstyle=""></wm-label>
+                            </wm-table-column>
+                            <wm-table-column binding="noOfDepositAccounts" caption="Deposit Accounts"
+                                widget-type="label" width="12%" textalignment="center" edit-widget-type="text"
+                                show="true" type="string" showineditmode="true" readonly="false">
+                                <wm-label caption="bind:row.getProperty('noOfDepositAccounts')" class="p bold"
+                                    conditionalclass="" conditionalstyle=""></wm-label>
+                            </wm-table-column>
+                            <wm-table-column binding="managerName" caption="Relationship Manager" widget-type="label"
+                                width="15%" edit-widget-type="text" show="true" type="string" showineditmode="true"
+                                readonly="false">
+                                <wm-container direction="row" alignment="top-left" gap="8" width="fill"
+                                    name="container10" class="app-container-default" variant="default">
+                                    <wm-label caption="bind:row.getProperty('managerName')" class="p bold"
+                                        conditionalclass="" conditionalstyle=""></wm-label>
+                                    <br>
+                                </wm-container>
+                                <wm-label caption="bind:row.getProperty('managerBranchAddress.state')"
+                                    class="text-muted" conditionalclass="" conditionalstyle=""></wm-label>
+                            </wm-table-column>
+                            <wm-table-column binding="accountStatus" caption="Account Status" widget-type="button"
+                                width="12%" edit-widget-type="text" show="true" type="string" showineditmode="true"
+                                readonly="false">
+                                <wm-button caption="bind:row.getProperty('accountStatus') || 'Button'" show="true"
+                                    class="btn-table-button" iconclass="" on-click="" conditionalclass=""
+                                    conditionalstyle=""></wm-button>
+                            </wm-table-column>
+                            <wm-table-column binding="rowOperations" caption="Actions" width="120px" searchable="false"
+                                show="true" type="custom" readonly="true" sortable="false" showineditmode="true">
+                            </wm-table-column>
+                            <wm-table-row-action key="customRow" display-name="" show="true" class="btn-tablerowbutton"
+                                iconclass="wi wi-plus" title="Add deposit"
+                                action="stvAccountDetailsTable1_customRowAction($event, row)" disabled="false"
+                                widget-type="button"></wm-table-row-action>
+                        </wm-table>
+                    </wm-container>
+                </wm-container>
+            </wm-container>
+        </wm-page-content>
+        <!-- <wm-footer content="footer" name="footer"></wm-footer> -->
+    </wm-content>
+</wm-page>

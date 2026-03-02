@@ -1,0 +1,42 @@
+{
+  "switch" : {
+    "mapping" : {
+      "btn" : {
+        "border" : {
+          "width" : {
+            "value" : "{border.width.0.value}"
+          }
+        },
+        "height" : {
+          "@" : {
+            "value" : "32px"
+          }
+        },
+        "color" : {
+          "@" : {
+            "value" : "{color.on-surface.variant.@.value}"
+          }
+        },
+        "radius" : {
+          "value" : "{radius.xs.value}"
+        }
+      },
+      "states" : {
+        "selected" : {
+          "btn" : {
+            "background" : {
+              "@" : {
+                "value" : "{color.secondary.@.value}"
+              }
+            },
+            "color" : {
+              "@" : {
+                "value" : "{color.on-secondary.@.value}"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

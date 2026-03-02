@@ -1,0 +1,3552 @@
+{
+  "createDepositAccount_ManagerController_patchManager" : {
+    "id" : "createDepositAccount_ManagerController_patchManager",
+    "crudOperationId" : "createDepositAccount.ManagerController",
+    "service" : "createDepositAccount",
+    "controller" : "ManagerController",
+    "operationType" : null,
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.Manager",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_ManagerController_patchManager",
+      "methodType" : "patch",
+      "relativePath" : "/createDepositAccount/teller_db/Manager/{id}",
+      "directPath" : null,
+      "httpMethod" : "patch",
+      "parameters" : [ {
+        "name" : "id",
+        "parameterType" : "path",
+        "required" : true,
+        "type" : "java.lang.Integer",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "Manager",
+        "parameterType" : "body",
+        "required" : true,
+        "type" : "com.wavemaker.tellerservices.teller_db.Manager",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : {
+        "com.wavemaker.adddeposit.createDepositAccount.Manager" : [ {
+          "name" : "name",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "id",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.Integer",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "updatedAt",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "com.wavemaker.adddeposit.createDepositAccount.LocalDateTime",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "createdAt",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "com.wavemaker.adddeposit.createDepositAccount.LocalDateTime",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "branchId",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.Integer",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "managerId",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "branch",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "com.wavemaker.adddeposit.createDepositAccount.Branch",
+          "readOnly" : false,
+          "contentType" : null
+        } ]
+      },
+      "produces" : null,
+      "consumes" : null,
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_ManagerController_findManagers" : {
+    "id" : "createDepositAccount_ManagerController_findManagers",
+    "crudOperationId" : "createDepositAccount.ManagerController",
+    "service" : "createDepositAccount",
+    "controller" : "ManagerController",
+    "operationType" : "list",
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.Page",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_ManagerController_findManagers",
+      "methodType" : "get",
+      "relativePath" : "/createDepositAccount/teller_db/Manager",
+      "directPath" : null,
+      "httpMethod" : "get",
+      "parameters" : [ {
+        "name" : "q",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "java.lang.String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "page",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "size",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "sort",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : { },
+      "produces" : null,
+      "consumes" : null,
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_BranchController_searchBranchesByQueryFilters" : {
+    "id" : "createDepositAccount_BranchController_searchBranchesByQueryFilters",
+    "crudOperationId" : "createDepositAccount.BranchController",
+    "service" : "createDepositAccount",
+    "controller" : "BranchController",
+    "operationType" : null,
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.Page",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_BranchController_searchBranchesByQueryFilters",
+      "methodType" : "post",
+      "relativePath" : "/createDepositAccount/teller_db/Branch/search",
+      "directPath" : null,
+      "httpMethod" : "post",
+      "parameters" : [ {
+        "name" : "page",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "size",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "sort",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "QueryFilter",
+        "parameterType" : "body",
+        "required" : true,
+        "type" : "com.wavemaker.runtime.data.expression.QueryFilter",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : {
+        "com.wavemaker.adddeposit.createDepositAccount.QueryFilter" : [ {
+          "name" : "attributeType",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "attributeName",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "filterCondition",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "attributeValue",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "com.wavemaker.adddeposit.createDepositAccount.Object",
+          "readOnly" : false,
+          "contentType" : null
+        } ]
+      },
+      "produces" : null,
+      "consumes" : null,
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_ManagerController_filterManagers" : {
+    "id" : "createDepositAccount_ManagerController_filterManagers",
+    "crudOperationId" : "createDepositAccount.ManagerController",
+    "service" : "createDepositAccount",
+    "controller" : "ManagerController",
+    "operationType" : null,
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.Page",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_ManagerController_filterManagers",
+      "methodType" : "post",
+      "relativePath" : "/createDepositAccount/teller_db/Manager/filter",
+      "directPath" : null,
+      "httpMethod" : "post",
+      "parameters" : [ {
+        "name" : "q",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "java.lang.String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "page",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "size",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "sort",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : { },
+      "produces" : null,
+      "consumes" : [ "application/x-www-form-urlencoded" ],
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_BranchController_filterBranches" : {
+    "id" : "createDepositAccount_BranchController_filterBranches",
+    "crudOperationId" : "createDepositAccount.BranchController",
+    "service" : "createDepositAccount",
+    "controller" : "BranchController",
+    "operationType" : null,
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.Page",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_BranchController_filterBranches",
+      "methodType" : "post",
+      "relativePath" : "/createDepositAccount/teller_db/Branch/filter",
+      "directPath" : null,
+      "httpMethod" : "post",
+      "parameters" : [ {
+        "name" : "q",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "java.lang.String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "page",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "size",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "sort",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : { },
+      "produces" : null,
+      "consumes" : [ "application/x-www-form-urlencoded" ],
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_AccountController_getAccountAggregatedValues" : {
+    "id" : "createDepositAccount_AccountController_getAccountAggregatedValues",
+    "crudOperationId" : "createDepositAccount.AccountController",
+    "service" : "createDepositAccount",
+    "controller" : "AccountController",
+    "operationType" : null,
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.Page",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_AccountController_getAccountAggregatedValues",
+      "methodType" : "post",
+      "relativePath" : "/createDepositAccount/teller_db/Account/aggregations",
+      "directPath" : null,
+      "httpMethod" : "post",
+      "parameters" : [ {
+        "name" : "AggregationInfo",
+        "parameterType" : "body",
+        "required" : true,
+        "type" : "com.wavemaker.runtime.data.model.AggregationInfo",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "page",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "size",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "sort",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : {
+        "com.wavemaker.adddeposit.createDepositAccount.AggregationInfo" : [ {
+          "name" : "filter",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "groupByFields",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.util.List",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "aggregations",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.util.List",
+          "readOnly" : false,
+          "contentType" : null
+        } ]
+      },
+      "produces" : null,
+      "consumes" : null,
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_BranchController_findAssociatedAccounts" : {
+    "id" : "createDepositAccount_BranchController_findAssociatedAccounts",
+    "crudOperationId" : "createDepositAccount.BranchController",
+    "service" : "createDepositAccount",
+    "controller" : "BranchController",
+    "operationType" : null,
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.Page",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_BranchController_findAssociatedAccounts",
+      "methodType" : "get",
+      "relativePath" : "/createDepositAccount/teller_db/Branch/{id}/accounts",
+      "directPath" : null,
+      "httpMethod" : "get",
+      "parameters" : [ {
+        "name" : "id",
+        "parameterType" : "path",
+        "required" : true,
+        "type" : "java.lang.Integer",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "page",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "size",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "sort",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : { },
+      "produces" : null,
+      "consumes" : null,
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_DepositAccountController_countDepositAccounts" : {
+    "id" : "createDepositAccount_DepositAccountController_countDepositAccounts",
+    "crudOperationId" : "createDepositAccount.DepositAccountController",
+    "service" : "createDepositAccount",
+    "controller" : "DepositAccountController",
+    "operationType" : null,
+    "type" : "integer",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_DepositAccountController_countDepositAccounts",
+      "methodType" : "get",
+      "relativePath" : "/createDepositAccount/teller_db/DepositAccount/count",
+      "directPath" : null,
+      "httpMethod" : "get",
+      "parameters" : [ {
+        "name" : "q",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "java.lang.String",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : { },
+      "produces" : null,
+      "consumes" : null,
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_DepositAccountController_deleteDepositAccount" : {
+    "id" : "createDepositAccount_DepositAccountController_deleteDepositAccount",
+    "crudOperationId" : "createDepositAccount.DepositAccountController",
+    "service" : "createDepositAccount",
+    "controller" : "DepositAccountController",
+    "operationType" : "delete",
+    "type" : "boolean",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_DepositAccountController_deleteDepositAccount",
+      "methodType" : "delete",
+      "relativePath" : "/createDepositAccount/teller_db/DepositAccount/{id}",
+      "directPath" : null,
+      "httpMethod" : "delete",
+      "parameters" : [ {
+        "name" : "id",
+        "parameterType" : "path",
+        "required" : true,
+        "type" : "java.lang.Integer",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : { },
+      "produces" : null,
+      "consumes" : null,
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_AccountController_searchAccountsByQueryFilters" : {
+    "id" : "createDepositAccount_AccountController_searchAccountsByQueryFilters",
+    "crudOperationId" : "createDepositAccount.AccountController",
+    "service" : "createDepositAccount",
+    "controller" : "AccountController",
+    "operationType" : null,
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.Page",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_AccountController_searchAccountsByQueryFilters",
+      "methodType" : "post",
+      "relativePath" : "/createDepositAccount/teller_db/Account/search",
+      "directPath" : null,
+      "httpMethod" : "post",
+      "parameters" : [ {
+        "name" : "page",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "size",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "sort",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "QueryFilter",
+        "parameterType" : "body",
+        "required" : true,
+        "type" : "com.wavemaker.runtime.data.expression.QueryFilter",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : {
+        "com.wavemaker.adddeposit.createDepositAccount.QueryFilter" : [ {
+          "name" : "attributeType",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "attributeName",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "filterCondition",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "attributeValue",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "com.wavemaker.adddeposit.createDepositAccount.Object",
+          "readOnly" : false,
+          "contentType" : null
+        } ]
+      },
+      "produces" : null,
+      "consumes" : null,
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_BranchController_deleteBranch" : {
+    "id" : "createDepositAccount_BranchController_deleteBranch",
+    "crudOperationId" : "createDepositAccount.BranchController",
+    "service" : "createDepositAccount",
+    "controller" : "BranchController",
+    "operationType" : "delete",
+    "type" : "boolean",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_BranchController_deleteBranch",
+      "methodType" : "delete",
+      "relativePath" : "/createDepositAccount/teller_db/Branch/{id}",
+      "directPath" : null,
+      "httpMethod" : "delete",
+      "parameters" : [ {
+        "name" : "id",
+        "parameterType" : "path",
+        "required" : true,
+        "type" : "java.lang.Integer",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : { },
+      "produces" : null,
+      "consumes" : null,
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_DepositAccountController_filterDepositAccounts" : {
+    "id" : "createDepositAccount_DepositAccountController_filterDepositAccounts",
+    "crudOperationId" : "createDepositAccount.DepositAccountController",
+    "service" : "createDepositAccount",
+    "controller" : "DepositAccountController",
+    "operationType" : null,
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.Page",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_DepositAccountController_filterDepositAccounts",
+      "methodType" : "post",
+      "relativePath" : "/createDepositAccount/teller_db/DepositAccount/filter",
+      "directPath" : null,
+      "httpMethod" : "post",
+      "parameters" : [ {
+        "name" : "q",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "java.lang.String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "page",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "size",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "sort",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : { },
+      "produces" : null,
+      "consumes" : [ "application/x-www-form-urlencoded" ],
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_DepositAccountController_exportDepositAccountsAndGetURL" : {
+    "id" : "createDepositAccount_DepositAccountController_exportDepositAccountsAndGetURL",
+    "crudOperationId" : "createDepositAccount.DepositAccountController",
+    "service" : "createDepositAccount",
+    "controller" : "DepositAccountController",
+    "operationType" : null,
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.StringWrapper",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_DepositAccountController_exportDepositAccountsAndGetURL",
+      "methodType" : "post",
+      "relativePath" : "/createDepositAccount/teller_db/DepositAccount/export",
+      "directPath" : null,
+      "httpMethod" : "post",
+      "parameters" : [ {
+        "name" : "DataExportOptions",
+        "parameterType" : "body",
+        "required" : true,
+        "type" : "com.wavemaker.runtime.data.export.DataExportOptions",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "page",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "size",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "sort",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : { },
+      "produces" : null,
+      "consumes" : [ "application/json" ],
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_AccountController_findAssociatedDepositAccounts" : {
+    "id" : "createDepositAccount_AccountController_findAssociatedDepositAccounts",
+    "crudOperationId" : "createDepositAccount.AccountController",
+    "service" : "createDepositAccount",
+    "controller" : "AccountController",
+    "operationType" : null,
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.Page",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_AccountController_findAssociatedDepositAccounts",
+      "methodType" : "get",
+      "relativePath" : "/createDepositAccount/teller_db/Account/{id}/depositAccounts",
+      "directPath" : null,
+      "httpMethod" : "get",
+      "parameters" : [ {
+        "name" : "id",
+        "parameterType" : "path",
+        "required" : true,
+        "type" : "java.lang.Integer",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "page",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "size",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "sort",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : { },
+      "produces" : null,
+      "consumes" : null,
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_ManagerController_getManagerAggregatedValues" : {
+    "id" : "createDepositAccount_ManagerController_getManagerAggregatedValues",
+    "crudOperationId" : "createDepositAccount.ManagerController",
+    "service" : "createDepositAccount",
+    "controller" : "ManagerController",
+    "operationType" : null,
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.Page",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_ManagerController_getManagerAggregatedValues",
+      "methodType" : "post",
+      "relativePath" : "/createDepositAccount/teller_db/Manager/aggregations",
+      "directPath" : null,
+      "httpMethod" : "post",
+      "parameters" : [ {
+        "name" : "AggregationInfo",
+        "parameterType" : "body",
+        "required" : true,
+        "type" : "com.wavemaker.runtime.data.model.AggregationInfo",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "page",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "size",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "sort",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : {
+        "com.wavemaker.adddeposit.createDepositAccount.AggregationInfo" : [ {
+          "name" : "filter",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "groupByFields",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.util.List",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "aggregations",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.util.List",
+          "readOnly" : false,
+          "contentType" : null
+        } ]
+      },
+      "produces" : null,
+      "consumes" : null,
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_ManagerController_getManager" : {
+    "id" : "createDepositAccount_ManagerController_getManager",
+    "crudOperationId" : "createDepositAccount.ManagerController",
+    "service" : "createDepositAccount",
+    "controller" : "ManagerController",
+    "operationType" : null,
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.Manager",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_ManagerController_getManager",
+      "methodType" : "get",
+      "relativePath" : "/createDepositAccount/teller_db/Manager/{id}",
+      "directPath" : null,
+      "httpMethod" : "get",
+      "parameters" : [ {
+        "name" : "id",
+        "parameterType" : "path",
+        "required" : true,
+        "type" : "java.lang.Integer",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : { },
+      "produces" : null,
+      "consumes" : null,
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_ManagerController_getByManagerId" : {
+    "id" : "createDepositAccount_ManagerController_getByManagerId",
+    "crudOperationId" : "createDepositAccount.ManagerController",
+    "service" : "createDepositAccount",
+    "controller" : "ManagerController",
+    "operationType" : null,
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.Manager",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_ManagerController_getByManagerId",
+      "methodType" : "get",
+      "relativePath" : "/createDepositAccount/teller_db/Manager/managerId/{managerId}",
+      "directPath" : null,
+      "httpMethod" : "get",
+      "parameters" : [ {
+        "name" : "managerId",
+        "parameterType" : "path",
+        "required" : true,
+        "type" : "java.lang.String",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : { },
+      "produces" : null,
+      "consumes" : null,
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_BranchController_exportBranches" : {
+    "id" : "createDepositAccount_BranchController_exportBranches",
+    "crudOperationId" : "createDepositAccount.BranchController",
+    "service" : "createDepositAccount",
+    "controller" : "BranchController",
+    "operationType" : null,
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.Downloadable",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_BranchController_exportBranches",
+      "methodType" : "get",
+      "relativePath" : "/createDepositAccount/teller_db/Branch/export/{exportType}",
+      "directPath" : null,
+      "httpMethod" : "get",
+      "parameters" : [ {
+        "name" : "exportType",
+        "parameterType" : "path",
+        "required" : true,
+        "type" : "com.wavemaker.runtime.data.export.ExportType",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "q",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "java.lang.String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "page",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "size",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "sort",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : { },
+      "produces" : [ "application/octet-stream" ],
+      "consumes" : null,
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_AccountController_findAccounts" : {
+    "id" : "createDepositAccount_AccountController_findAccounts",
+    "crudOperationId" : "createDepositAccount.AccountController",
+    "service" : "createDepositAccount",
+    "controller" : "AccountController",
+    "operationType" : "list",
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.Page",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_AccountController_findAccounts",
+      "methodType" : "get",
+      "relativePath" : "/createDepositAccount/teller_db/Account",
+      "directPath" : null,
+      "httpMethod" : "get",
+      "parameters" : [ {
+        "name" : "q",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "java.lang.String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "page",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "size",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "sort",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : { },
+      "produces" : null,
+      "consumes" : null,
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_AccountController_countAccounts" : {
+    "id" : "createDepositAccount_AccountController_countAccounts",
+    "crudOperationId" : "createDepositAccount.AccountController",
+    "service" : "createDepositAccount",
+    "controller" : "AccountController",
+    "operationType" : null,
+    "type" : "integer",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_AccountController_countAccounts",
+      "methodType" : "get",
+      "relativePath" : "/createDepositAccount/teller_db/Account/count",
+      "directPath" : null,
+      "httpMethod" : "get",
+      "parameters" : [ {
+        "name" : "q",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "java.lang.String",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : { },
+      "produces" : null,
+      "consumes" : null,
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_ManagerController_createManager" : {
+    "id" : "createDepositAccount_ManagerController_createManager",
+    "crudOperationId" : "createDepositAccount.ManagerController",
+    "service" : "createDepositAccount",
+    "controller" : "ManagerController",
+    "operationType" : "create",
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.Manager",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_ManagerController_createManager",
+      "methodType" : "post",
+      "relativePath" : "/createDepositAccount/teller_db/Manager",
+      "directPath" : null,
+      "httpMethod" : "post",
+      "parameters" : [ {
+        "name" : "Manager",
+        "parameterType" : "body",
+        "required" : true,
+        "type" : "com.wavemaker.tellerservices.teller_db.Manager",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : {
+        "com.wavemaker.adddeposit.createDepositAccount.Manager" : [ {
+          "name" : "name",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "id",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.Integer",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "updatedAt",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "com.wavemaker.adddeposit.createDepositAccount.LocalDateTime",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "createdAt",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "com.wavemaker.adddeposit.createDepositAccount.LocalDateTime",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "branchId",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.Integer",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "managerId",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "branch",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "com.wavemaker.adddeposit.createDepositAccount.Branch",
+          "readOnly" : false,
+          "contentType" : null
+        } ]
+      },
+      "produces" : null,
+      "consumes" : null,
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_BranchController_findBranches" : {
+    "id" : "createDepositAccount_BranchController_findBranches",
+    "crudOperationId" : "createDepositAccount.BranchController",
+    "service" : "createDepositAccount",
+    "controller" : "BranchController",
+    "operationType" : "list",
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.Page",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_BranchController_findBranches",
+      "methodType" : "get",
+      "relativePath" : "/createDepositAccount/teller_db/Branch",
+      "directPath" : null,
+      "httpMethod" : "get",
+      "parameters" : [ {
+        "name" : "q",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "java.lang.String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "page",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "size",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "sort",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : { },
+      "produces" : null,
+      "consumes" : null,
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_AccountController_getAccount" : {
+    "id" : "createDepositAccount_AccountController_getAccount",
+    "crudOperationId" : "createDepositAccount.AccountController",
+    "service" : "createDepositAccount",
+    "controller" : "AccountController",
+    "operationType" : null,
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.Account",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_AccountController_getAccount",
+      "methodType" : "get",
+      "relativePath" : "/createDepositAccount/teller_db/Account/{id}",
+      "directPath" : null,
+      "httpMethod" : "get",
+      "parameters" : [ {
+        "name" : "id",
+        "parameterType" : "path",
+        "required" : true,
+        "type" : "java.lang.Integer",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : { },
+      "produces" : null,
+      "consumes" : null,
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_BranchController_getBranchAggregatedValues" : {
+    "id" : "createDepositAccount_BranchController_getBranchAggregatedValues",
+    "crudOperationId" : "createDepositAccount.BranchController",
+    "service" : "createDepositAccount",
+    "controller" : "BranchController",
+    "operationType" : null,
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.Page",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_BranchController_getBranchAggregatedValues",
+      "methodType" : "post",
+      "relativePath" : "/createDepositAccount/teller_db/Branch/aggregations",
+      "directPath" : null,
+      "httpMethod" : "post",
+      "parameters" : [ {
+        "name" : "AggregationInfo",
+        "parameterType" : "body",
+        "required" : true,
+        "type" : "com.wavemaker.runtime.data.model.AggregationInfo",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "page",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "size",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "sort",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : {
+        "com.wavemaker.adddeposit.createDepositAccount.AggregationInfo" : [ {
+          "name" : "filter",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "groupByFields",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.util.List",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "aggregations",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.util.List",
+          "readOnly" : false,
+          "contentType" : null
+        } ]
+      },
+      "produces" : null,
+      "consumes" : null,
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_DepositAccountController_searchDepositAccountsByQueryFilters" : {
+    "id" : "createDepositAccount_DepositAccountController_searchDepositAccountsByQueryFilters",
+    "crudOperationId" : "createDepositAccount.DepositAccountController",
+    "service" : "createDepositAccount",
+    "controller" : "DepositAccountController",
+    "operationType" : null,
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.Page",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_DepositAccountController_searchDepositAccountsByQueryFilters",
+      "methodType" : "post",
+      "relativePath" : "/createDepositAccount/teller_db/DepositAccount/search",
+      "directPath" : null,
+      "httpMethod" : "post",
+      "parameters" : [ {
+        "name" : "page",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "size",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "sort",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "QueryFilter",
+        "parameterType" : "body",
+        "required" : true,
+        "type" : "com.wavemaker.runtime.data.expression.QueryFilter",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : {
+        "com.wavemaker.adddeposit.createDepositAccount.QueryFilter" : [ {
+          "name" : "attributeType",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "attributeName",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "filterCondition",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "attributeValue",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "com.wavemaker.adddeposit.createDepositAccount.Object",
+          "readOnly" : false,
+          "contentType" : null
+        } ]
+      },
+      "produces" : null,
+      "consumes" : null,
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_AccountController_exportAccounts" : {
+    "id" : "createDepositAccount_AccountController_exportAccounts",
+    "crudOperationId" : "createDepositAccount.AccountController",
+    "service" : "createDepositAccount",
+    "controller" : "AccountController",
+    "operationType" : null,
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.Downloadable",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_AccountController_exportAccounts",
+      "methodType" : "get",
+      "relativePath" : "/createDepositAccount/teller_db/Account/export/{exportType}",
+      "directPath" : null,
+      "httpMethod" : "get",
+      "parameters" : [ {
+        "name" : "exportType",
+        "parameterType" : "path",
+        "required" : true,
+        "type" : "com.wavemaker.runtime.data.export.ExportType",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "q",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "java.lang.String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "page",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "size",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "sort",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : { },
+      "produces" : [ "application/octet-stream" ],
+      "consumes" : null,
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_DepositAccountController_findDepositAccounts" : {
+    "id" : "createDepositAccount_DepositAccountController_findDepositAccounts",
+    "crudOperationId" : "createDepositAccount.DepositAccountController",
+    "service" : "createDepositAccount",
+    "controller" : "DepositAccountController",
+    "operationType" : "list",
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.Page",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_DepositAccountController_findDepositAccounts",
+      "methodType" : "get",
+      "relativePath" : "/createDepositAccount/teller_db/DepositAccount",
+      "directPath" : null,
+      "httpMethod" : "get",
+      "parameters" : [ {
+        "name" : "q",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "java.lang.String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "page",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "size",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "sort",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : { },
+      "produces" : null,
+      "consumes" : null,
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_ManagerController_searchManagersByQueryFilters" : {
+    "id" : "createDepositAccount_ManagerController_searchManagersByQueryFilters",
+    "crudOperationId" : "createDepositAccount.ManagerController",
+    "service" : "createDepositAccount",
+    "controller" : "ManagerController",
+    "operationType" : null,
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.Page",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_ManagerController_searchManagersByQueryFilters",
+      "methodType" : "post",
+      "relativePath" : "/createDepositAccount/teller_db/Manager/search",
+      "directPath" : null,
+      "httpMethod" : "post",
+      "parameters" : [ {
+        "name" : "page",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "size",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "sort",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "QueryFilter",
+        "parameterType" : "body",
+        "required" : true,
+        "type" : "com.wavemaker.runtime.data.expression.QueryFilter",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : {
+        "com.wavemaker.adddeposit.createDepositAccount.QueryFilter" : [ {
+          "name" : "attributeType",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "attributeName",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "filterCondition",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "attributeValue",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "com.wavemaker.adddeposit.createDepositAccount.Object",
+          "readOnly" : false,
+          "contentType" : null
+        } ]
+      },
+      "produces" : null,
+      "consumes" : null,
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_ManagerController_findAssociatedAccounts" : {
+    "id" : "createDepositAccount_ManagerController_findAssociatedAccounts",
+    "crudOperationId" : "createDepositAccount.ManagerController",
+    "service" : "createDepositAccount",
+    "controller" : "ManagerController",
+    "operationType" : null,
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.Page",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_ManagerController_findAssociatedAccounts",
+      "methodType" : "get",
+      "relativePath" : "/createDepositAccount/teller_db/Manager/{id}/accounts",
+      "directPath" : null,
+      "httpMethod" : "get",
+      "parameters" : [ {
+        "name" : "id",
+        "parameterType" : "path",
+        "required" : true,
+        "type" : "java.lang.Integer",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "page",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "size",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "sort",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : { },
+      "produces" : null,
+      "consumes" : null,
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_AccountController_getByAccountNumber" : {
+    "id" : "createDepositAccount_AccountController_getByAccountNumber",
+    "crudOperationId" : "createDepositAccount.AccountController",
+    "service" : "createDepositAccount",
+    "controller" : "AccountController",
+    "operationType" : null,
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.Account",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_AccountController_getByAccountNumber",
+      "methodType" : "get",
+      "relativePath" : "/createDepositAccount/teller_db/Account/accountNumber/{accountNumber}",
+      "directPath" : null,
+      "httpMethod" : "get",
+      "parameters" : [ {
+        "name" : "accountNumber",
+        "parameterType" : "path",
+        "required" : true,
+        "type" : "int",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : { },
+      "produces" : null,
+      "consumes" : null,
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_DepositAccountController_exportDepositAccounts" : {
+    "id" : "createDepositAccount_DepositAccountController_exportDepositAccounts",
+    "crudOperationId" : "createDepositAccount.DepositAccountController",
+    "service" : "createDepositAccount",
+    "controller" : "DepositAccountController",
+    "operationType" : null,
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.Downloadable",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_DepositAccountController_exportDepositAccounts",
+      "methodType" : "get",
+      "relativePath" : "/createDepositAccount/teller_db/DepositAccount/export/{exportType}",
+      "directPath" : null,
+      "httpMethod" : "get",
+      "parameters" : [ {
+        "name" : "exportType",
+        "parameterType" : "path",
+        "required" : true,
+        "type" : "com.wavemaker.runtime.data.export.ExportType",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "q",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "java.lang.String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "page",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "size",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "sort",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : { },
+      "produces" : [ "application/octet-stream" ],
+      "consumes" : null,
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_AccountController_filterAccounts" : {
+    "id" : "createDepositAccount_AccountController_filterAccounts",
+    "crudOperationId" : "createDepositAccount.AccountController",
+    "service" : "createDepositAccount",
+    "controller" : "AccountController",
+    "operationType" : null,
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.Page",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_AccountController_filterAccounts",
+      "methodType" : "post",
+      "relativePath" : "/createDepositAccount/teller_db/Account/filter",
+      "directPath" : null,
+      "httpMethod" : "post",
+      "parameters" : [ {
+        "name" : "q",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "java.lang.String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "page",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "size",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "sort",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : { },
+      "produces" : null,
+      "consumes" : [ "application/x-www-form-urlencoded" ],
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_AccountController_deleteAccount" : {
+    "id" : "createDepositAccount_AccountController_deleteAccount",
+    "crudOperationId" : "createDepositAccount.AccountController",
+    "service" : "createDepositAccount",
+    "controller" : "AccountController",
+    "operationType" : "delete",
+    "type" : "boolean",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_AccountController_deleteAccount",
+      "methodType" : "delete",
+      "relativePath" : "/createDepositAccount/teller_db/Account/{id}",
+      "directPath" : null,
+      "httpMethod" : "delete",
+      "parameters" : [ {
+        "name" : "id",
+        "parameterType" : "path",
+        "required" : true,
+        "type" : "java.lang.Integer",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : { },
+      "produces" : null,
+      "consumes" : null,
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_BranchController_findAssociatedManagers" : {
+    "id" : "createDepositAccount_BranchController_findAssociatedManagers",
+    "crudOperationId" : "createDepositAccount.BranchController",
+    "service" : "createDepositAccount",
+    "controller" : "BranchController",
+    "operationType" : null,
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.Page",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_BranchController_findAssociatedManagers",
+      "methodType" : "get",
+      "relativePath" : "/createDepositAccount/teller_db/Branch/{id}/managers",
+      "directPath" : null,
+      "httpMethod" : "get",
+      "parameters" : [ {
+        "name" : "id",
+        "parameterType" : "path",
+        "required" : true,
+        "type" : "java.lang.Integer",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "page",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "size",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "sort",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : { },
+      "produces" : null,
+      "consumes" : null,
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_DepositAccountController_getDepositAccountAggregatedValues" : {
+    "id" : "createDepositAccount_DepositAccountController_getDepositAccountAggregatedValues",
+    "crudOperationId" : "createDepositAccount.DepositAccountController",
+    "service" : "createDepositAccount",
+    "controller" : "DepositAccountController",
+    "operationType" : null,
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.Page",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_DepositAccountController_getDepositAccountAggregatedValues",
+      "methodType" : "post",
+      "relativePath" : "/createDepositAccount/teller_db/DepositAccount/aggregations",
+      "directPath" : null,
+      "httpMethod" : "post",
+      "parameters" : [ {
+        "name" : "AggregationInfo",
+        "parameterType" : "body",
+        "required" : true,
+        "type" : "com.wavemaker.runtime.data.model.AggregationInfo",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "page",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "size",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "sort",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : {
+        "com.wavemaker.adddeposit.createDepositAccount.AggregationInfo" : [ {
+          "name" : "filter",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "groupByFields",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.util.List",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "aggregations",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.util.List",
+          "readOnly" : false,
+          "contentType" : null
+        } ]
+      },
+      "produces" : null,
+      "consumes" : null,
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_BranchController_createBranch" : {
+    "id" : "createDepositAccount_BranchController_createBranch",
+    "crudOperationId" : "createDepositAccount.BranchController",
+    "service" : "createDepositAccount",
+    "controller" : "BranchController",
+    "operationType" : "create",
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.Branch",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_BranchController_createBranch",
+      "methodType" : "post",
+      "relativePath" : "/createDepositAccount/teller_db/Branch",
+      "directPath" : null,
+      "httpMethod" : "post",
+      "parameters" : [ {
+        "name" : "Branch",
+        "parameterType" : "body",
+        "required" : true,
+        "type" : "com.wavemaker.tellerservices.teller_db.Branch",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : {
+        "com.wavemaker.adddeposit.createDepositAccount.Branch" : [ {
+          "name" : "name",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "id",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.Integer",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "updatedAt",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "com.wavemaker.adddeposit.createDepositAccount.LocalDateTime",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "createdAt",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "com.wavemaker.adddeposit.createDepositAccount.LocalDateTime",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "address",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "com.wavemaker.adddeposit.createDepositAccount.Address",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "code",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "addressId",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.Integer",
+          "readOnly" : false,
+          "contentType" : null
+        } ]
+      },
+      "produces" : null,
+      "consumes" : null,
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_BranchController_patchBranch" : {
+    "id" : "createDepositAccount_BranchController_patchBranch",
+    "crudOperationId" : "createDepositAccount.BranchController",
+    "service" : "createDepositAccount",
+    "controller" : "BranchController",
+    "operationType" : null,
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.Branch",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_BranchController_patchBranch",
+      "methodType" : "patch",
+      "relativePath" : "/createDepositAccount/teller_db/Branch/{id}",
+      "directPath" : null,
+      "httpMethod" : "patch",
+      "parameters" : [ {
+        "name" : "id",
+        "parameterType" : "path",
+        "required" : true,
+        "type" : "java.lang.Integer",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "Branch",
+        "parameterType" : "body",
+        "required" : true,
+        "type" : "com.wavemaker.tellerservices.teller_db.Branch",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : {
+        "com.wavemaker.adddeposit.createDepositAccount.Branch" : [ {
+          "name" : "name",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "id",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.Integer",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "updatedAt",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "com.wavemaker.adddeposit.createDepositAccount.LocalDateTime",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "createdAt",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "com.wavemaker.adddeposit.createDepositAccount.LocalDateTime",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "address",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "com.wavemaker.adddeposit.createDepositAccount.Address",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "code",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "addressId",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.Integer",
+          "readOnly" : false,
+          "contentType" : null
+        } ]
+      },
+      "produces" : null,
+      "consumes" : null,
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_BranchController_exportBranchesAndGetURL" : {
+    "id" : "createDepositAccount_BranchController_exportBranchesAndGetURL",
+    "crudOperationId" : "createDepositAccount.BranchController",
+    "service" : "createDepositAccount",
+    "controller" : "BranchController",
+    "operationType" : null,
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.StringWrapper",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_BranchController_exportBranchesAndGetURL",
+      "methodType" : "post",
+      "relativePath" : "/createDepositAccount/teller_db/Branch/export",
+      "directPath" : null,
+      "httpMethod" : "post",
+      "parameters" : [ {
+        "name" : "DataExportOptions",
+        "parameterType" : "body",
+        "required" : true,
+        "type" : "com.wavemaker.runtime.data.export.DataExportOptions",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "page",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "size",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "sort",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : { },
+      "produces" : null,
+      "consumes" : [ "application/json" ],
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_BranchController_countBranches" : {
+    "id" : "createDepositAccount_BranchController_countBranches",
+    "crudOperationId" : "createDepositAccount.BranchController",
+    "service" : "createDepositAccount",
+    "controller" : "BranchController",
+    "operationType" : null,
+    "type" : "integer",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_BranchController_countBranches",
+      "methodType" : "get",
+      "relativePath" : "/createDepositAccount/teller_db/Branch/count",
+      "directPath" : null,
+      "httpMethod" : "get",
+      "parameters" : [ {
+        "name" : "q",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "java.lang.String",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : { },
+      "produces" : null,
+      "consumes" : null,
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_ManagerController_exportManagersAndGetURL" : {
+    "id" : "createDepositAccount_ManagerController_exportManagersAndGetURL",
+    "crudOperationId" : "createDepositAccount.ManagerController",
+    "service" : "createDepositAccount",
+    "controller" : "ManagerController",
+    "operationType" : null,
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.StringWrapper",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_ManagerController_exportManagersAndGetURL",
+      "methodType" : "post",
+      "relativePath" : "/createDepositAccount/teller_db/Manager/export",
+      "directPath" : null,
+      "httpMethod" : "post",
+      "parameters" : [ {
+        "name" : "DataExportOptions",
+        "parameterType" : "body",
+        "required" : true,
+        "type" : "com.wavemaker.runtime.data.export.DataExportOptions",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "page",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "size",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "sort",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : { },
+      "produces" : null,
+      "consumes" : [ "application/json" ],
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_AccountController_createAccount" : {
+    "id" : "createDepositAccount_AccountController_createAccount",
+    "crudOperationId" : "createDepositAccount.AccountController",
+    "service" : "createDepositAccount",
+    "controller" : "AccountController",
+    "operationType" : "create",
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.Account",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_AccountController_createAccount",
+      "methodType" : "post",
+      "relativePath" : "/createDepositAccount/teller_db/Account",
+      "directPath" : null,
+      "httpMethod" : "post",
+      "parameters" : [ {
+        "name" : "Account",
+        "parameterType" : "body",
+        "required" : true,
+        "type" : "com.wavemaker.tellerservices.teller_db.Account",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : {
+        "com.wavemaker.adddeposit.createDepositAccount.Account" : [ {
+          "name" : "accountNumber",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.Integer",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "lastName",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "id",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.Integer",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "updatedAt",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "com.wavemaker.adddeposit.createDepositAccount.LocalDateTime",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "managerId",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "branch",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "com.wavemaker.adddeposit.createDepositAccount.Branch",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "manager",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "com.wavemaker.adddeposit.createDepositAccount.Manager",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "type",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "customerId",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "activatedFrom",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "customer",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "com.wavemaker.adddeposit.createDepositAccount.Customer",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "activateTo",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "createdAt",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "com.wavemaker.adddeposit.createDepositAccount.LocalDateTime",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "status",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "branchId",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.Integer",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "firstName",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        } ]
+      },
+      "produces" : null,
+      "consumes" : null,
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_DepositAccountController_createDepositAccount" : {
+    "id" : "createDepositAccount_DepositAccountController_createDepositAccount",
+    "crudOperationId" : "createDepositAccount.DepositAccountController",
+    "service" : "createDepositAccount",
+    "controller" : "DepositAccountController",
+    "operationType" : "create",
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.DepositAccount",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_DepositAccountController_createDepositAccount",
+      "methodType" : "post",
+      "relativePath" : "/createDepositAccount/teller_db/DepositAccount",
+      "directPath" : null,
+      "httpMethod" : "post",
+      "parameters" : [ {
+        "name" : "DepositAccount",
+        "parameterType" : "body",
+        "required" : true,
+        "type" : "com.wavemaker.tellerservices.teller_db.DepositAccount",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : {
+        "com.wavemaker.adddeposit.createDepositAccount.DepositAccount" : [ {
+          "name" : "accountNumber",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.Integer",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "termDeposit",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.Double",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "rateOfInterest",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.Double",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "id",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.Integer",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "updatedAt",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "com.wavemaker.adddeposit.createDepositAccount.LocalDateTime",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "createdAt",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "com.wavemaker.adddeposit.createDepositAccount.LocalDateTime",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "maturityAmount",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.Double",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "status",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "maturedAt",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.sql.Date",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "depositedAt",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.sql.Date",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "account",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "com.wavemaker.adddeposit.createDepositAccount.Account",
+          "readOnly" : false,
+          "contentType" : null
+        } ]
+      },
+      "produces" : null,
+      "consumes" : null,
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_AccountController_patchAccount" : {
+    "id" : "createDepositAccount_AccountController_patchAccount",
+    "crudOperationId" : "createDepositAccount.AccountController",
+    "service" : "createDepositAccount",
+    "controller" : "AccountController",
+    "operationType" : null,
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.Account",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_AccountController_patchAccount",
+      "methodType" : "patch",
+      "relativePath" : "/createDepositAccount/teller_db/Account/{id}",
+      "directPath" : null,
+      "httpMethod" : "patch",
+      "parameters" : [ {
+        "name" : "id",
+        "parameterType" : "path",
+        "required" : true,
+        "type" : "java.lang.Integer",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "Account",
+        "parameterType" : "body",
+        "required" : true,
+        "type" : "com.wavemaker.tellerservices.teller_db.Account",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : {
+        "com.wavemaker.adddeposit.createDepositAccount.Account" : [ {
+          "name" : "accountNumber",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.Integer",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "lastName",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "id",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.Integer",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "updatedAt",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "com.wavemaker.adddeposit.createDepositAccount.LocalDateTime",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "managerId",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "branch",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "com.wavemaker.adddeposit.createDepositAccount.Branch",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "manager",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "com.wavemaker.adddeposit.createDepositAccount.Manager",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "type",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "customerId",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "activatedFrom",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "customer",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "com.wavemaker.adddeposit.createDepositAccount.Customer",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "activateTo",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "createdAt",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "com.wavemaker.adddeposit.createDepositAccount.LocalDateTime",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "status",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "branchId",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.Integer",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "firstName",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        } ]
+      },
+      "produces" : null,
+      "consumes" : null,
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_AccountController_findAssociatedTransactionHistories" : {
+    "id" : "createDepositAccount_AccountController_findAssociatedTransactionHistories",
+    "crudOperationId" : "createDepositAccount.AccountController",
+    "service" : "createDepositAccount",
+    "controller" : "AccountController",
+    "operationType" : null,
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.Page",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_AccountController_findAssociatedTransactionHistories",
+      "methodType" : "get",
+      "relativePath" : "/createDepositAccount/teller_db/Account/{id}/transactionHistories",
+      "directPath" : null,
+      "httpMethod" : "get",
+      "parameters" : [ {
+        "name" : "id",
+        "parameterType" : "path",
+        "required" : true,
+        "type" : "java.lang.Integer",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "page",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "size",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "sort",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : { },
+      "produces" : null,
+      "consumes" : null,
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_ManagerController_editManager" : {
+    "id" : "createDepositAccount_ManagerController_editManager",
+    "crudOperationId" : "createDepositAccount.ManagerController",
+    "service" : "createDepositAccount",
+    "controller" : "ManagerController",
+    "operationType" : "update",
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.Manager",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_ManagerController_editManager",
+      "methodType" : "put",
+      "relativePath" : "/createDepositAccount/teller_db/Manager/{id}",
+      "directPath" : null,
+      "httpMethod" : "put",
+      "parameters" : [ {
+        "name" : "id",
+        "parameterType" : "path",
+        "required" : true,
+        "type" : "java.lang.Integer",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "Manager",
+        "parameterType" : "body",
+        "required" : true,
+        "type" : "com.wavemaker.tellerservices.teller_db.Manager",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : {
+        "com.wavemaker.adddeposit.createDepositAccount.Manager" : [ {
+          "name" : "name",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "id",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.Integer",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "updatedAt",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "com.wavemaker.adddeposit.createDepositAccount.LocalDateTime",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "createdAt",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "com.wavemaker.adddeposit.createDepositAccount.LocalDateTime",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "branchId",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.Integer",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "managerId",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "branch",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "com.wavemaker.adddeposit.createDepositAccount.Branch",
+          "readOnly" : false,
+          "contentType" : null
+        } ]
+      },
+      "produces" : null,
+      "consumes" : null,
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_DepositAccountController_editDepositAccount" : {
+    "id" : "createDepositAccount_DepositAccountController_editDepositAccount",
+    "crudOperationId" : "createDepositAccount.DepositAccountController",
+    "service" : "createDepositAccount",
+    "controller" : "DepositAccountController",
+    "operationType" : "update",
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.DepositAccount",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_DepositAccountController_editDepositAccount",
+      "methodType" : "put",
+      "relativePath" : "/createDepositAccount/teller_db/DepositAccount/{id}",
+      "directPath" : null,
+      "httpMethod" : "put",
+      "parameters" : [ {
+        "name" : "id",
+        "parameterType" : "path",
+        "required" : true,
+        "type" : "java.lang.Integer",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "DepositAccount",
+        "parameterType" : "body",
+        "required" : true,
+        "type" : "com.wavemaker.tellerservices.teller_db.DepositAccount",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : {
+        "com.wavemaker.adddeposit.createDepositAccount.DepositAccount" : [ {
+          "name" : "accountNumber",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.Integer",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "termDeposit",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.Double",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "rateOfInterest",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.Double",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "id",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.Integer",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "updatedAt",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "com.wavemaker.adddeposit.createDepositAccount.LocalDateTime",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "createdAt",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "com.wavemaker.adddeposit.createDepositAccount.LocalDateTime",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "maturityAmount",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.Double",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "status",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "maturedAt",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.sql.Date",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "depositedAt",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.sql.Date",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "account",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "com.wavemaker.adddeposit.createDepositAccount.Account",
+          "readOnly" : false,
+          "contentType" : null
+        } ]
+      },
+      "produces" : null,
+      "consumes" : null,
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_BranchController_editBranch" : {
+    "id" : "createDepositAccount_BranchController_editBranch",
+    "crudOperationId" : "createDepositAccount.BranchController",
+    "service" : "createDepositAccount",
+    "controller" : "BranchController",
+    "operationType" : "update",
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.Branch",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_BranchController_editBranch",
+      "methodType" : "put",
+      "relativePath" : "/createDepositAccount/teller_db/Branch/{id}",
+      "directPath" : null,
+      "httpMethod" : "put",
+      "parameters" : [ {
+        "name" : "id",
+        "parameterType" : "path",
+        "required" : true,
+        "type" : "java.lang.Integer",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "Branch",
+        "parameterType" : "body",
+        "required" : true,
+        "type" : "com.wavemaker.tellerservices.teller_db.Branch",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : {
+        "com.wavemaker.adddeposit.createDepositAccount.Branch" : [ {
+          "name" : "name",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "id",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.Integer",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "updatedAt",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "com.wavemaker.adddeposit.createDepositAccount.LocalDateTime",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "createdAt",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "com.wavemaker.adddeposit.createDepositAccount.LocalDateTime",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "address",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "com.wavemaker.adddeposit.createDepositAccount.Address",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "code",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "addressId",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.Integer",
+          "readOnly" : false,
+          "contentType" : null
+        } ]
+      },
+      "produces" : null,
+      "consumes" : null,
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_ManagerController_deleteManager" : {
+    "id" : "createDepositAccount_ManagerController_deleteManager",
+    "crudOperationId" : "createDepositAccount.ManagerController",
+    "service" : "createDepositAccount",
+    "controller" : "ManagerController",
+    "operationType" : "delete",
+    "type" : "boolean",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_ManagerController_deleteManager",
+      "methodType" : "delete",
+      "relativePath" : "/createDepositAccount/teller_db/Manager/{id}",
+      "directPath" : null,
+      "httpMethod" : "delete",
+      "parameters" : [ {
+        "name" : "id",
+        "parameterType" : "path",
+        "required" : true,
+        "type" : "java.lang.Integer",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : { },
+      "produces" : null,
+      "consumes" : null,
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_BranchController_getBranch" : {
+    "id" : "createDepositAccount_BranchController_getBranch",
+    "crudOperationId" : "createDepositAccount.BranchController",
+    "service" : "createDepositAccount",
+    "controller" : "BranchController",
+    "operationType" : null,
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.Branch",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_BranchController_getBranch",
+      "methodType" : "get",
+      "relativePath" : "/createDepositAccount/teller_db/Branch/{id}",
+      "directPath" : null,
+      "httpMethod" : "get",
+      "parameters" : [ {
+        "name" : "id",
+        "parameterType" : "path",
+        "required" : true,
+        "type" : "java.lang.Integer",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : { },
+      "produces" : null,
+      "consumes" : null,
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_DepositAccountController_getDepositAccount" : {
+    "id" : "createDepositAccount_DepositAccountController_getDepositAccount",
+    "crudOperationId" : "createDepositAccount.DepositAccountController",
+    "service" : "createDepositAccount",
+    "controller" : "DepositAccountController",
+    "operationType" : null,
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.DepositAccount",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_DepositAccountController_getDepositAccount",
+      "methodType" : "get",
+      "relativePath" : "/createDepositAccount/teller_db/DepositAccount/{id}",
+      "directPath" : null,
+      "httpMethod" : "get",
+      "parameters" : [ {
+        "name" : "id",
+        "parameterType" : "path",
+        "required" : true,
+        "type" : "java.lang.Integer",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : { },
+      "produces" : null,
+      "consumes" : null,
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_AccountController_editAccount" : {
+    "id" : "createDepositAccount_AccountController_editAccount",
+    "crudOperationId" : "createDepositAccount.AccountController",
+    "service" : "createDepositAccount",
+    "controller" : "AccountController",
+    "operationType" : "update",
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.Account",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_AccountController_editAccount",
+      "methodType" : "put",
+      "relativePath" : "/createDepositAccount/teller_db/Account/{id}",
+      "directPath" : null,
+      "httpMethod" : "put",
+      "parameters" : [ {
+        "name" : "id",
+        "parameterType" : "path",
+        "required" : true,
+        "type" : "java.lang.Integer",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "Account",
+        "parameterType" : "body",
+        "required" : true,
+        "type" : "com.wavemaker.tellerservices.teller_db.Account",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : {
+        "com.wavemaker.adddeposit.createDepositAccount.Account" : [ {
+          "name" : "accountNumber",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.Integer",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "lastName",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "id",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.Integer",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "updatedAt",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "com.wavemaker.adddeposit.createDepositAccount.LocalDateTime",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "managerId",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "branch",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "com.wavemaker.adddeposit.createDepositAccount.Branch",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "manager",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "com.wavemaker.adddeposit.createDepositAccount.Manager",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "type",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "customerId",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "activatedFrom",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "customer",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "com.wavemaker.adddeposit.createDepositAccount.Customer",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "activateTo",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "createdAt",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "com.wavemaker.adddeposit.createDepositAccount.LocalDateTime",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "status",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "branchId",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.Integer",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "firstName",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        } ]
+      },
+      "produces" : null,
+      "consumes" : null,
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_ManagerController_countManagers" : {
+    "id" : "createDepositAccount_ManagerController_countManagers",
+    "crudOperationId" : "createDepositAccount.ManagerController",
+    "service" : "createDepositAccount",
+    "controller" : "ManagerController",
+    "operationType" : null,
+    "type" : "integer",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_ManagerController_countManagers",
+      "methodType" : "get",
+      "relativePath" : "/createDepositAccount/teller_db/Manager/count",
+      "directPath" : null,
+      "httpMethod" : "get",
+      "parameters" : [ {
+        "name" : "q",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "java.lang.String",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : { },
+      "produces" : null,
+      "consumes" : null,
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_ManagerController_exportManagers" : {
+    "id" : "createDepositAccount_ManagerController_exportManagers",
+    "crudOperationId" : "createDepositAccount.ManagerController",
+    "service" : "createDepositAccount",
+    "controller" : "ManagerController",
+    "operationType" : null,
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.Downloadable",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_ManagerController_exportManagers",
+      "methodType" : "get",
+      "relativePath" : "/createDepositAccount/teller_db/Manager/export/{exportType}",
+      "directPath" : null,
+      "httpMethod" : "get",
+      "parameters" : [ {
+        "name" : "exportType",
+        "parameterType" : "path",
+        "required" : true,
+        "type" : "com.wavemaker.runtime.data.export.ExportType",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "q",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "java.lang.String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "page",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "size",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "sort",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : { },
+      "produces" : [ "application/octet-stream" ],
+      "consumes" : null,
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_DepositAccountController_patchDepositAccount" : {
+    "id" : "createDepositAccount_DepositAccountController_patchDepositAccount",
+    "crudOperationId" : "createDepositAccount.DepositAccountController",
+    "service" : "createDepositAccount",
+    "controller" : "DepositAccountController",
+    "operationType" : null,
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.DepositAccount",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_DepositAccountController_patchDepositAccount",
+      "methodType" : "patch",
+      "relativePath" : "/createDepositAccount/teller_db/DepositAccount/{id}",
+      "directPath" : null,
+      "httpMethod" : "patch",
+      "parameters" : [ {
+        "name" : "id",
+        "parameterType" : "path",
+        "required" : true,
+        "type" : "java.lang.Integer",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "DepositAccount",
+        "parameterType" : "body",
+        "required" : true,
+        "type" : "com.wavemaker.tellerservices.teller_db.DepositAccount",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : {
+        "com.wavemaker.adddeposit.createDepositAccount.DepositAccount" : [ {
+          "name" : "accountNumber",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.Integer",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "termDeposit",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.Double",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "rateOfInterest",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.Double",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "id",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.Integer",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "updatedAt",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "com.wavemaker.adddeposit.createDepositAccount.LocalDateTime",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "createdAt",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "com.wavemaker.adddeposit.createDepositAccount.LocalDateTime",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "maturityAmount",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.Double",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "status",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "maturedAt",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.sql.Date",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "depositedAt",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "java.sql.Date",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "account",
+          "parameterType" : null,
+          "required" : false,
+          "type" : "com.wavemaker.adddeposit.createDepositAccount.Account",
+          "readOnly" : false,
+          "contentType" : null
+        } ]
+      },
+      "produces" : null,
+      "consumes" : null,
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  },
+  "createDepositAccount_AccountController_exportAccountsAndGetURL" : {
+    "id" : "createDepositAccount_AccountController_exportAccountsAndGetURL",
+    "crudOperationId" : "createDepositAccount.AccountController",
+    "service" : "createDepositAccount",
+    "controller" : "AccountController",
+    "operationType" : null,
+    "type" : "com.wavemaker.adddeposit.createDepositAccount.StringWrapper",
+    "wmServiceOperationInfo" : {
+      "name" : "createDepositAccount_AccountController_exportAccountsAndGetURL",
+      "methodType" : "post",
+      "relativePath" : "/createDepositAccount/teller_db/Account/export",
+      "directPath" : null,
+      "httpMethod" : "post",
+      "parameters" : [ {
+        "name" : "DataExportOptions",
+        "parameterType" : "body",
+        "required" : true,
+        "type" : "com.wavemaker.runtime.data.export.DataExportOptions",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "page",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "size",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "sort",
+        "parameterType" : "query",
+        "required" : false,
+        "type" : "String",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : { },
+      "produces" : null,
+      "consumes" : [ "application/json" ],
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  }
+}

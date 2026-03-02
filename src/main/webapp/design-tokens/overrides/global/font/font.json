@@ -1,0 +1,89 @@
+{
+  "body" : {
+    "large" : {
+      "font-family" : {
+        "value" : "DMSans, Roboto, Arial, Helvetica, sans-serif"
+      }
+    },
+    "medium" : {
+      "font-size" : {
+        "value" : "13px"
+      },
+      "font-family" : {
+        "value" : "DMSans, Roboto, Arial, Helvetica, sans-serif"
+      },
+      "line-height" : {
+        "value" : "18px"
+      }
+    },
+    "small" : {
+      "font-family" : {
+        "value" : "DMSans, Roboto, Arial, Helvetica, sans-serif"
+      }
+    }
+  },
+  "h1" : {
+    "font-family" : {
+      "value" : "DMSans-Bold, Roboto, Arial, Helvetica, sans-serif"
+    }
+  },
+  "h2" : {
+    "font-family" : {
+      "value" : "DMSans-SemiBold, Roboto, Arial, Helvetica, sans-serif"
+    },
+    "font-size" : {
+      "value" : "28px"
+    }
+  },
+  "h3" : {
+    "font-family" : {
+      "value" : "DMSans-Bold, Roboto, Arial, Helvetica, sans-serif"
+    }
+  },
+  "h4" : {
+    "font-family" : {
+      "value" : "DMSans-Medium, Roboto, Arial, Helvetica, sans-serif"
+    },
+    "font-size" : {
+      "value" : "18px"
+    },
+    "line-height" : {
+      "value" : "22px"
+    }
+  },
+  "h6" : {
+    "font-size" : {
+      "value" : "12px"
+    }
+  },
+  "h5" : {
+    "font-size" : {
+      "value" : "14px"
+    },
+    "line-height" : {
+      "value" : "20px"
+    }
+  },
+  "font" : {
+    "family" : {
+      "brand" : {
+        "value" : "DMSans, Roboto, Arial, Helvetica, sans-serif"
+      },
+      "plain" : {
+        "value" : "DMSans, Roboto, Arial, Helvetica, sans-serif"
+      }
+    }
+  },
+  "p" : {
+    "font-size" : {
+      "value" : "13px"
+    }
+  },
+  "label" : {
+    "small" : {
+      "font-size" : {
+        "value" : "10px"
+      }
+    }
+  }
+}

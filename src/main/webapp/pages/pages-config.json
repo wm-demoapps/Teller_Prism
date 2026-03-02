@@ -1,0 +1,65 @@
+[ {
+  "name" : "Common",
+  "type" : "PARTIAL",
+  "params" : [ ]
+}, {
+  "name" : "CustomerSearch",
+  "type" : "PAGE",
+  "params" : [ ]
+}, {
+  "name" : "HeaderPartial",
+  "type" : "PARTIAL",
+  "params" : [ ]
+}, {
+  "name" : "Login",
+  "type" : "PAGE",
+  "params" : [ ]
+}, {
+  "name" : "Main",
+  "type" : "PAGE",
+  "params" : [ ]
+}, {
+  "name" : "addDepositAccount",
+  "type" : "PAGE",
+  "params" : [ {
+    "name" : "accNumber",
+    "type" : "integer"
+  } ]
+}, {
+  "name" : "customerDetails",
+  "type" : "PAGE",
+  "params" : [ {
+    "name" : "accNumber",
+    "type" : "integer"
+  }, {
+    "name" : "custID",
+    "type" : "string"
+  } ]
+}, {
+  "name" : "footer",
+  "type" : "FOOTER",
+  "params" : [ ]
+}, {
+  "name" : "header",
+  "type" : "HEADER",
+  "params" : [ {
+    "name" : "isCustomersSerch",
+    "type" : "boolean"
+  } ]
+}, {
+  "name" : "leftnav",
+  "type" : "LEFTNAV",
+  "params" : [ ]
+}, {
+  "name" : "partialSettings",
+  "type" : "PARTIAL",
+  "params" : [ ]
+}, {
+  "name" : "rightnav",
+  "type" : "RIGHTNAV",
+  "params" : [ ]
+}, {
+  "name" : "topnav",
+  "type" : "TOPNAV",
+  "params" : [ ]
+} ]

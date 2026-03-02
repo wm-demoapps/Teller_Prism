@@ -1,0 +1,211 @@
+/* font families */
+@font-face {
+    font-family: 'DMSans';
+    src: url('resources/fonts/DMSans-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'DMSans-Medium';
+    src: url('resources/fonts/DMSans-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'DMSans-SemiBold';
+    src: url('resources/fonts/DMSans-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'DMSans-Bold';
+    src: url('resources/fonts/DMSans-Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'DMSans-Black';
+    src: url('resources/fonts/DMSans-Black.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+}
+
+/* input wrapper */
+.wm-app .app-login .app-form.app-login-form .app-input-wrapper {
+    width: 100%;
+}
+
+/* form-controls */
+.wm-app .form-control[disabled] {
+    background-color: var(--wm-color-background);
+    color: var(--wm-color-on-surface-variant);
+}
+
+.wm-app .app-composite-widget:has([disabled="true"]) {
+    opacity: 1;
+}
+
+/* wizard */
+.wm-app .container-wizard-heading {
+    position: absolute;
+    z-index: 1;
+    width: 300px;
+    padding: var(--wm-space-7) var(--wm-space-8);
+
+}
+
+.wm-app .app-wizard.vertical.vertical-secondary .app-wizard-body .app-wizard-step-content {
+    height: calc(100vh - 160px);
+    overflow-y: scroll;
+    padding-left: calc(var(--wm-space-5) * 4);
+    padding-right: calc(var(--wm-space-5) * 4);
+    padding-top: var(--wm-space-10);
+}
+
+.wm-app .app-wizard.vertical.vertical-secondary .app-wizard-heading {
+    padding-top: 220px;
+}
+
+.wm-app .app-wizard.vertical.vertical-secondary .container-wizard-from>div {
+    flex: 0 50%;
+}
+
+.wm-app .app-wizard.vertical.vertical-secondary .app-wizard-body .app-form .form-group {
+    padding: 0 var(--wm-space-2);
+    margin-bottom: var(--wm-space-5);
+}
+
+/* form */
+.wm-app .app-form .panel-footer.form-action .btn {
+    min-width: 130px;
+}
+
+/* table  */
+.wm-app .table>thead:first-child>tr:first-child>th[data-col-field="rowOperations"] {
+    color: transparent;
+}
+
+.wm-app .app-grid .table tbody tr td:last-child {
+    text-align: center !important;
+}
+
+.wm-app .table>thead:first-child>tr:first-child>th,
+.wm-app .table tbody tr>td:first-child {
+    padding-left: 20px;
+}
+
+/* switch */
+.wm-app .app-switch>.btn-group>.btn.selected {
+    border-top-left-radius: var(--wm-switch-btn-radius);
+    border-bottom-left-radius: var(--wm-switch-btn-radius);
+    border-top-right-radius: var(--wm-switch-btn-radius);
+    border-bottom-right-radius: var(--wm-switch-btn-radius);
+}
+
+.wm-app .app-switch>.btn-group>.btn:last-child,
+.wm-app .app-switch>.btn-group>.btn:last-child:hover {
+    border-top-left-radius: var(--wm-switch-btn-radius);
+    border-bottom-left-radius: var(--wm-switch-btn-radius);
+}
+
+.wm-app .app-switch>.btn-group>.btn:first-child,
+.wm-app .app-switch>.btn-group>.btn:first-child:hover {
+    border-top-right-radius: var(--wm-switch-btn-radius);
+    border-bottom-right-radius: var(--wm-switch-btn-radius);
+}
+
+/* chart */
+
+.wm-app app-page-customerdetails .nvd3.nv-stackedarea path.nv-area {
+    fill: url(#temperature-gradient) !important;
+    stroke: var(--wm-color-primary) !important;
+    stroke-width: 1.5px;
+    filter: drop-shadow(0px 4px 4px rgba(255, 113, 57, .25));
+}
+
+.wm-app .app-chart .nvd3.nv-stackedarea path.nv-area {
+    fill-opacity: .12;
+    stroke-opacity: 1;
+}
+
+.wm-app app-page-customerdetails .app-chart .nv-x .nvd3 text.nv-axislabel {
+    display: block;
+    transform: translateY(-25px);
+}
+
+.wm-app app-page-customerdetails .app-chart .nv-x .nvd3 text {
+    display: none;
+}
+
+.wm-app .app-chart .nvd3 text {
+    fill: var(--wm-color-on-surface-variant);
+    font-size: var(--wm-h6-font-size);
+}
+
+/* custom scroll bar */
+/* width */
+::-webkit-scrollbar,
+::-webkit-scrollbar {
+    width: var(--wm-space-1);
+    height: var(--wm-space-1);
+}
+
+/* Track */
+::-webkit-scrollbar-track,
+::-webkit-scrollbar-track {
+    background: var(--wm-color-transparent);
+    border-radius: var(--wm-radius-xs);
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb,
+::-webkit-scrollbar-thumb {
+    background: var(--wm-color-inverse-primary);
+    border-radius: var(--wm-radius-xs);
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover,
+::-webkit-scrollbar-thumb:hover {
+    background: var(--wm-color-inverse-primary);
+}
+
+/* breadcrumb */
+.wm-app .app-breadcrumb.attribute-based li:first-child i:before {
+    color: var(--wm-color-info);
+}
+
+.wm-app .app-breadcrumb>li+li i:before {
+    margin: var(--wm-space-0) var(--wm-space-0) var(--wm-space-0) var(--wm-space-6);
+}
+
+/* Accordian */
+.wm-app .app-accordion .app-accordion-panel.panel-customerSearch .panel-heading .panel-actions .panel-action {
+    position: absolute;
+    top: -48px;
+    box-shadow: 0 2px 12px #00000026;
+    border-radius: var(--wm-radius-circle);
+    background: var(--wm-color-surface);
+    color: var(--wm-color-on-surface-variant);
+    font-size: var(--wm-h4-font-size);
+}
+
+.wm-app .app-accordion .app-accordion-panel.panel-customerSearch .panel-heading .panel-actions .panel-action .wi-plus:before {
+    content: "\f30e";
+}
+
+.wm-app .app-accordion .app-accordion-panel.panel-customerSearch .panel-heading .panel-actions .panel-action .wi-minus:before {
+    content: "\f311";
+}
+
+/* results container*/
+.wm-app .container-search {
+    position: absolute;
+    right: var(--wm-space-2);
+    top: -50px;
+    z-index: 1;
+}

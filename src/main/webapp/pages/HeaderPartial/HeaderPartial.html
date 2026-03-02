@@ -1,0 +1,34 @@
+<wm-partial name="header" type="header">
+    <wm-container direction="row" alignment="start" gap="auto" width="fill" name="containerlayout">
+        <wm-container direction="row" alignment="middle-left" gap="0" width="fill" name="containerbreadcrumb"
+            show="true">
+            <wm-icon name="icon3_1" class="fa-xs" variant="default:xs" iconclass="wm-sl-l sl-home-1 fa-lg"></wm-icon>
+            <wm-breadcrumb dataset="Home, Customers" name="breadcrumb1" class="attribute-based" horizontalalign="left">
+            </wm-breadcrumb>
+        </wm-container>
+        <!-- <wm-container direction="row" alignment="top-left" gap="4" width="fill" name="containermainHeader"
+            class="app-container-default" variant="default" wrap="false" show="false">
+            <wm-container direction="row" alignment="middle-center" gap="8" width="hug" name="container7_1">
+                <wm-icon name="icon4" class="fa-xs" variant="default:xs" iconclass="wi wi-view-headline fa-lg">
+                </wm-icon>
+                <wm-label padding="unset" class="h4 bold label-bg-Black" type="p" name="label2" variant="bg-Black"
+                    caption="Customers"></wm-label>
+            </wm-container>
+        </wm-container> -->
+        <wm-container direction="row" alignment="middle-right" gap="0" width="fill" class="app-container-default"
+            variant="default" name="container5" height="fill" wrap="false">
+            <wm-icon name="icon1" class="fa-sm fa-xs" variant="default:xs" iconclass="fs-search"></wm-icon>
+            <wm-icon variant="default:xs" iconclass="fs-notifications fa-lg" name="icon3" class="fa-xs"></wm-icon>
+            <wm-picture resizemode="cover" name="picture1" class="img-rounded" variant="default:rounded"
+                picturesource="resources/images/imagelists/assets/Rectangle_20.png"></wm-picture>
+            <wm-container direction="column" alignment="end" gap="auto" width="hug" name="container7"
+                class="app-container-default" variant="default" height="hug" wrap="false">
+                <wm-label padding="unset" class="p" type="p" name="label1" variant="default:p"
+                    caption="bind:Variables.loggedInUser.dataSet.name"></wm-label>
+                <wm-popover popoverwidth="240" popoverheight="360" margin="unset 0.5em" name="popover1"
+                    caption="bind:Variables.loggedInUser.dataSet.roles[0]" content="partialSettings" variant="standard">
+                </wm-popover>
+            </wm-container>
+        </wm-container>
+    </wm-container>
+</wm-partial>

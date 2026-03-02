@@ -1,0 +1,238 @@
+{
+  "stvAccountDetails" : {
+    "_id" : "wm-stvAccountDetails-wm.Variable-1762424670804",
+    "name" : "stvAccountDetails",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "accountId" : null,
+      "accountNumber" : 0,
+      "accountStatus" : "string",
+      "accountType" : "string",
+      "activatedFrom" : "string",
+      "activateTo" : "string",
+      "accountBranchName" : "string",
+      "accountBranchCode" : "string",
+      "accountBranchAddress" : {
+        "id" : 0,
+        "address1" : "string",
+        "address2" : "string",
+        "city" : "string",
+        "state" : "string",
+        "pin" : "string",
+        "createdAt" : {
+          "date" : {
+            "year" : 0,
+            "month" : 0,
+            "day" : 0
+          },
+          "time" : {
+            "hour" : "string",
+            "minute" : "string",
+            "second" : "string",
+            "nano" : 0
+          }
+        },
+        "updatedAt" : {
+          "date" : {
+            "year" : 0,
+            "month" : 0,
+            "day" : 0
+          },
+          "time" : {
+            "hour" : "string",
+            "minute" : "string",
+            "second" : "string",
+            "nano" : 0
+          }
+        }
+      },
+      "customerId" : "string",
+      "firstName" : "string",
+      "lastName" : "string",
+      "phone" : "string",
+      "email" : "string",
+      "residentStatus" : "string",
+      "timeZone" : "string",
+      "idProof" : "string",
+      "customerAddress" : {
+        "id" : 0,
+        "address1" : "string",
+        "address2" : "string",
+        "city" : "string",
+        "state" : "string",
+        "pin" : "string",
+        "createdAt" : {
+          "date" : {
+            "year" : 0,
+            "month" : 0,
+            "day" : 0
+          },
+          "time" : {
+            "hour" : "string",
+            "minute" : "string",
+            "second" : "string",
+            "nano" : 0
+          }
+        },
+        "updatedAt" : {
+          "date" : {
+            "year" : 0,
+            "month" : 0,
+            "day" : 0
+          },
+          "time" : {
+            "hour" : "string",
+            "minute" : "string",
+            "second" : "string",
+            "nano" : 0
+          }
+        }
+      },
+      "managerId" : "string",
+      "managerName" : "string",
+      "managerBranchAddress" : {
+        "id" : 0,
+        "address1" : "string",
+        "address2" : "string",
+        "city" : "string",
+        "state" : "string",
+        "pin" : "string",
+        "createdAt" : {
+          "date" : {
+            "year" : 0,
+            "month" : 0,
+            "day" : 0
+          },
+          "time" : {
+            "hour" : "string",
+            "minute" : "string",
+            "second" : "string",
+            "nano" : 0
+          }
+        },
+        "updatedAt" : {
+          "date" : {
+            "year" : 0,
+            "month" : 0,
+            "day" : 0
+          },
+          "time" : {
+            "hour" : "string",
+            "minute" : "string",
+            "second" : "string",
+            "nano" : 0
+          }
+        }
+      },
+      "noOfDepositAccounts" : 0,
+      "depositAccountStatus" : {
+        "additionalProp1" : 0,
+        "additionalProp2" : 0,
+        "additionalProp3" : 0
+      },
+      "currentBalance" : 0
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "svAccountDetails" : {
+    "_id" : "wm-svAccountDetails-wm.CrudVariable-1762425093540",
+    "name" : "svAccountDetails",
+    "owner" : "Page",
+    "category" : "wm.CrudVariable",
+    "type" : "com.wavemaker.teller_aira_prism.teller_db.Account",
+    "service" : "teller_db",
+    "operation" : "Account",
+    "operationId" : "Account",
+    "crudOperationId" : "teller_db.AccountController",
+    "operationType" : "list",
+    "serviceType" : "OpenAPIService",
+    "dataSet" : [ ],
+    "isList" : true,
+    "maxResults" : 20,
+    "startUpdate" : true,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "Account",
+    "dataBinding" : { }
+  },
+  "svGetAccountDetail" : {
+    "_id" : "wm-svGetAccountDetail-wm.ServiceVariable-1762500082677",
+    "name" : "svGetAccountDetail",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "target" : "CustomerSearchDTO.activateTo",
+      "value" : "bind:Widgets.getDetailsForm4.formWidgets.CustomerSearchDTO_activateTo.datavalue",
+      "type" : "java.lang.String"
+    }, {
+      "target" : "CustomerSearchDTO.activatedFrom",
+      "value" : "bind:Widgets.getDetailsForm4.formWidgets.CustomerSearchDTO_activatedFrom.datavalue",
+      "type" : "java.lang.String"
+    }, {
+      "target" : "CustomerSearchDTO.firstName",
+      "value" : "bind:Widgets.getDetailsForm4.formWidgets.CustomerSearchDTO_firstName.datavalue",
+      "type" : "java.lang.String"
+    }, {
+      "target" : "CustomerSearchDTO.lastName",
+      "value" : "bind:Widgets.getDetailsForm4.formWidgets.CustomerSearchDTO_lastName.datavalue",
+      "type" : "java.lang.String"
+    }, {
+      "target" : "CustomerSearchDTO.branchId",
+      "value" : "bind:Widgets.getDetailsForm4.formWidgets.CustomerSearchDTO_branchId.datavalue",
+      "type" : "java.lang.Integer"
+    }, {
+      "target" : "CustomerSearchDTO.status",
+      "value" : "bind:Widgets.getDetailsForm4.formWidgets.CustomerSearchDTO_status.datavalue",
+      "type" : "java.lang.String"
+    }, {
+      "target" : "CustomerSearchDTO.type",
+      "value" : "bind:Widgets.getDetailsForm4.formWidgets.CustomerSearchDTO_type.datavalue",
+      "type" : "java.lang.String"
+    } ],
+    "type" : "com.wavemaker.teller_aira_prism.CustomerAccount.CustomerAccountDTO",
+    "service" : "CustomerAccount",
+    "operation" : "getDetails",
+    "operationId" : "CustomerAccount_CustomerAccountController_getDetails",
+    "serviceType" : "OpenAPIService",
+    "dataSet" : [ ],
+    "isList" : true,
+    "maxResults" : 20,
+    "onSuccess" : "svGetAccountDetailonSuccess(variable, data, options)",
+    "onError" : "svGetAccountDetailonError(variable, data, options)",
+    "startUpdate" : true,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false
+  },
+  "svGetBranchDetails" : {
+    "_id" : "wm-svGetBranchDetails-wm.CrudVariable-1762425162114",
+    "name" : "svGetBranchDetails",
+    "owner" : "Page",
+    "category" : "wm.CrudVariable",
+    "type" : "com.wavemaker.teller_aira_prism.teller_db.Branch",
+    "service" : "teller_db",
+    "operation" : "Branch",
+    "operationId" : "Branch",
+    "crudOperationId" : "teller_db.BranchController",
+    "operationType" : "list",
+    "serviceType" : "OpenAPIService",
+    "dataSet" : [ ],
+    "isList" : true,
+    "maxResults" : 20,
+    "startUpdate" : true,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "Branch",
+    "dataBinding" : { }
+  }
+}

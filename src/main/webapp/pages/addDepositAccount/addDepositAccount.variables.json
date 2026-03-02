@@ -1,0 +1,110 @@
+{
+  "stvAccountDetails" : {
+    "_id" : "wm-stvAccountDetails-wm.Variable-1762424121909",
+    "name" : "stvAccountDetails",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : {
+      "accountNumber" : "",
+      "status" : "",
+      "termDeposit" : "",
+      "rateOfInterest" : "",
+      "depositedAt" : "",
+      "maturedAt" : "",
+      "maturityAmount" : ""
+    },
+    "type" : "entry",
+    "isList" : false,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvAccountNumbers" : {
+    "_id" : "wm-stvAccountNumbers-wm.Variable-1762501460571",
+    "name" : "stvAccountNumbers",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "dataValue" : "1000010001"
+    }, {
+      "dataValue" : "1000010002"
+    }, {
+      "dataValue" : "1000010003"
+    }, {
+      "dataValue" : "1000010004"
+    }, {
+      "dataValue" : "1000010005"
+    }, {
+      "dataValue" : "1000010006"
+    }, {
+      "dataValue" : "1000010007"
+    } ],
+    "type" : "string",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvBranchesList" : {
+    "_id" : "wm-stvBranchesList-wm.Variable-1762503187508",
+    "name" : "stvBranchesList",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "dataValue" : "Auckland Central Branch"
+    }, {
+      "dataValue" : "Wellington CBD Branch"
+    }, {
+      "dataValue" : "Christchurch Main Branch"
+    }, {
+      "dataValue" : "Dunedin City Branch"
+    } ],
+    "type" : "string",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvCustomerDetails" : {
+    "_id" : "wm-stvCustomerDetails-wm.Variable-1762424578887",
+    "name" : "stvCustomerDetails",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : {
+      "accountNumber" : "",
+      "type" : "",
+      "firstName" : "",
+      "lastName" : "",
+      "activatedFrom" : "",
+      "activateTo" : "",
+      "CustomerId" : "",
+      "Branch" : "",
+      "Manager" : ""
+    },
+    "type" : "entry",
+    "isList" : false,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvManagerList" : {
+    "_id" : "wm-stvManagerList-wm.Variable-1762503296123",
+    "name" : "stvManagerList",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "dataValue" : "Alice Johnson MG-1224"
+    }, {
+      "dataValue" : "Bob Smith MG-1225"
+    }, {
+      "dataValue" : "Charlie Davis MG-1226"
+    }, {
+      "dataValue" : "Diana White MG-1227"
+    } ],
+    "type" : "string",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  }
+}

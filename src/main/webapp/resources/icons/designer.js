@@ -1,0 +1,1 @@
+export default {"teller":["fs-bank","fs-bill","fs-calculator","fs-card","fs-credit-card","fs-graph-decrease","fs-graph-increase","fs-home","fs-key","fs-login-password","fs-notifications","fs-receipt","fs-receipt-new","fs-search","fs-timer","fs-user","fs-user-new"]}

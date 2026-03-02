@@ -1,0 +1,6 @@
+{
+  "id" : "CustomerAccount",
+  "type" : "OpenAPIService",
+  "title" : "CustomerAccount",
+  "mockEnabled" : false
+}

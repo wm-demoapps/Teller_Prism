@@ -1,0 +1,271 @@
+{
+  "swagger" : "2.0",
+  "info" : {
+    "description" : "Swagger API documentation for CustomerAccount",
+    "version" : "2.0",
+    "title" : "CustomerAccountService Swagger Documentation",
+    "x-WM-USE_PROXY_FOR_WEB" : true,
+    "x-WM-USE_PROXY_FOR_MOBILE" : true,
+    "x-WM-SERVICE_ID" : "CustomerAccount",
+    "x-WM-SERVICE_TYPE" : "OpenAPIService",
+    "x-WM-USE_WITH_CREDENTIALS" : false
+  },
+  "host" : "dev-teller.onwavemaker.com",
+  "basePath" : "/services",
+  "tags" : [ {
+    "name" : "CustomerAccountController",
+    "description" : "controller class for java service execution",
+    "x-WM-FULLY_QUALIFIED_NAME" : "com.wavemaker.teller_aira_prism.CustomerAccount.CustomerAccountController",
+    "x-WM-VERSION" : "",
+    "x-WM-CONTROLLER_NAME" : "CustomerAccount"
+  } ],
+  "schemes" : [ "http", "https" ],
+  "paths" : {
+    "/customerAccount/details" : {
+      "post" : {
+        "tags" : [ "CustomerAccountController" ],
+        "operationId" : "CustomerAccount_CustomerAccountController_getDetails",
+        "parameters" : [ {
+          "in" : "body",
+          "name" : "CustomerSearchDTO",
+          "required" : true,
+          "schema" : {
+            "$ref" : "#/definitions/CustomerSearchDTO",
+            "x-WM-TYPE_ARGUMENTS" : [ ]
+          },
+          "x-WM-EDITABLE" : true,
+          "x-WM-UUID" : "635b9c4c-082c-404b-847d-031e104e6a00",
+          "x-WM-FULLY_QUALIFIED_TYPE" : "com.wavemaker.tellerservices.customeraccount.model.CustomerSearchDTO",
+          "x-WM-ORIGINAL-NAME" : "customerSearchDTO"
+        } ],
+        "responses" : {
+          "200" : {
+            "description" : "Success",
+            "schema" : {
+              "type" : "array",
+              "items" : {
+                "$ref" : "#/definitions/CustomerAccountDTO",
+                "x-WM-TYPE_ARGUMENTS" : [ ]
+              },
+              "x-WM-IS_LIST" : true
+            }
+          }
+        },
+        "x-WM-METHOD_NAME" : "CustomerAccount_CustomerAccountController_getDetails",
+        "x-WM-CRUD_OPERATION_ID" : "CustomerAccount.CustomerAccountController",
+        "x-WM-ACCESS_SPECIFIER" : "APP_ONLY",
+        "x-WM-OPERATION_TYPE" : "list"
+      },
+      "x-WM-BASE_PATH" : "/customerAccount",
+      "x-WM-TAG" : "CustomerAccountController",
+      "x-WM-RELATIVE_PATH" : "/details",
+      "x-WM-COMPLETE_PATH" : "${rest.CustomerAccount.scheme}://${rest.CustomerAccount.host}${rest.CustomerAccount.basepath}/customerAccount/details"
+    }
+  },
+  "definitions" : {
+    "LocalDateTime" : {
+      "properties" : {
+        "date" : {
+          "$ref" : "#/definitions/LocalDate",
+          "x-WM-TYPE_ARGUMENTS" : [ ]
+        },
+        "time" : {
+          "$ref" : "#/definitions/LocalTime",
+          "x-WM-TYPE_ARGUMENTS" : [ ]
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "com.wavemaker.teller_aira_prism.CustomerAccount.LocalDateTime",
+      "x-WM-TAGS" : [ "CustomerAccountController" ]
+    },
+    "LocalTime" : {
+      "properties" : {
+        "hour" : {
+          "type" : "string",
+          "format" : "byte"
+        },
+        "minute" : {
+          "type" : "string",
+          "format" : "byte"
+        },
+        "second" : {
+          "type" : "string",
+          "format" : "byte"
+        },
+        "nano" : {
+          "type" : "integer",
+          "format" : "int32"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "com.wavemaker.teller_aira_prism.CustomerAccount.LocalTime",
+      "x-WM-TAGS" : [ "CustomerAccountController" ]
+    },
+    "Address" : {
+      "properties" : {
+        "id" : {
+          "type" : "integer",
+          "format" : "int32"
+        },
+        "address1" : {
+          "type" : "string"
+        },
+        "address2" : {
+          "type" : "string"
+        },
+        "city" : {
+          "type" : "string"
+        },
+        "state" : {
+          "type" : "string"
+        },
+        "pin" : {
+          "type" : "string"
+        },
+        "createdAt" : {
+          "$ref" : "#/definitions/LocalDateTime",
+          "x-WM-TYPE_ARGUMENTS" : [ ]
+        },
+        "updatedAt" : {
+          "$ref" : "#/definitions/LocalDateTime",
+          "x-WM-TYPE_ARGUMENTS" : [ ]
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "com.wavemaker.teller_aira_prism.CustomerAccount.Address",
+      "x-WM-TAGS" : [ "CustomerAccountController" ]
+    },
+    "CustomerAccountDTO" : {
+      "properties" : {
+        "accountId" : {
+          "type" : "integer",
+          "format" : "int32"
+        },
+        "accountNumber" : {
+          "type" : "integer",
+          "format" : "int32"
+        },
+        "accountStatus" : {
+          "type" : "string"
+        },
+        "accountType" : {
+          "type" : "string"
+        },
+        "activatedFrom" : {
+          "type" : "string"
+        },
+        "activateTo" : {
+          "type" : "string"
+        },
+        "accountBranchName" : {
+          "type" : "string"
+        },
+        "accountBranchCode" : {
+          "type" : "string"
+        },
+        "accountBranchAddress" : {
+          "$ref" : "#/definitions/Address",
+          "x-WM-TYPE_ARGUMENTS" : [ ]
+        },
+        "customerId" : {
+          "type" : "string"
+        },
+        "firstName" : {
+          "type" : "string"
+        },
+        "lastName" : {
+          "type" : "string"
+        },
+        "phone" : {
+          "type" : "string"
+        },
+        "email" : {
+          "type" : "string"
+        },
+        "residentStatus" : {
+          "type" : "string"
+        },
+        "timeZone" : {
+          "type" : "string"
+        },
+        "idProof" : {
+          "type" : "string"
+        },
+        "customerAddress" : {
+          "$ref" : "#/definitions/Address",
+          "x-WM-TYPE_ARGUMENTS" : [ ]
+        },
+        "managerId" : {
+          "type" : "string"
+        },
+        "managerName" : {
+          "type" : "string"
+        },
+        "managerBranchAddress" : {
+          "$ref" : "#/definitions/Address",
+          "x-WM-TYPE_ARGUMENTS" : [ ]
+        },
+        "noOfDepositAccounts" : {
+          "type" : "integer",
+          "format" : "int32"
+        },
+        "depositAccountStatus" : {
+          "type" : "object",
+          "additionalProperties" : {
+            "type" : "integer",
+            "format" : "int32"
+          }
+        },
+        "currentBalance" : {
+          "type" : "number",
+          "format" : "double"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "com.wavemaker.teller_aira_prism.CustomerAccount.CustomerAccountDTO",
+      "x-WM-TAGS" : [ "CustomerAccountController" ]
+    },
+    "CustomerSearchDTO" : {
+      "properties" : {
+        "firstName" : {
+          "type" : "string"
+        },
+        "lastName" : {
+          "type" : "string"
+        },
+        "status" : {
+          "type" : "string"
+        },
+        "type" : {
+          "type" : "string"
+        },
+        "activatedFrom" : {
+          "type" : "string"
+        },
+        "activateTo" : {
+          "type" : "string"
+        },
+        "branchId" : {
+          "type" : "integer",
+          "format" : "int32"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "com.wavemaker.teller_aira_prism.CustomerAccount.CustomerSearchDTO",
+      "x-WM-TAGS" : [ "CustomerAccountController" ]
+    },
+    "LocalDate" : {
+      "properties" : {
+        "year" : {
+          "type" : "integer",
+          "format" : "int32"
+        },
+        "month" : {
+          "type" : "integer",
+          "format" : "int32"
+        },
+        "day" : {
+          "type" : "integer",
+          "format" : "int32"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "com.wavemaker.teller_aira_prism.CustomerAccount.LocalDate",
+      "x-WM-TAGS" : [ "CustomerAccountController" ]
+    }
+  }
+}

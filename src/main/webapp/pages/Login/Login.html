@@ -1,0 +1,101 @@
+<wm-page layouttype="one-column" columns="1" name="page1" pagetitle="Login">
+    <wm-content name="content1" height="100%">
+        <wm-page-content columnwidth="12" name="pagecontent" padding="0px" class="login"
+            backgroundimage="resources/images/imagelists/TellerLogin.bg.png" backgroundrepeat="repeat"
+            backgroundsize="cover">
+            <wm-container width="100%" height="100%" name="loginPageContainer" variant="default" direction="row" gap="4"
+                wrap="false" position="relative" alignment="middle-center">
+                <!-- <wm-container direction="column" alignment="top-left" gap="4" width="fill" height="100%"
+                    name="loginContainer" variant="default"> -->
+                <!-- <wm-container direction="row" alignment="top-left" gap="4" width="100%" height="100%"
+                    name="containerrow7" variant="default"> -->
+                <wm-container direction="row" alignment="middle-center" gap="4" width="fill" name="containerLogo"
+                    variant="default" height="hug" wrap="false" class="app-container-default" clipcontent="false">
+                    <wm-picture resizemode="cover" name="LoginpictureLogo" class="img-rounded" variant="default:rounded"
+                        picturesource="resources/images/imagelists/assets/teller_login_logo.svg"></wm-picture>
+                </wm-container>
+                <wm-container direction="row" alignment="middle-center" gap="4" width="fill" name="containerLoginform"
+                    variant="default" height="fill" padding="unset 50px">
+                    <wm-container name="containerinnerform" class="container-login-curve" backgroundcolor="#ffffff"
+                        color="#bdbdbd" variant="login-curve" height="hug" width="80%" padding="40px" direction="column"
+                        gap="10" wrap="false" alignment="top-left" clipcontent="false" overflow="No scrolling">
+                        <wm-container direction="row" alignment="middle-center" gap="4" width="60px" name="container39"
+                            class="container-keybg-round" variant="custom:keybg-round" clipcontent="false"
+                            height="60px">
+                            <wm-icon name="icon5" variant="default:lg" iconclass="teller fs-key" class="fa-lg">
+                            </wm-icon>
+                        </wm-container>
+                        <wm-label padding="unset" caption="Login" class="h1" type="p" name="label2"
+                            variant="default:h1"></wm-label>
+                        <wm-login name="loginForm" title="" autocomplete="nofill" width="100%">
+                            <wm-form name="form1" width="100%" class="p-0 panel-login">
+                                <wm-container direction="column" alignment="top-left" gap="16" width="fill"
+                                    name="containerlayout2" variant="default" class="app-container-default"
+                                    clipcontent="false">
+                                    <wm-container direction="row" alignment="top-left" gap="4" width="fill"
+                                        name="containerrow2" variant="default" class="app-container-default">
+                                        <wm-container direction="row" alignment="top-left" gap="4" width="100%"
+                                            name="containercolumn4" variant="default" class="app-container-default">
+                                            <wm-container class="app-container-default" name="container3" width="100%"
+                                                direction="column" gap="8" variant="default" wrap="false"
+                                                alignment="top-left">
+                                                <wm-label padding="unset" caption="UserName/Email"
+                                                    class="label-h5-14-semibold" type="p" name="label4"
+                                                    variant="h5-14-semibold"></wm-label>
+                                                <wm-text placeholder="Username" name="j_username"
+                                                    class="form-login-form" autocomplete="false" autocorrect="off"
+                                                    autocapitalize="off" updateon="default" required="true"
+                                                    datavalue="john.doe" variant="login-form"></wm-text>
+                                            </wm-container>
+                                        </wm-container>
+                                    </wm-container>
+                                    <wm-container direction="row" alignment="top-left" gap="4" width="100%"
+                                        name="containerrow3" variant="default" class="app-container-default"
+                                        clipcontent="false">
+                                        <wm-container direction="row" alignment="top-left" gap="4" width="100%"
+                                            name="containercolumn7" variant="default" class="app-container-default">
+                                            <wm-container class="app-container-default" name="container3" width="100%"
+                                                direction="column" gap="8" variant="default" wrap="false"
+                                                alignment="top-left" clipcontent="false">
+                                                <wm-label padding="unset" caption="Password"
+                                                    class="label-h5-14-semibold" type="p" name="label5"
+                                                    variant="h5-14-semibold"></wm-label>
+                                                <wm-text type="password" name="j_password" placeholder="Password"
+                                                    class="form-login-form" width="100%" autocomplete="true"
+                                                    autocorrect="off" autocapitalize="off" updateon="default"
+                                                    required="true" datavalue="Wavemaker@123" variant="login-form">
+                                                </wm-text>
+                                            </wm-container>
+                                        </wm-container>
+                                    </wm-container>
+                                    <wm-container direction="row" alignment="top-left" gap="4" width="fill"
+                                        name="containerrow6" variant="default" class="app-container-default">
+                                        <wm-container direction="row" alignment="middle-right" gap="4" width="100%"
+                                            name="containercolumn14" class="app-container-default" variant="default"
+                                            padding="5px unset unset unset">
+                                            <wm-anchor margin="unset 0.5em" name="anchor1" variant="info-semibold"
+                                                caption="Forgot password?" class="anchor-info-semibold"></wm-anchor>
+                                        </wm-container>
+                                    </wm-container>
+                                    <wm-container direction="row" alignment="top-left" gap="4" width="fill"
+                                        name="containerrow4" variant="default" class="app-container-default">
+                                        <wm-container direction="row" alignment="top-left" gap="4" width="100%"
+                                            name="containercolumn10" variant="default" class="app-container-default">
+                                            <wm-button type="submit" caption="Login" width="100%"
+                                                class="btn-filled btn-primary" name="loginButton"
+                                                variant="filled:primary"></wm-button>
+                                        </wm-container>
+                                    </wm-container>
+                                </wm-container>
+                            </wm-form>
+                        </wm-login>
+                        <wm-button class="btn-info-outlined" caption="Login with 4-digit code" type="button"
+                            margin="unset" name="button2" variant="info-outlined" width="100%"></wm-button>
+                    </wm-container>
+                </wm-container>
+                <!-- </wm-container> -->
+                <!-- </wm-container> -->
+            </wm-container>
+        </wm-page-content>
+    </wm-content>
+</wm-page>

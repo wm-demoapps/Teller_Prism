@@ -1,0 +1,26 @@
+{
+  "header" : {
+    "mapping" : {
+      "background" : {
+        "value" : "{color.background.@.value}"
+      },
+      "color" : {
+        "value" : "{color.on-background.@.value}"
+      },
+      "height" : {
+        "value" : "84px"
+      },
+      "padding" : {
+        "value" : "{space.5.value} {space.6.value}"
+      },
+      "border" : {
+        "width" : {
+          "value" : "0px"
+        }
+      },
+      "z-index" : {
+        "value" : "1"
+      }
+    }
+  }
+}

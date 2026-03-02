@@ -1,0 +1,172 @@
+<wm-page name="page" pagetitle="Customer Details"><wm-left-panel columnwidth="2" content="leftnav" navtype="rail" navheight="full" name="left_panel1"></wm-left-panel>
+<wm-content name="content">
+<!-- <wm-header content="header" name="header1"></wm-header> -->
+<wm-page-content columnwidth="10" name="pagecontent">
+<wm-container direction="row" alignment="top-left" gap="0" width="fill" name="containerMain" class="app-container-default" variant="default" height="hug" clipcontent="false">
+<wm-container direction="column" alignment="top-left" gap="4" name="containerViewDetails" class="app-container-default col-lg-4 col-md-4 col-xs-12" variant="default" wrap="false" clipcontent="false">
+<wm-container direction="row" alignment="middle-left" gap="12" width="fill" name="containerTop" class="border-bottom app-container-default p-5" variant="default" wrap="false" show="true">
+<wm-picture resizemode="cover" name="picture1" class="img-rounded" variant="default:rounded" width="38px" height="38px" picturesource="./resources/images/imagelists/assets/img.png"></wm-picture>
+<wm-container direction="column" alignment="top-left" gap="0" width="fill" name="container52" class="app-container-default" variant="default" wrap="false">
+<wm-label padding="unset" class="label-h5-14-semibold" type="p" name="label44" variant="h5-14-semibold" caption="bind:Variables.svgetByAccountNumber.dataSet.firstName + &quot; &quot; + Variables.svgetByAccountNumber.dataSet.lastName"></wm-label>
+<wm-label padding="unset" class="h6 text-muted" type="p" name="label43_1" variant="default:h6" caption="bind:Variables.svgetByAccountNumber.dataSet.customerId"></wm-label></wm-container>
+<wm-button class="p-2 btn-secondary-sm" caption="" type="button" margin="unset" name="button6" variant="secondary-sm" iconclass="wi wi-plus" on-click="Actions.goToPage_addDepositAccount.invoke()"></wm-button></wm-container>
+<wm-container direction="column" alignment="top-left" gap="4" width="fill" name="containerMainView" class="app-container-default py-3 px-5" variant="default" wrap="false" show="true">
+<wm-container direction="row" alignment="top-left" gap="4" width="fill" name="container53" class="app-container-default" variant="default" show="false">
+<wm-button class="btn-outlined btn-primary" caption="Edit Details" type="button" margin="unset" name="button1" variant="outlined:primary" width="100%" show="true"></wm-button></wm-container>
+<wm-container direction="row" alignment="top-left" gap="4" width="fill" name="containerTitle" class="app-container-default" variant="default" padding="unset unset 12px unset">
+<wm-label padding="unset" class="h4 bold" type="p" name="label41" variant="default:h4" caption="bind:&quot;Accounts&quot; + &quot;(&quot; + (Variables.svDepositAccounts.dataSet.length) + &quot;)&quot;"></wm-label></wm-container>
+<wm-container direction="row" alignment="top-left" gap="4" width="fill" name="containerList" class="app-container-default" variant="default">
+<wm-list listclass="list-group" template="true" template-name="Business Card" itemsperrow="xs-1 sm-1 md-1 lg-1" class="list-card" statehandler="none" name="stvCustomerViewDetailsList2" dataset="bind:Variables.svDepositAccounts.dataSet" navigation="None" direction="vertical" height="950px" variant="standard">
+<wm-listtemplate layout="media" name="listtemplate2">
+<wm-card name="card2" class="card-secondary" variant="secondary">
+<wm-card-content fontsize="0.8" fontunit="em" name="card_content2">
+<wm-container direction="column" alignment="top-left" gap="4" width="fill" name="containerTotal" class="app-container-default" variant="default" wrap="false">
+<wm-container direction="row" alignment="top-left" gap="4" width="fill" name="container1" class="app-container-default" variant="default" padding="unset unset 12px unset">
+<wm-container direction="column" alignment="top-left" gap="0" width="fill" name="container32" class="app-container-default" variant="default" wrap="false">
+<wm-label padding="unset" class="bold" type="p" name="label42" variant="default:p" caption="bind:Variables.stvCustomerViewDetails.dataSet[$i].name"></wm-label>
+<wm-label padding="unset" caption="bind:Variables.svDepositAccounts.dataSet.accountNumber + &quot;-&quot; + Variables.svDepositAccounts.dataSet.id" class="label-h6-bold text-muted" type="p" name="label58" variant="h6-bold"></wm-label>
+<wm-label padding="unset" class="p" type="p" name="label43" variant="default:p" caption="bind:Variables.stvCustomerViewDetails.dataSet[$i].type" show="false"></wm-label></wm-container>
+<!-- <wm-button class="btn-filled btn-secondary no-border"
+                                                    caption="View Details" type="button" margin="unset" name="button2"
+                                                    variant="filled:secondary"></wm-button> -->
+<wm-container direction="row" alignment="top-right" gap="4" width="fill" name="container46" class="app-container-default" variant="default">
+<wm-anchor margin="unset 0.5em" name="anchor1" caption="VIEW DETAILS" on-click="anchor1Click($event, widget, item, currentItemWidgets)" class="anchor-sm-10" variant="sm-10"></wm-anchor></wm-container></wm-container>
+<wm-container direction="column" alignment="top-left" gap="4" width="fill" name="container2" wrap="false" class="app-container-default" variant="default">
+<wm-container direction="column" alignment="top-left" gap="2" width="fill" name="containerTermDeposit" wrap="false" class="app-container-default" variant="default" padding="unset unset 12px unset">
+<wm-label padding="unset" class="h6 text-muted" type="p" name="label33" variant="default:h6" caption="Term Deposit"></wm-label>
+<wm-label padding="unset" class="label-h3-regular" type="p" name="label34" variant="h3-regular" caption="bind:Variables.svDepositAccounts.dataSet.termDeposit"></wm-label></wm-container>
+<wm-container direction="column" alignment="top-left" gap="2" width="fill" wrap="false" name="containerMaturityAmount" class="app-container-default" variant="default" padding="unset unset 12px unset">
+<wm-label padding="unset" class="h6 text-muted" type="p" variant="default:h6" name="label35" caption="Maturity Amount"></wm-label>
+<wm-label padding="unset" class="label-h3-regular" type="p" variant="h3-regular" name="label36" caption="bind:Variables.svDepositAccounts.dataSet.maturityAmount"></wm-label></wm-container></wm-container>
+<wm-container direction="row" alignment="top-left" gap="4" width="fill" name="container3" class="app-container-default" variant="default" padding="unset unset 12px unset">
+<wm-container direction="column" alignment="top-left" gap="4" width="fill" wrap="false" class="app-container-default" variant="default" name="containerCurrentValue" show="false">
+<wm-label padding="unset" class="p" type="p" variant="default:p" name="label37" caption="Current Value"></wm-label>
+<wm-label padding="unset" class="p bold" type="p" variant="default:p" name="label38" caption="bind:Variables.stvCustomerViewDetails.dataSet[$i].currentValue"></wm-label></wm-container>
+<wm-container direction="column" alignment="top-left" gap="2" width="fill" wrap="false" class="app-container-default" variant="default" name="containerTermDValue" height="fill">
+<wm-label padding="unset" class="h6 text-muted" type="p" variant="default:h6" name="label39" caption="Maturity Date"></wm-label>
+<wm-label padding="unset" class="label-h5-14-semibold" type="p" variant="h5-14-semibold" name="label40" caption="bind:Variables.svDepositAccounts.dataSet.maturedAt | toDate: 'dd/MM/yyyy'"></wm-label></wm-container></wm-container>
+<wm-container direction="column" alignment="top-left" gap="4" width="fill" name="containerSlider" class="container-bg-white rounded-1" variant="bg-white" wrap="false" padding="12px 12px 6px 12px">
+<wm-container direction="row" alignment="start" gap="auto" width="fill" name="containersliderLabel" class="app-container-default" variant="default" wrap="false">
+<wm-label padding="unset" caption="Time to maturity" class="label-ls-10-bold" type="p" name="label56" variant="ls-10-bold"></wm-label>
+<wm-label padding="unset" caption="bind:Variables.svDepositAccounts.dataSet.timeToMaturity" class="h6 text-muted" type="p" name="label57" variant="default:h6"></wm-label></wm-container>
+<wm-slider name="slider3" width="100%" show="false"></wm-slider>
+<wm-progress-bar datavalue="bind:25-Widgets.stvCustomerViewDetailsList2.currentItemWidgets.label57.caption[0]" name="progress_bar1" class="progress-bar-secondary" variant="secondary" maxvalue="25" displayformat="9%" captionplacement="hidden" width="100%"></wm-progress-bar></wm-container></wm-container></wm-card-content></wm-card></wm-listtemplate></wm-list></wm-container></wm-container></wm-container>
+<wm-container direction="column" alignment="top-left" gap="0" width="fill" name="containerDetailsMain" class="rounded-0 container-bg-gray" variant="bg-gray" wrap="false" height="fill">
+<wm-container direction="row" alignment="center" gap="auto" width="fill" name="containerlayout" class="app-container-default p-5" variant="default">
+<wm-container direction="row" alignment="middle-left" gap="0" width="fill" name="containerbreadcrumb" show="true">
+<wm-icon name="icon3_1" class="fa-sm" variant="default:sm" iconclass="teller fs-home" show="false"></wm-icon>
+<wm-breadcrumb dataset="bind:Variables.CustomersBreadCamp.dataSet" name="breadcrumb1" horizontalalign="left" on-beforenavigate="breadcrumb1Beforenavigate(widget, $item)" show="true" itemid="id" itemlabel="label" itemlink="link" class="attribute-based"></wm-breadcrumb></wm-container>
+<wm-container direction="row" alignment="middle-right" gap="0" width="fill" class="app-container-default" variant="default" name="container5" height="fill" wrap="false">
+<wm-container direction="row" alignment="middle-center" gap="16" width="hug" name="container78" class="app-container-default mx-2 px-2" variant="default">
+<wm-icon name="icon1" variant="sm-muted" iconclass="fs-search" class="icon-sm-muted"></wm-icon>
+<wm-icon variant="sm-muted" iconclass="teller fs-notifications" name="icon3" class="icon-sm-muted"></wm-icon></wm-container>
+<wm-container direction="row" alignment="middle-center" gap="8" width="hug" name="container79" padding="unset 16px unset unset">
+<wm-picture resizemode="cover" name="picture1" class="img-rounded" variant="default:rounded" picturesource="resources/images/imagelists/assets/Rectangle_20.png"></wm-picture>
+<wm-container direction="column" alignment="end" gap="auto" width="hug" name="container7" class="app-container-default" variant="default" height="hug" wrap="false">
+<wm-label padding="unset" class="label-h5-14-semibold" type="p" name="label1" variant="h5-14-semibold" caption="bind:Variables.loggedInUser.dataSet.name"></wm-label>
+<wm-popover popoverwidth="240" margin="unset 0.5em" name="popover1" caption="bind:Variables.loggedInUser.dataSet.roles[0]" content="partialSettings" variant="standard" class="anchor-admin"></wm-popover></wm-container></wm-container></wm-container></wm-container>
+<!-- <wm-container direction="row" alignment="center" gap="auto" width="fill" name="containerHeader"
+                        class="app-container-default" variant="default" content="HeaderPartial" wrap="false"></wm-container> -->
+<wm-container direction="column" alignment="top-left" gap="4" width="fill" name="containerDetails" class="mt-2 container-ContainerBgColor container-bg-gray" variant="bg-gray" wrap="false" show="bind:!isViewDetails" padding="20px">
+<wm-container direction="column" alignment="top-left" width="fill" name="containerDetailsSub" wrap="false" padding="4px" class="container-bg-white rounded-2" variant="bg-white">
+<wm-container direction="column" alignment="top-left" gap="4" width="fill" name="containerPanel" wrap="false" class="app-container-default" variant="default">
+<wm-panel iconclass="" autoclose="outsideClick" title="General Details" name="panelGeneralDetails" class="panel panel-no-shadow" variant="default:default" expanded="true" closable="false" show="true">
+<wm-container direction="row" alignment="top-left" gap="4" width="fill" name="container77" class="app-container-default" variant="default"></wm-container>
+<wm-container direction="column" alignment="top-left" gap="24" width="fill" name="containerGeneralDetails" class="app-outlined-container rounded " variant="outlined" wrap="false" padding="22px 20px">
+<wm-container direction="row" alignment="top-center" gap="4" width="fill" name="containerGeneralDetailsRowOne" wrap="false" class="app-container-default" variant="default">
+<wm-container direction="column" alignment="top-left" gap="4" width="fill" name="containerone" wrap="false" class="app-container-default" variant="default">
+<wm-label padding="unset" type="p" name="labelPhone" variant="text:muted" caption="Phone" class="text-muted"></wm-label>
+<wm-label padding="unset" class="label-h5-14-semibold" type="p" name="labelPhoneNumberValue" variant="h5-14-semibold" caption="bind:Variables.svgetByAccountNumber.dataSet.customer.phone"></wm-label></wm-container>
+<wm-container direction="column" alignment="top-left" gap="4" width="fill" wrap="false" name="containertwo" class="app-container-default" variant="default">
+<wm-label padding="unset" type="p" variant="text:muted" name="labelEmail" caption="Email" class="text-muted"></wm-label>
+<wm-label padding="unset" class="label-h5-14-semibold" type="p" variant="h5-14-semibold" name="labelEmailV" caption="bind:Variables.svgetByAccountNumber.dataSet.customer.email"></wm-label></wm-container>
+<wm-container direction="column" alignment="top-left" gap="4" width="fill" wrap="false" name="containerThree" class="app-container-default" variant="default">
+<wm-label padding="unset" type="p" variant="text:muted" name="labelID" caption="ID" class="text-muted"></wm-label>
+<wm-label padding="unset" class="label-h5-14-semibold" type="p" variant="h5-14-semibold" name="labelIDV" caption="bind:Variables.svgetByAccountNumber.dataSet.customer.idProof"></wm-label></wm-container>
+<wm-container direction="column" alignment="top-left" gap="4" width="fill" wrap="false" name="containerFour" class="app-container-default" variant="default">
+<wm-label padding="unset" type="p" variant="text:muted" name="labelLocation" caption="Location" class="text-muted"></wm-label>
+<wm-label padding="unset" class="label-h5-14-semibold" type="p" variant="h5-14-semibold" name="labelLocationV" caption="bind:Variables.svgetByAccountNumber.dataSet.customer.address.city"></wm-label></wm-container></wm-container>
+<wm-container direction="row" alignment="top-left" gap="4" width="fill" name="containerGeneralDetailsRowTwo" class="app-container-default" variant="default">
+<wm-container direction="column" alignment="top-left" gap="4" width="fill" name="containerFive" wrap="false" class="app-container-default" variant="default">
+<wm-label padding="unset" type="p" name="labelTimeZone" variant="text:muted" caption="TimeZone" class="text-muted"></wm-label>
+<wm-label padding="unset" class="label-h5-14-semibold" type="p" name="labelTimeZoneV" variant="h5-14-semibold" caption="bind:Variables.svgetByAccountNumber.dataSet.customer.timeZone"></wm-label></wm-container>
+<wm-container direction="column" alignment="top-left" gap="4" width="fill" name="containerSix" wrap="false" class="app-container-default" variant="default">
+<wm-label padding="unset" type="p" name="labelResident" variant="text:muted" caption="Resident Status" class="text-muted"></wm-label>
+<wm-label padding="unset" class="label-h5-14-semibold" type="p" name="labelResidentV" variant="h5-14-semibold" caption="bind:Variables.svgetByAccountNumber.dataSet.customer.residentStatus  | custom: 'capString'"></wm-label></wm-container>
+<wm-container direction="row" alignment="top-left" gap="4" width="fill" class="app-container-default" variant="default" name="container29"></wm-container>
+<wm-container direction="row" alignment="top-left" gap="4" width="fill" class="app-container-default" variant="default" name="container30"></wm-container></wm-container></wm-container></wm-panel>
+<wm-container direction="row" alignment="top-left" gap="4" width="fill" name="containerRelationShipDetails" variant="default">
+<wm-panel iconclass="" autoclose="outsideClick" title="RelationShip Details" name="panelRelationShipDetails" class="panel panel-no-shadow" variant="default:default" expanded="true" closable="false" show="true">
+<wm-container direction="column" alignment="top-left" gap="24" width="fill" name="containerGeneralDetails" class="app-outlined-container rounded " variant="outlined" wrap="false" padding="20px 22px">
+<wm-container direction="row" alignment="top-center" gap="4" width="fill" name="containerRelationShipDetailsRow1" wrap="false" class="app-container-default" variant="default">
+<wm-container direction="column" alignment="top-left" gap="4" width="fill" name="containerone" wrap="false" class="app-container-default" variant="default">
+<wm-label padding="unset" type="p" name="labelCustomerSince" variant="text:muted" caption="Customer Since" class="text-muted"></wm-label>
+<wm-label padding="unset" class="label-h5-14-semibold" type="p" name="labelCustomerSincealue" variant="h5-14-semibold" caption="bind:Variables.svgetByAccountNumber.dataSet.customer.createdAt | toDate: 'yyyy-MM-dd'"></wm-label></wm-container>
+<wm-container direction="column" alignment="top-left" gap="4" width="fill" wrap="false" name="containertwo" class="app-container-default" variant="default">
+<wm-label padding="unset" type="p" variant="text:muted" name="labelCustomerValue" caption="Customer Value" class="text-muted"></wm-label>
+<wm-label padding="unset" class="label-h5-14-semibold" type="p" variant="h5-14-semibold" name="labelCustomerV" caption="$78,567.76"></wm-label></wm-container>
+<wm-container direction="column" alignment="top-left" gap="4" width="fill" wrap="false" name="containerThree" class="app-container-default" variant="default">
+<wm-label padding="unset" type="p" variant="text:muted" name="labelStatus" caption="Status" class="text-muted"></wm-label>
+<wm-label padding="unset" class="label-h5-14-semibold" type="p" variant="h5-14-semibold" name="labelStatusV" caption="bind:Variables.svgetByAccountNumber.dataSet.status | custom: 'capString'"></wm-label></wm-container>
+<wm-container direction="column" alignment="top-left" gap="4" width="fill" wrap="false" name="containerFour" class="app-container-default" variant="default">
+<wm-label padding="unset" type="p" variant="text:muted" name="labelAccounts" caption="No. of Accounts" class="text-muted"></wm-label>
+<wm-label padding="unset" class="label-h5-14-semibold" type="p" variant="h5-14-semibold" name="labelAccountsV" caption="bind:Variables.svDepositAccounts.dataSet.length"></wm-label></wm-container></wm-container>
+<wm-container direction="row" alignment="top-left" gap="4" width="fill" name="containerRelationShipDetailsRow2" class="app-container-default" variant="default">
+<wm-container direction="column" alignment="top-left" gap="4" width="fill" name="containerFive" wrap="false" class="app-container-default" variant="default">
+<wm-label padding="unset" type="p" name="labelBranch" variant="text:muted" caption="Branch" class="text-muted"></wm-label>
+<wm-label padding="unset" class="label-h5-14-semibold" type="p" name="labelActiveV" variant="h5-14-semibold" caption="bind:Variables.svgetByAccountNumber.dataSet.branch.name"></wm-label></wm-container>
+<wm-container direction="column" alignment="top-left" gap="4" width="fill" wrap="false" class="app-container-default" variant="default" name="container27">
+<wm-label padding="unset" type="p" variant="text:muted" caption="Branch Code" name="labelBranchCode" class="text-muted"></wm-label>
+<wm-label padding="unset" class="label-h5-14-semibold" type="p" variant="h5-14-semibold" caption="bind:Variables.svgetByAccountNumber.dataSet.branch.code" name="labelBranchcodeValue"></wm-label></wm-container>
+<wm-container direction="column" alignment="top-left" gap="4" width="fill" wrap="false" class="app-container-default" variant="default" name="container28_1">
+<wm-label padding="unset" type="p" variant="text:muted" caption="Relationship Manager" name="label27" class="text-muted"></wm-label>
+<wm-label padding="unset" class="label-h5-14-semibold" type="p" variant="h5-14-semibold" caption="bind:Variables.svgetByAccountNumber.dataSet.manager.name" name="label28"></wm-label></wm-container>
+<wm-container direction="column" alignment="top-left" gap="4" width="fill" wrap="false" class="app-container-default" variant="default" name="container29_1">
+<wm-label padding="unset" type="p" variant="text:muted" caption="Relationship Manager ID" name="label29" class="text-muted"></wm-label>
+<wm-label padding="unset" class="label-h5-14-semibold" type="p" variant="h5-14-semibold" caption="bind:Variables.svgetByAccountNumber.dataSet.managerId" name="label30"></wm-label></wm-container></wm-container>
+<wm-container direction="row" alignment="top-left" gap="4" width="fill" class="app-container-default" variant="default" name="containerRelationShipDetailsRow3">
+<wm-container direction="column" alignment="top-left" gap="4" width="fill" wrap="false" class="app-container-default" variant="default" padding="unset 98px unset unset" name="container31">
+<wm-label padding="unset" type="p" variant="text:muted" caption="Branch Address" name="label31" class="text-muted"></wm-label>
+<wm-label padding="unset" class="label-h5-14-semibold" type="p" variant="h5-14-semibold" caption="bind:Variables.svgetByAccountNumber.dataSet.customer.address.address1 + ', ' + Variables.svgetByAccountNumber.dataSet.branch.address.address2 + ', ' + Variables.svgetByAccountNumber.dataSet.branch.address.city + ', ' + Variables.svgetByAccountNumber.dataSet.branch.address.state + ', ' + Variables.svgetByAccountNumber.dataSet.branch.address.pin" name="label32"></wm-label></wm-container>
+<wm-container direction="row" alignment="top-left" gap="4" width="fill" class="app-container-default" variant="default" name="container35"></wm-container>
+<wm-container direction="row" alignment="top-left" gap="4" width="fill" class="app-container-default" variant="default" name="container36"></wm-container></wm-container></wm-container></wm-panel></wm-container></wm-container>
+<wm-container direction="row" alignment="top-left" width="fill" name="containerChartMain" class="app-container-default rounded p-4" variant="default">
+<wm-container direction="column" alignment="top-left" gap="4" width="fill" name="containerchartone" wrap="false" class="app-container-default" variant="default">
+<wm-container direction="row" alignment="top-left" gap="4" width="fill" name="containerlabel" class="app-container-default" variant="default" padding="unset unset 12px unset">
+<wm-label padding="unset" class="bold h4" type="p" name="label42_1" variant="default:p" caption="Spend Trends"></wm-label></wm-container>
+<wm-container direction="column" alignment="top-left" gap="4" width="fill" name="container54" wrap="false" class="app-outlined-container rounded " padding="30px unset unset unset" variant="outlined">
+<wm-container class="col-md-9 app-container-default" name="containerSwitch" variant="default" alignment="middle-center" width="fill">
+<wm-switch datavalue="bind:Variables.stvChartRange.dataSet[1]" name="switch1" dataset="bind:Variables.stvChartRange.dataSet" datafield="All Fields" displayfield="name" on-change="switch1Change($event, widget, newVal, oldVal)" variant="standard" class="btn-switch"></wm-switch></wm-container>
+<wm-chart type="Area" title="" height="200px" iconclass="" name="chart1" width="100%" dataset="bind:Variables.stvAccountTransactionHistory.dataSet" xaxisdatakey="formattedTransactedAt" yaxisdatakey="amount" showlegend="hide" on-beforerender="chart1Beforerender(widget, chartInstance)"></wm-chart></wm-container></wm-container></wm-container></wm-container></wm-container>
+<wm-container direction="column" alignment="top-left" width="fill" name="containerViewDetailsShow" class="mt-2 app-container-default" variant="default" wrap="false" padding="20px 24px" show="bind:isViewDetails">
+<wm-container direction="column" alignment="top-left" gap="20" width="fill" name="containerViewDetailsSub" wrap="false" class="rounded container-ContainerBgColor" variant="ContainerBgColor" padding="20px">
+<wm-container direction="row" alignment="start" gap="auto" width="fill" name="containerviewDetailsFirstRow" class="app-container-default" variant="default">
+<wm-container direction="column" alignment="top-left" gap="20" width="hug" name="container79_1" variant="default" wrap="false">
+<wm-container direction="row" alignment="middle-left" gap="4" width="fill" name="container59" wrap="false" class="app-container-default" variant="default" clipcontent="false">
+<wm-label padding="unset" class="label-bl-16-bold" type="p" name="label47" variant="bl-16-bold" caption="bind:Widgets.stvCustomerViewDetailsList2.selectedItemWidgets.label42.caption"></wm-label>
+<wm-label padding="unset" class="text-muted label-h5-14-semibold" type="p" name="label46" variant="h5-14-semibold" caption="bind:&quot;| &quot; +Widgets.stvCustomerViewDetailsList2.selectedItemWidgets.label43.caption"></wm-label>
+<wm-label padding="unset" class="text-muted label-h5-14-semibold" type="p" name="label45" variant="h5-14-semibold" caption="bind:&quot;| &quot; + &quot;xxxx-xxxx-xxxx-4559&quot;"></wm-label></wm-container>
+<wm-container direction="row" alignment="middle-left" gap="4" width="fill" name="container60" clipcontent="false">
+<wm-button class="btn-outlined btn-secondary px-4" caption="Suspend Account" type="button" margin="unset" name="button2" variant="outlined:secondary"></wm-button>
+<wm-button class="btn-outlined btn-secondary px-4" caption="Flag Account" type="button" margin="unset" variant="outlined:secondary" name="button3"></wm-button>
+<wm-button class="btn-outlined btn-secondary px-4" caption="Change Interest Rate" type="button" margin="unset" variant="outlined:secondary" name="button4"></wm-button>
+<wm-button class="btn-filled btn-primary px-4" caption="Change Maturity Date" type="button" margin="unset" variant="filled:primary" name="button5"></wm-button></wm-container></wm-container></wm-container>
+<wm-container direction="row" alignment="middle-center" gap="4" width="fill" name="containerviewDetailsSecondRow" wrap="false" class="border rounded p-6 app-container-default" variant="default">
+<wm-container direction="column" alignment="top-center" gap="4" width="fill" name="containerone1" wrap="false" class="app-container-default" variant="default">
+<wm-label padding="unset" type="p" name="labelPhone" variant="text:muted" caption="Term Deposit" class="text-muted"></wm-label>
+<wm-label padding="unset" class="h3 bold" type="p" name="labelPhoneNumberValue" variant="default:h3" caption="bind:Widgets.stvCustomerViewDetailsList2.selectedItemWidgets.label34.caption"></wm-label></wm-container>
+<wm-container direction="row" alignment="middle-left" gap="0" width="hug" name="container71" class="app-container-default" variant="default">
+<wm-icon name="icon2" class="icon-sm-mutedcolor" variant="sm-mutedcolor" iconclass="wm-sl-l sl-subtract fa-rotate-90 fa-5x"></wm-icon></wm-container>
+<wm-container direction="column" alignment="top-center" gap="4" width="fill" wrap="false" name="containertwo2" class="app-container-default" variant="default">
+<wm-label padding="unset" type="p" variant="text:muted" name="labelEmail" caption="Maturity Amount" class="text-muted"></wm-label>
+<wm-label padding="unset" class="h3 bold" type="p" variant="default:h3" name="labelEmailV" caption="bind:Widgets.stvCustomerViewDetailsList2.selectedItemWidgets.label36.caption"></wm-label></wm-container>
+<wm-container direction="row" alignment="top-left" gap="0" width="hug" class="app-container-default" variant="default" name="container72">
+<wm-icon class="icon-sm-mutedcolor" variant="sm-mutedcolor" iconclass="wm-sl-l sl-subtract fa-rotate-90 fa-5x" name="icon3"></wm-icon></wm-container>
+<wm-container direction="column" alignment="top-center" gap="4" width="fill" wrap="false" name="containerThree3" class="app-container-default" variant="default">
+<wm-label padding="unset" type="p" variant="text:muted" name="labelID" caption="Current Value" class="text-muted"></wm-label>
+<wm-label padding="unset" class="h3 bold" type="p" variant="default:h3" name="labelIDV" caption="bind:Widgets.stvCustomerViewDetailsList2.selectedItemWidgets.label38.caption"></wm-label></wm-container>
+<wm-container direction="row" alignment="top-left" gap="0" width="hug" class="app-container-default" variant="default" name="container73">
+<wm-icon class="icon-sm-mutedcolor" variant="sm-mutedcolor" iconclass="wm-sl-l sl-subtract fa-rotate-90 fa-5x" name="icon4"></wm-icon></wm-container>
+<wm-container direction="column" alignment="top-center" gap="4" width="fill" wrap="false" name="containerFour4" class="app-container-default" variant="default">
+<wm-label padding="unset" type="p" variant="text:muted" name="labelLocation" caption="Maturity Date" class="text-muted"></wm-label>
+<wm-label padding="unset" class="h3 bold" type="p" variant="default:h3" name="labelLocationV" caption="bind:Widgets.stvCustomerViewDetailsList2.selectedItemWidgets.label40.caption"></wm-label></wm-container></wm-container></wm-container></wm-container></wm-container></wm-container></wm-page-content></wm-content></wm-page>

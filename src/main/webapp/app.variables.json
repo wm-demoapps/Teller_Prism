@@ -1,0 +1,199 @@
+{
+  "appNotification" : {
+    "_id" : "wm-appErrorHandler-wm.NotificationVariable-1454664620943",
+    "name" : "appNotification",
+    "owner" : "App",
+    "category" : "wm.NotificationVariable",
+    "dataBinding" : [ {
+      "target" : "class",
+      "value" : "Error",
+      "type" : "list"
+    }, {
+      "target" : "toasterPosition",
+      "value" : "bottom right",
+      "type" : "list"
+    } ],
+    "operation" : "toast"
+  },
+  "CustomersBreadCamp" : {
+    "_id" : "wm-CustomersBreadCamp-wm.Variable-1772191427492",
+    "name" : "CustomersBreadCamp",
+    "owner" : "App",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "label" : "Home",
+      "icon" : "teller fs-home",
+      "link" : "#/CustomerSearch",
+      "id" : "CustomerSearch",
+      "children" : [ {
+        "label" : "Customers",
+        "icon" : "teller fs-home",
+        "link" : "#/customerDetails",
+        "id" : "customerDetails",
+        "children" : [ ]
+      } ]
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "goToPage_addDepositAccount" : {
+    "_id" : "wm-goToPage_addDepositAccount-wm.NavigationVariable-1762415540374",
+    "name" : "goToPage_addDepositAccount",
+    "owner" : "App",
+    "category" : "wm.NavigationVariable",
+    "dataBinding" : [ ],
+    "operation" : "gotoPage",
+    "pageName" : "addDepositAccount",
+    "dataSet" : [ ],
+    "pageTransitions" : "none"
+  },
+  "goToPage_customerDetails" : {
+    "_id" : "wm-goToPage_customerDetails-wm.NavigationVariable-1762424954858",
+    "name" : "goToPage_customerDetails",
+    "owner" : "App",
+    "category" : "wm.NavigationVariable",
+    "dataBinding" : [ {
+      "target" : "pageName",
+      "value" : "customerDetails",
+      "type" : "string"
+    } ],
+    "operation" : "gotoPage",
+    "pageName" : "customerDetails",
+    "dataSet" : [ {
+      "type" : "integer",
+      "target" : "accNumber",
+      "value" : "bind:Widgets.stvAccountDetailsTable1.selecteditem.accountNumber"
+    }, {
+      "type" : "string",
+      "target" : "custID",
+      "value" : "bind:Widgets.stvAccountDetailsTable1.selecteditem.customerId"
+    } ],
+    "pageTransitions" : "none"
+  },
+  "goToPage_CustomerSearch" : {
+    "_id" : "wm-goToPage_CustomerSearch-wm.NavigationVariable-1762422664137",
+    "name" : "goToPage_CustomerSearch",
+    "owner" : "App",
+    "category" : "wm.NavigationVariable",
+    "dataBinding" : [ ],
+    "operation" : "gotoPage",
+    "pageName" : "CustomerSearch",
+    "dataSet" : [ ],
+    "pageTransitions" : "none"
+  },
+  "goToPage_Main" : {
+    "_id" : "wm-wm.NavigationVariable1389180517517",
+    "name" : "goToPage_Main",
+    "owner" : "App",
+    "category" : "wm.NavigationVariable",
+    "operation" : "gotoPage",
+    "pageName" : "Main"
+  },
+  "goToPage_sample" : {
+    "_id" : "wm-goToPage_sample-wm.NavigationVariable-1763377185723",
+    "name" : "goToPage_sample",
+    "owner" : "App",
+    "category" : "wm.NavigationVariable",
+    "dataBinding" : [ ],
+    "operation" : "gotoPage",
+    "pageName" : "sample",
+    "dataSet" : [ ],
+    "pageTransitions" : "none"
+  },
+  "loggedInUser" : {
+    "_id" : "wm-loggedInUser-wm.Variable-1762412667857",
+    "name" : "loggedInUser",
+    "owner" : "App",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : {
+      "name" : "",
+      "id" : "",
+      "tenantId" : "",
+      "isAuthenticated" : false,
+      "isSecurityEnabled" : true,
+      "roles" : [ ]
+    },
+    "type" : "string",
+    "isList" : false,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "loginAction" : {
+    "_id" : "wm-loginAction-wm.LoginVariable-1762412667856",
+    "name" : "loginAction",
+    "owner" : "App",
+    "category" : "wm.LoginVariable",
+    "dataBinding" : [ ],
+    "dataSet" : {
+      "j_username" : "",
+      "j_password" : "",
+      "j_rememberme" : false
+    },
+    "type" : "string",
+    "saveInPhonegap" : false,
+    "startUpdate" : false,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "spinnerContext" : "page",
+    "useDefaultSuccessHandler" : true
+  },
+  "logoutAction" : {
+    "_id" : "wm-logoutAction-wm.LogoutVariable-1762412667857",
+    "name" : "logoutAction",
+    "owner" : "App",
+    "category" : "wm.LogoutVariable",
+    "type" : "string",
+    "saveInPhonegap" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "redirectTo" : "Login",
+    "useDefaultSuccessHandler" : true
+  },
+  "supportedLocale" : {
+    "_id" : "wm-wm.Variable1402640443182",
+    "name" : "supportedLocale",
+    "owner" : "App",
+    "category" : "wm.Variable",
+    "dataSet" : {
+      "en" : "English"
+    },
+    "type" : "string",
+    "isList" : false,
+    "saveInPhonegap" : false
+  },
+  "svTransactionHistory" : {
+    "_id" : "wm-svTransactionHistory-wm.CrudVariable-1762498151460",
+    "name" : "svTransactionHistory",
+    "owner" : "App",
+    "category" : "wm.CrudVariable",
+    "type" : "com.wavemaker.teller_aira_prism.teller_db.TransactionHistory",
+    "service" : "teller_db",
+    "operation" : "TransactionHistory",
+    "operationId" : "TransactionHistory",
+    "crudOperationId" : "teller_db.TransactionHistoryController",
+    "operationType" : "list",
+    "serviceType" : "OpenAPIService",
+    "dataSet" : [ ],
+    "isList" : true,
+    "maxResults" : 20,
+    "onSuccess" : "svTransactionHistoryonSuccess(variable, data, options)",
+    "startUpdate" : true,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "TransactionHistory",
+    "dataBinding" : {
+      "list" : [ {
+        "target" : "size",
+        "value" : "500",
+        "type" : "integer"
+      } ]
+    }
+  }
+}

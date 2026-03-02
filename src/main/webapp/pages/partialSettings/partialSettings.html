@@ -1,0 +1,14 @@
+<wm-partial name="partial1">
+    <wm-container direction="column" alignment="top-left" gap="4" width="fill" name="container1"
+        class="app-container-default" variant="default" wrap="false" padding="unset 10px">
+        <wm-container direction="row" alignment="center" gap="auto" width="fill" name="container4"
+            class="app-container-default" variant="default" height="fill" show="false">
+            <wm-label padding="unset" class="p" type="p" name="label1" variant="default:p"
+                caption="Switch to Dark theme?"></wm-label>
+            <wm-checkbox caption="Toggle" type="toggle" name="toggle1"
+                on-change="toggle1Change($event, widget, newVal, oldVal)"></wm-checkbox>
+        </wm-container>
+        <wm-button class="btn-filled btn-primary bold" caption="Logout" type="button" margin="unset" name="button2"
+            variant="filled:primary" width="100%" on-click="Actions.logoutAction.invoke()"></wm-button>
+    </wm-container>
+</wm-partial>

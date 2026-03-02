@@ -1,0 +1,369 @@
+<wm-page name="page" pagetitle="Add Deposit Account">
+    <wm-content name="content" height="100%">
+        <wm-page-content columnwidth="12" name="pagecontent">
+            <wm-container direction="row" alignment="middle-left" width="fill" name="container1"
+                class="container-bg-white border-bottom" variant="bg-white" height="80px" padding="12px 20px">
+                <wm-container direction="row" alignment="middle-left" gap="4" width="fill" name="container7_1"
+                    class="app-container-default" variant="default" height="fill" padding="unset 20px">
+                    <wm-picture resizemode="cover" name="picture2" class="img-rounded" variant="default:rounded"
+                        picturesource="resources/images/imagelists/assets/Infido.png" width="40" height="27">
+                    </wm-picture>
+                </wm-container>
+                <wm-container direction="row" alignment="middle-right" gap="12" width="fill"
+                    class="app-container-default" variant="default" name="container5" padding="unset 20px"
+                    height="fill">
+                    <wm-container direction="column" alignment="middle-left" gap="4" width="hug" name="container10"
+                        class="container-bg-gray" variant="bg-gray" height="hug" wrap="false" padding="8px">
+                        <wm-icon name="icon1" variant="sm-mutedcolor" iconclass="fs-search" class="icon-sm-mutedcolor">
+                        </wm-icon>
+                    </wm-container>
+                    <wm-container direction="column" alignment="middle-left" gap="4" width="hug"
+                        class="container-bg-gray app-container-default" variant="default" height="hug" wrap="false"
+                        padding="8px" name="container11">
+                        <wm-icon variant="sm-mutedcolor" iconclass="fs-notifications" name="icon3"
+                            class="icon-sm-mutedcolor"></wm-icon>
+                    </wm-container>
+                    <wm-container direction="row" alignment="start" gap="auto" width="hug" name="container12">
+                        <wm-picture resizemode="cover" name="picture1" class="img-rounded" variant="default:rounded"
+                            picturesource="resources/images/imagelists/assets/Rectangle_20.png" height="100%">
+                        </wm-picture>
+                        <wm-container direction="column" alignment="start" gap="auto" width="hug" name="container7"
+                            class="app-container-default" variant="default" height="hug" wrap="false"
+                            padding="unset unset unset 4px">
+                            <wm-label padding="unset" class="p" type="p" name="label1" variant="default:p"
+                                caption="bind:Variables.loggedInUser.dataSet.name"></wm-label>
+                            <wm-popover popoverwidth="240" margin="unset 0.5em" name="popover1"
+                                caption="bind:Variables.loggedInUser.dataSet.roles[0]" content="partialSettings"
+                                class="popover-no-min-height" variant="no-min-height"></wm-popover>
+                        </wm-container>
+                    </wm-container>
+                </wm-container>
+            </wm-container>
+            <wm-container direction="column" alignment="top-left" gap="4" width="fill" name="container5_1"
+                class="container-bg-white" variant="bg-white" height="hug" wrap="false">
+                <wm-container direction="column" alignment="top-left" gap="4" width="fill" name="container13"
+                    class="app-container-default" variant="default" wrap="false">
+                    <wm-prefab prefabname="AddDeposit" name="AddDeposit1" accountnumberinput="bind:pageParams.accNumber"
+                        width="100%"></wm-prefab>
+                    <wm-icon name="icon3_1" class="fa-lg" variant="default:lg"
+                        iconclass="fs-bank h2 margin-0 text-secondary" show="false"></wm-icon>
+                    <wm-label padding="unset" caption="Open Deposit Account" class="p" type="p" name="label2"
+                        variant="default:p" show="false"></wm-label>
+                </wm-container>
+                <wm-wizard type="static" stepstyle="justified" class="number vertical" name="wizard1" show="false">
+                    <wm-wizardstep name="wizardstep1" iconclass="" title="Account Details">
+                        <wm-container direction="row" alignment="middle-center" gap="4" width="fill" name="container7_2"
+                            class="app-container-default" variant="default" padding="unset 200px" height="fill">
+                            <wm-form errormessage="" captionposition="top" title="Account Details"
+                                enctype="application/x-www-form-urlencoded" method="post"
+                                dataset="bind:Variables.stvAccountDetails.dataSet" captionalign="left"
+                                name="stvAccountDetailsForm1" height="100%">
+                                <wm-layoutgrid columns="2" name="layoutgrid1">
+                                    <wm-gridrow name="gridrow1">
+                                        <wm-gridcolumn columnwidth="6" name="gridcolumn1">
+                                            <wm-form-field name="accountNumber" displayname="Account Number" show="true"
+                                                type="string" key="accountNumber" widget="select"
+                                                dataset="bind:Variables.stvAccountNumbers.dataSet"
+                                                displayfield="dataValue" required="true"></wm-form-field>
+                                        </wm-gridcolumn>
+                                        <wm-gridcolumn columnwidth="6" name="gridcolumn2">
+                                            <wm-form-field name="status" displayname="Status" show="true"
+                                                placeholder="Enter text" type="string" key="status" widget="text"
+                                                inputtype="text" readonly="true" defaultvalue="active" required="true">
+                                            </wm-form-field>
+                                        </wm-gridcolumn>
+                                    </wm-gridrow>
+                                    <wm-gridrow name="gridrow2">
+                                        <wm-gridcolumn columnwidth="6" name="gridcolumn3">
+                                            <wm-form-field name="termDeposit" displayname="Term Deposit ($)" show="true"
+                                                placeholder="Enter text" type="string" key="termDeposit" widget="text"
+                                                inputtype="text" readonly="false" required="true"></wm-form-field>
+                                        </wm-gridcolumn>
+                                        <wm-gridcolumn columnwidth="6" name="gridcolumn4">
+                                            <wm-form-field name="rateOfInterest" displayname="Rate Of Interest (%)"
+                                                show="true" placeholder="Enter text" type="string" key="rateOfInterest"
+                                                widget="text" inputtype="text" readonly="false" required="true">
+                                            </wm-form-field>
+                                        </wm-gridcolumn>
+                                    </wm-gridrow>
+                                    <wm-gridrow name="gridrow3">
+                                        <wm-gridcolumn columnwidth="6" name="gridcolumn5">
+                                            <wm-form-field name="depositedAt" displayname="Deposited At" show="true"
+                                                placeholder="Select date" type="string" key="depositedAt" widget="date"
+                                                datepattern="MMM d, y" outputformat="yyyy-MM-dd" readonly="false"
+                                                showdateformatasplaceholder="true" defaultvalue="CURRENT_DATE"
+                                                required="true"></wm-form-field>
+                                        </wm-gridcolumn>
+                                        <wm-gridcolumn columnwidth="6" name="gridcolumn6">
+                                            <wm-form-field name="maturedAt" displayname="Matured At" show="true"
+                                                placeholder="Select date" type="string" key="maturedAt" widget="date"
+                                                datepattern="MMM d, y" outputformat="yyyy-MM-dd" readonly="false"
+                                                showdateformatasplaceholder="true" required="true"></wm-form-field>
+                                        </wm-gridcolumn>
+                                    </wm-gridrow>
+                                    <wm-gridrow name="gridrow4">
+                                        <wm-gridcolumn columnwidth="6" name="gridcolumn7">
+                                            <wm-form-field name="maturityAmount" displayname="Maturity Amount"
+                                                show="true" placeholder="Enter text" type="string" key="maturityAmount"
+                                                widget="text" inputtype="text" readonly="false" autofocus="false"
+                                                required="true"></wm-form-field>
+                                        </wm-gridcolumn>
+                                    </wm-gridrow>
+                                </wm-layoutgrid>
+                            </wm-form>
+                        </wm-container>
+                    </wm-wizardstep>
+                    <wm-wizardstep name="wizardstep2" iconclass="" title="Customer Details">
+                        <wm-container direction="row" alignment="middle-center" gap="4" width="fill" name="container8"
+                            class="app-container-default" variant="default" padding="unset 200px" height="fill">
+                            <wm-form errormessage="" captionposition="top" title="Customer Details"
+                                enctype="application/x-www-form-urlencoded" method="post"
+                                dataset="bind:Variables.stvCustomerDetails.dataSet" captionalign="left"
+                                name="stvCustomerDetailsForm1">
+                                <wm-layoutgrid columns="2" name="layoutgrid2">
+                                    <wm-gridrow name="gridrow5">
+                                        <wm-gridcolumn columnwidth="6" name="gridcolumn8">
+                                            <wm-form-field name="accountNumber" displayname="Account Number" show="true"
+                                                placeholder="Enter text" type="string" key="accountNumber" widget="text"
+                                                inputtype="text" readonly="true"
+                                                defaultvalue="bind:Widgets.stvAccountDetailsForm1.dataoutput.accountNumber.dataValue"
+                                                required="true"></wm-form-field>
+                                        </wm-gridcolumn>
+                                        <wm-gridcolumn columnwidth="6" name="gridcolumn9">
+                                            <wm-form-field name="type" displayname="Type" show="true" placeholder=""
+                                                type="string" key="type" widget="select" readonly="false"
+                                                dataset="Single,Joinet" defaultvalue="Single" required="true">
+                                            </wm-form-field>
+                                        </wm-gridcolumn>
+                                    </wm-gridrow>
+                                    <wm-gridrow name="gridrow6">
+                                        <wm-gridcolumn columnwidth="6" name="gridcolumn10">
+                                            <wm-form-field name="firstName" displayname="First Name" show="true"
+                                                placeholder="Enter text" type="string" key="firstName" widget="text"
+                                                inputtype="text" readonly="false" defaultvalue="Alex" required="true">
+                                            </wm-form-field>
+                                        </wm-gridcolumn>
+                                        <wm-gridcolumn columnwidth="6" name="gridcolumn11">
+                                            <wm-form-field name="lastName" displayname="Last Name" show="true"
+                                                placeholder="Enter text" type="string" key="lastName" widget="text"
+                                                inputtype="text" readonly="false" defaultvalue="Turner" required="true">
+                                            </wm-form-field>
+                                        </wm-gridcolumn>
+                                    </wm-gridrow>
+                                    <wm-gridrow name="gridrow7">
+                                        <wm-gridcolumn columnwidth="6" name="gridcolumn12">
+                                            <wm-form-field name="activatedFrom" displayname="Activated From" show="true"
+                                                placeholder="Select date" type="string" key="activatedFrom"
+                                                widget="date" datepattern="MMM d, y" outputformat="yyyy-MM-dd"
+                                                readonly="false" defaultvalue="CURRENT_DATE" required="true">
+                                            </wm-form-field>
+                                        </wm-gridcolumn>
+                                        <wm-gridcolumn columnwidth="6" name="gridcolumn13">
+                                            <wm-form-field name="activateTo" displayname="Activate To" show="true"
+                                                placeholder="Select date" type="string" key="activateTo" widget="date"
+                                                datepattern="MMM d, y" outputformat="yyyy-MM-dd" readonly="false"
+                                                showdateformatasplaceholder="true" required="true"></wm-form-field>
+                                        </wm-gridcolumn>
+                                    </wm-gridrow>
+                                    <wm-gridrow name="gridrow8">
+                                        <wm-gridcolumn columnwidth="6" name="gridcolumn14">
+                                            <wm-form-field name="CustomerId" displayname="Customer Id" show="true"
+                                                placeholder="Enter text" type="string" key="CustomerId" widget="text"
+                                                inputtype="text" readonly="true" defaultvalue="ID-5224" required="true">
+                                            </wm-form-field>
+                                        </wm-gridcolumn>
+                                        <wm-gridcolumn columnwidth="6" name="gridcolumn15">
+                                            <wm-form-field name="Branch" displayname="Branch" show="true" placeholder=""
+                                                type="string" key="Branch" widget="select" readonly="false"
+                                                dataset="bind:Variables.stvBranchesList.dataSet[$i].dataValue"
+                                                defaultvalue="Wellington CBD Branch" required="true"></wm-form-field>
+                                        </wm-gridcolumn>
+                                    </wm-gridrow>
+                                    <wm-gridrow name="gridrow9">
+                                        <wm-gridcolumn columnwidth="6" name="gridcolumn16">
+                                            <wm-form-field name="Manager" displayname="Manager" show="true"
+                                                placeholder="" type="string" key="Manager" widget="select"
+                                                readonly="false"
+                                                dataset="bind:Variables.stvManagerList.dataSet[$i].dataValue"
+                                                defaultvalue="Diana White MG-1227" required="true"></wm-form-field>
+                                        </wm-gridcolumn>
+                                    </wm-gridrow>
+                                </wm-layoutgrid>
+                            </wm-form>
+                        </wm-container>
+                    </wm-wizardstep>
+                    <wm-wizardstep name="wizardstep3" iconclass="" title="Review &amp; Submit">
+                        <wm-container direction="column" alignment="middle-center" gap="4" width="fill"
+                            name="container9" wrap="false" padding="unset 200px" height="fill">
+                            <wm-form errormessage="" captionposition="top" title="Account Details"
+                                enctype="application/x-www-form-urlencoded" method="post"
+                                dataset="bind:Variables.stvAccountDetails.dataSet" captionalign="left"
+                                name="stvAccountDetailsForm2">
+                                <wm-layoutgrid columns="2" name="layoutgrid3">
+                                    <wm-gridrow name="gridrow10">
+                                        <wm-gridcolumn columnwidth="6" name="gridcolumn17">
+                                            <wm-form-field name="accountNumber" displayname="Account Number" show="true"
+                                                placeholder="Enter text" type="string" key="accountNumber" widget="text"
+                                                inputtype="text" readonly="true"
+                                                defaultvalue="bind:Widgets.stvAccountDetailsForm1.dataoutput.accountNumber.dataValue">
+                                            </wm-form-field>
+                                        </wm-gridcolumn>
+                                        <wm-gridcolumn columnwidth="6" name="gridcolumn18">
+                                            <wm-form-field name="status" displayname="Status" show="true"
+                                                placeholder="Enter text" type="string" key="status" widget="text"
+                                                inputtype="text" readonly="true"
+                                                defaultvalue="bind:Widgets.stvAccountDetailsForm1.dataoutput.status">
+                                            </wm-form-field>
+                                        </wm-gridcolumn>
+                                    </wm-gridrow>
+                                    <wm-gridrow name="gridrow11">
+                                        <wm-gridcolumn columnwidth="6" name="gridcolumn19">
+                                            <wm-form-field name="termDeposit" displayname="Term Deposit" show="true"
+                                                placeholder="Enter text" type="string" key="termDeposit" widget="text"
+                                                inputtype="text" readonly="true"
+                                                defaultvalue="bind:Widgets.stvAccountDetailsForm1.dataoutput.termDeposit">
+                                            </wm-form-field>
+                                        </wm-gridcolumn>
+                                        <wm-gridcolumn columnwidth="6" name="gridcolumn20">
+                                            <wm-form-field name="rateOfInterest" displayname="Rate Of Interest"
+                                                show="true" placeholder="Enter text" type="string" key="rateOfInterest"
+                                                widget="text" inputtype="text" readonly="true"
+                                                defaultvalue="bind:Widgets.stvAccountDetailsForm1.dataoutput.rateOfInterest">
+                                            </wm-form-field>
+                                        </wm-gridcolumn>
+                                    </wm-gridrow>
+                                    <wm-gridrow name="gridrow12">
+                                        <wm-gridcolumn columnwidth="6" name="gridcolumn21">
+                                            <wm-form-field name="depositedAt" displayname="Deposited At" show="true"
+                                                placeholder="Enter text" type="string" key="depositedAt" widget="text"
+                                                inputtype="text" readonly="true"
+                                                defaultvalue="bind:Widgets.stvAccountDetailsForm1.dataoutput.depositedAt">
+                                            </wm-form-field>
+                                        </wm-gridcolumn>
+                                        <wm-gridcolumn columnwidth="6" name="gridcolumn22">
+                                            <wm-form-field name="maturedAt" displayname="Matured At" show="true"
+                                                placeholder="Enter text" type="string" key="maturedAt" widget="text"
+                                                inputtype="text" readonly="true"
+                                                defaultvalue="bind:Widgets.stvAccountDetailsForm1.dataoutput.maturedAt">
+                                            </wm-form-field>
+                                        </wm-gridcolumn>
+                                    </wm-gridrow>
+                                    <wm-gridrow name="gridrow13">
+                                        <wm-gridcolumn columnwidth="6" name="gridcolumn23">
+                                            <wm-form-field name="maturityAmount" displayname="Maturity Amount"
+                                                show="true" placeholder="Enter text" type="string" key="maturityAmount"
+                                                widget="text" inputtype="text" readonly="true"
+                                                defaultvalue="bind:Widgets.stvAccountDetailsForm1.dataoutput.maturityAmount">
+                                            </wm-form-field>
+                                        </wm-gridcolumn>
+                                    </wm-gridrow>
+                                </wm-layoutgrid>
+                            </wm-form>
+                            <wm-form errormessage="" captionposition="top" title="Customer Details"
+                                enctype="application/x-www-form-urlencoded" method="post"
+                                dataset="bind:Variables.stvCustomerDetails.dataSet" captionalign="left"
+                                name="stvCustomerDetailsForm2">
+                                <wm-layoutgrid columns="2" name="layoutgrid4">
+                                    <wm-gridrow name="gridrow14">
+                                        <wm-gridcolumn columnwidth="6" name="gridcolumn24">
+                                            <wm-form-field name="accountNumber" displayname="Account Number" show="true"
+                                                placeholder="Enter text" type="string" key="accountNumber" widget="text"
+                                                inputtype="text" readonly="true" autofocus="false"
+                                                defaultvalue="bind:Widgets.stvAccountDetailsForm2.dataoutput.accountNumber">
+                                            </wm-form-field>
+                                        </wm-gridcolumn>
+                                        <wm-gridcolumn columnwidth="6" name="gridcolumn25">
+                                            <wm-form-field name="type" displayname="Type" show="true"
+                                                placeholder="Enter text" type="string" key="type" widget="text"
+                                                inputtype="text" readonly="true"
+                                                defaultvalue="bind:Widgets.stvCustomerDetailsForm1.dataoutput.type">
+                                            </wm-form-field>
+                                        </wm-gridcolumn>
+                                    </wm-gridrow>
+                                    <wm-gridrow name="gridrow15">
+                                        <wm-gridcolumn columnwidth="6" name="gridcolumn26">
+                                            <wm-form-field name="firstName" displayname="First Name" show="true"
+                                                placeholder="Enter text" type="string" key="firstName" widget="text"
+                                                inputtype="text" readonly="true"
+                                                defaultvalue="bind:Widgets.stvCustomerDetailsForm1.dataoutput.firstName">
+                                            </wm-form-field>
+                                        </wm-gridcolumn>
+                                        <wm-gridcolumn columnwidth="6" name="gridcolumn27">
+                                            <wm-form-field name="lastName" displayname="Last Name" show="true"
+                                                placeholder="Enter text" type="string" key="lastName" widget="text"
+                                                inputtype="text" readonly="true"
+                                                defaultvalue="bind:Widgets.stvCustomerDetailsForm1.dataoutput.lastName">
+                                            </wm-form-field>
+                                        </wm-gridcolumn>
+                                    </wm-gridrow>
+                                    <wm-gridrow name="gridrow16">
+                                        <wm-gridcolumn columnwidth="6" name="gridcolumn28">
+                                            <wm-form-field name="activatedFrom" displayname="Activated From" show="true"
+                                                placeholder="Enter text" type="string" key="activatedFrom" widget="text"
+                                                inputtype="text" readonly="true"
+                                                defaultvalue="bind:Widgets.stvCustomerDetailsForm1.dataoutput.activatedFrom">
+                                            </wm-form-field>
+                                        </wm-gridcolumn>
+                                        <wm-gridcolumn columnwidth="6" name="gridcolumn29">
+                                            <wm-form-field name="activateTo" displayname="Activate To" show="true"
+                                                placeholder="Enter text" type="string" key="activateTo" widget="text"
+                                                inputtype="text" readonly="true"
+                                                defaultvalue="bind:Widgets.stvCustomerDetailsForm1.dataoutput.activateTo">
+                                            </wm-form-field>
+                                        </wm-gridcolumn>
+                                    </wm-gridrow>
+                                    <wm-gridrow name="gridrow17">
+                                        <wm-gridcolumn columnwidth="6" name="gridcolumn30">
+                                            <wm-form-field name="CustomerId" displayname="Customer Id" show="true"
+                                                placeholder="Enter text" type="string" key="CustomerId" widget="text"
+                                                inputtype="text" readonly="true"
+                                                defaultvalue="bind:Widgets.stvCustomerDetailsForm1.dataoutput.CustomerId">
+                                            </wm-form-field>
+                                        </wm-gridcolumn>
+                                        <wm-gridcolumn columnwidth="6" name="gridcolumn31">
+                                            <wm-form-field name="Branch" displayname="Branch" show="true"
+                                                placeholder="Enter text" type="string" key="Branch" widget="text"
+                                                inputtype="text" readonly="true"
+                                                defaultvalue="bind:Widgets.stvCustomerDetailsForm1.dataoutput.Branch">
+                                            </wm-form-field>
+                                        </wm-gridcolumn>
+                                    </wm-gridrow>
+                                    <wm-gridrow name="gridrow18">
+                                        <wm-gridcolumn columnwidth="6" name="gridcolumn32">
+                                            <wm-form-field name="Manager" displayname="Manager" show="true"
+                                                placeholder="Enter text" type="string" key="Manager" widget="text"
+                                                inputtype="text" readonly="true"
+                                                defaultvalue="bind:Widgets.stvCustomerDetailsForm1.dataoutput.Manager">
+                                            </wm-form-field>
+                                        </wm-gridcolumn>
+                                    </wm-gridrow>
+                                </wm-layoutgrid>
+                            </wm-form>
+                        </wm-container>
+                    </wm-wizardstep>
+                    <wm-wizardaction name="wizardaction1">
+                        <wm-anchor class="app-wizard-skip" caption="Skip »" show="bind:skippable()" on-click="skip()"
+                            name="anchor1"></wm-anchor>
+                        <wm-container class="app-wizard-actions-right app-container-default" name="container6"
+                            variant="default">
+                            <wm-button class="btn-btn-noborder" type="button" caption="bind:cancelbtnlabel()"
+                                show="bind:cancelable()" on-click="Actions.goToPage_customerDetails.invoke()"
+                                name="button1" variant="btn-noborder"></wm-button>
+                            <wm-button class="btn-filled btn-default" type="button" iconclass="wi wi-chevron-left"
+                                caption="bind:previousbtnlabel()" show="bind:hasPreviousStep()" on-click="previous()"
+                                disabled="bind:disablePrevious()" name="button2" variant="filled:default"></wm-button>
+                            <wm-button class="btn-filled btn-primary" type="button" iconclass="wi wi-chevron-right"
+                                iconposition="right" caption="bind:nextbtnlabel()" show="bind:hasNextStep()"
+                                on-click="next();button3Click($event, widget)" disabled="bind:disableNext()"
+                                name="button3" variant="filled:primary"></wm-button>
+                            <wm-button class="btn-btn-green" type="button" iconclass="wi wi-check"
+                                caption="bind:&quot;SUBMIT&quot;" show="bind:hasNoNextStep()"
+                                on-click="done();Actions.goToPage_customerDetails.invoke()"
+                                disabled="bind:disableDone()" name="button4" variant="btn-green"></wm-button>
+                        </wm-container>
+                    </wm-wizardaction>
+                </wm-wizard>
+            </wm-container>
+        </wm-page-content>
+    </wm-content>
+</wm-page>

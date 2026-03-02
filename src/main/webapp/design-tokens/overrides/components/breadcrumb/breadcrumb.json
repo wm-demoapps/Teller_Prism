@@ -1,0 +1,96 @@
+{
+  "breadcrumb" : {
+    "mapping" : {
+      "item" : {
+        "color" : {
+          "value" : "{color.on-surface.variant.@.value}"
+        },
+        "padding" : {
+          "value" : "{space.6.value}"
+        },
+        "icon" : {
+          "size" : {
+            "value" : "{icon.size.xs.value}"
+          }
+        },
+        "gap" : {
+          "value" : "{space.1.value}"
+        }
+      },
+      "gap" : {
+        "value" : "{space.0.value}"
+      }
+    },
+    "appearances" : {
+      "attribute-based" : {
+        "mapping" : {
+          "item" : {
+            "font-size" : {
+              "value" : "{body.medium.font-size.value}"
+            },
+            "font-family" : {
+              "value" : "{h2.font-family.value}"
+            },
+            "font-weight" : {
+              "value" : "{body.medium.font-weight.value}"
+            },
+            "letter-spacing" : {
+              "value" : "{body.medium.letter-spacing.value}"
+            },
+            "line-height" : {
+              "value" : "{body.medium.line-height.value}"
+            },
+            "text-transform" : {
+              "value" : "capitalize"
+            },
+            "separator" : {
+              "size" : {
+                "value" : "{icon.size.xs.value}"
+              },
+              "color" : {
+                "value" : "{color.on-surface.variant.@.value}"
+              }
+            },
+            "icon" : {
+              "size" : {
+                "value" : "13px"
+              },
+              "color" : {
+                "value" : "{color.info.@.value}"
+              }
+            },
+            "gap" : {
+              "value" : "{space.0.value}"
+            },
+            "padding" : {
+              "value" : "{space.2.value}"
+            }
+          },
+          "states" : {
+            "hover" : {
+              "item" : {
+                "color" : {
+                  "value" : "{color.on-surface.variant.@.value}"
+                }
+              }
+            },
+            "active" : {
+              "item" : {
+                "color" : {
+                  "value" : "{color.on-surface.variant.@.value}"
+                }
+              }
+            },
+            "on-active" : {
+              "item" : {
+                "color" : {
+                  "value" : "{color.on-surface.variant.@.value}"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

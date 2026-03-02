@@ -1,0 +1,123 @@
+{
+  "card" : {
+    "appearances" : {
+      "secondary" : {
+        "mapping" : {
+          "border" : {
+            "width" : {
+              "value" : "{border.width.0.value}"
+            },
+            "style" : {
+              "value" : "{border.style.base.value}"
+            },
+            "color" : {
+              "value" : "{color.outline.variant.value}"
+            },
+            "radius" : {
+              "value" : "{radius.md.value}"
+            }
+          },
+          "list" : {
+            "gap" : {
+              "value" : "{space.4.value}"
+            }
+          },
+          "background" : {
+            "value" : "{color.background.@.value}"
+          },
+          "shadow" : {
+            "value" : "none"
+          },
+          "state" : {
+            "layer" : {
+              "color" : {
+                "value" : "{color.on-surface.@.value}"
+              },
+              "opacity" : {
+                "value" : "0"
+              }
+            }
+          },
+          "body" : {
+            "padding" : {
+              "value" : "{space.4.value} {space.5.value}"
+            }
+          },
+          "footer" : {
+            "padding" : {
+              "value" : "{space.3.value}"
+            },
+            "border" : {
+              "width" : {
+                "value" : "{border.width.base.value}"
+              },
+              "style" : {
+                "value" : "{border.style.base.value}"
+              },
+              "color" : {
+                "value" : "{color.outline.variant.value}"
+              }
+            }
+          },
+          "states" : {
+            "hover" : {
+              "state" : {
+                "layer" : {
+                  "opacity" : {
+                    "value" : "0"
+                  }
+                }
+              },
+              "shadow" : {
+                "value" : "{elevation.shadow.1.value}"
+              }
+            },
+            "focus" : {
+              "state" : {
+                "layer" : {
+                  "opacity" : {
+                    "value" : "0"
+                  }
+                }
+              },
+              "shadow" : {
+                "value" : "none"
+              }
+            },
+            "active" : {
+              "state" : {
+                "layer" : {
+                  "opacity" : {
+                    "value" : "0"
+                  }
+                }
+              },
+              "shadow" : {
+                "value" : "none"
+              }
+            }
+          }
+        }
+      },
+      "default" : {
+        "mapping" : {
+          "background" : {
+            "value" : "{color.surface.@.value}"
+          },
+          "border" : {
+            "color" : {
+              "value" : "none"
+            }
+          }
+        }
+      }
+    },
+    "meta" : {
+      "appearances" : {
+        "secondary" : {
+          "source" : "user"
+        }
+      }
+    }
+  }
+}

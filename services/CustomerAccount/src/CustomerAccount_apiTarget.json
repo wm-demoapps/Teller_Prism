@@ -1,0 +1,271 @@
+{
+  "basePath" : "${rest.CustomerAccount.basepath}",
+  "paths" : {
+    "/customerAccount/details" : {
+      "post" : {
+        "x-WM-METHOD_NAME" : "CustomerAccount_CustomerAccountController_getDetails",
+        "x-WM-CRUD_OPERATION_ID" : "CustomerAccount.CustomerAccountController",
+        "x-WM-ACCESS_SPECIFIER" : "APP_ONLY",
+        "x-WM-OPERATION_TYPE" : "list",
+        "operationId" : "CustomerAccount_CustomerAccountController_getDetails",
+        "responses" : {
+          "200" : {
+            "schema" : {
+              "x-WM-IS_LIST" : true,
+              "type" : "array",
+              "items" : {
+                "x-WM-TYPE_ARGUMENTS" : [ ],
+                "$ref" : "#/definitions/CustomerAccountDTO"
+              }
+            },
+            "description" : "Success"
+          }
+        },
+        "parameters" : [ {
+          "schema" : {
+            "x-WM-TYPE_ARGUMENTS" : [ ],
+            "$ref" : "#/definitions/CustomerSearchDTO"
+          },
+          "x-WM-EDITABLE" : true,
+          "x-WM-UUID" : "635b9c4c-082c-404b-847d-031e104e6a00",
+          "in" : "body",
+          "name" : "CustomerSearchDTO",
+          "x-WM-FULLY_QUALIFIED_TYPE" : "com.wavemaker.tellerservices.customeraccount.model.CustomerSearchDTO",
+          "required" : true,
+          "x-WM-ORIGINAL-NAME" : "customerSearchDTO"
+        } ],
+        "tags" : [ "CustomerAccountController" ]
+      },
+      "x-WM-BASE_PATH" : "/customerAccount",
+      "x-WM-TAG" : "CustomerAccountController",
+      "x-WM-RELATIVE_PATH" : "/details",
+      "x-WM-COMPLETE_PATH" : "${rest.CustomerAccount.scheme}://${rest.CustomerAccount.host}${rest.CustomerAccount.basepath}/customerAccount/details"
+    }
+  },
+  "host" : "${rest.CustomerAccount.host}",
+  "schemes" : [ "${rest.CustomerAccount.scheme}" ],
+  "definitions" : {
+    "LocalDateTime" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "com.wavemaker.teller_aira_prism.CustomerAccount.LocalDateTime",
+      "x-WM-TAGS" : [ "CustomerAccountController" ],
+      "properties" : {
+        "date" : {
+          "x-WM-TYPE_ARGUMENTS" : [ ],
+          "$ref" : "#/definitions/LocalDate"
+        },
+        "time" : {
+          "x-WM-TYPE_ARGUMENTS" : [ ],
+          "$ref" : "#/definitions/LocalTime"
+        }
+      }
+    },
+    "LocalTime" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "com.wavemaker.teller_aira_prism.CustomerAccount.LocalTime",
+      "x-WM-TAGS" : [ "CustomerAccountController" ],
+      "properties" : {
+        "hour" : {
+          "format" : "byte",
+          "type" : "string"
+        },
+        "nano" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "minute" : {
+          "format" : "byte",
+          "type" : "string"
+        },
+        "second" : {
+          "format" : "byte",
+          "type" : "string"
+        }
+      }
+    },
+    "Address" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "com.wavemaker.teller_aira_prism.CustomerAccount.Address",
+      "x-WM-TAGS" : [ "CustomerAccountController" ],
+      "properties" : {
+        "createdAt" : {
+          "x-WM-TYPE_ARGUMENTS" : [ ],
+          "$ref" : "#/definitions/LocalDateTime"
+        },
+        "pin" : {
+          "type" : "string"
+        },
+        "address2" : {
+          "type" : "string"
+        },
+        "city" : {
+          "type" : "string"
+        },
+        "address1" : {
+          "type" : "string"
+        },
+        "id" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "state" : {
+          "type" : "string"
+        },
+        "updatedAt" : {
+          "x-WM-TYPE_ARGUMENTS" : [ ],
+          "$ref" : "#/definitions/LocalDateTime"
+        }
+      }
+    },
+    "CustomerAccountDTO" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "com.wavemaker.teller_aira_prism.CustomerAccount.CustomerAccountDTO",
+      "x-WM-TAGS" : [ "CustomerAccountController" ],
+      "properties" : {
+        "customerAddress" : {
+          "x-WM-TYPE_ARGUMENTS" : [ ],
+          "$ref" : "#/definitions/Address"
+        },
+        "lastName" : {
+          "type" : "string"
+        },
+        "accountBranchName" : {
+          "type" : "string"
+        },
+        "activateTo" : {
+          "type" : "string"
+        },
+        "residentStatus" : {
+          "type" : "string"
+        },
+        "idProof" : {
+          "type" : "string"
+        },
+        "managerBranchAddress" : {
+          "x-WM-TYPE_ARGUMENTS" : [ ],
+          "$ref" : "#/definitions/Address"
+        },
+        "accountType" : {
+          "type" : "string"
+        },
+        "currentBalance" : {
+          "format" : "double",
+          "type" : "number"
+        },
+        "timeZone" : {
+          "type" : "string"
+        },
+        "managerId" : {
+          "type" : "string"
+        },
+        "accountNumber" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "managerName" : {
+          "type" : "string"
+        },
+        "accountBranchCode" : {
+          "type" : "string"
+        },
+        "accountStatus" : {
+          "type" : "string"
+        },
+        "accountId" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "accountBranchAddress" : {
+          "x-WM-TYPE_ARGUMENTS" : [ ],
+          "$ref" : "#/definitions/Address"
+        },
+        "firstName" : {
+          "type" : "string"
+        },
+        "phone" : {
+          "type" : "string"
+        },
+        "noOfDepositAccounts" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "customerId" : {
+          "type" : "string"
+        },
+        "depositAccountStatus" : {
+          "additionalProperties" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "type" : "object"
+        },
+        "activatedFrom" : {
+          "type" : "string"
+        },
+        "email" : {
+          "type" : "string"
+        }
+      }
+    },
+    "CustomerSearchDTO" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "com.wavemaker.teller_aira_prism.CustomerAccount.CustomerSearchDTO",
+      "x-WM-TAGS" : [ "CustomerAccountController" ],
+      "properties" : {
+        "firstName" : {
+          "type" : "string"
+        },
+        "lastName" : {
+          "type" : "string"
+        },
+        "branchId" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "activateTo" : {
+          "type" : "string"
+        },
+        "type" : {
+          "type" : "string"
+        },
+        "activatedFrom" : {
+          "type" : "string"
+        },
+        "status" : {
+          "type" : "string"
+        }
+      }
+    },
+    "LocalDate" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "com.wavemaker.teller_aira_prism.CustomerAccount.LocalDate",
+      "x-WM-TAGS" : [ "CustomerAccountController" ],
+      "properties" : {
+        "month" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "year" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "day" : {
+          "format" : "int32",
+          "type" : "integer"
+        }
+      }
+    }
+  },
+  "swagger" : "2.0",
+  "info" : {
+    "x-WM-USE_PROXY_FOR_WEB" : true,
+    "x-WM-USE_PROXY_FOR_MOBILE" : true,
+    "description" : "Swagger API documentation for CustomerAccount",
+    "x-WM-SERVICE_ID" : "CustomerAccount",
+    "title" : "CustomerAccountService Swagger Documentation",
+    "version" : "2.0",
+    "x-WM-SERVICE_TYPE" : "OpenAPIService",
+    "x-WM-USE_WITH_CREDENTIALS" : false
+  },
+  "tags" : [ {
+    "x-WM-FULLY_QUALIFIED_NAME" : "com.wavemaker.teller_aira_prism.CustomerAccount.CustomerAccountController",
+    "name" : "CustomerAccountController",
+    "description" : "controller class for java service execution",
+    "x-WM-VERSION" : "",
+    "x-WM-CONTROLLER_NAME" : "CustomerAccount"
+  } ]
+}

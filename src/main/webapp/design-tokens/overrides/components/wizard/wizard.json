@@ -1,0 +1,42 @@
+{
+  "wizard" : {
+    "appearances" : {
+      "vertical" : {
+        "mapping" : {
+          "step" : {
+            "connector" : {
+              "style" : {
+                "value" : "{border.style.dashed.value}"
+              },
+              "width" : {
+                "value" : "1.5px"
+              }
+            },
+            "indicator" : {
+              "size" : {
+                "value" : "32px"
+              }
+            }
+          },
+          "heading" : {
+            "width" : {
+              "value" : "30%"
+            },
+            "background" : {
+              "value" : "{color.background.@.value}"
+            },
+            "padding" : {
+              "value" : "{space.8.value} {space.8.value} {space.0.value} {space.8.value}"
+            }
+          },
+          "padding" : {
+            "value" : "{space.0.value}"
+          }
+        }
+      }
+    },
+    "meta" : {
+      "appearances" : { }
+    }
+  }
+}

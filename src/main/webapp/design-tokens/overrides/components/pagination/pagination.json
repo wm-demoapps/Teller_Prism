@@ -1,0 +1,43 @@
+{
+  "pagination" : {
+    "appearances" : {
+      "basic" : {
+        "mapping" : {
+          "states" : {
+            "active" : {
+              "page-link" : {
+                "opacity" : {
+                  "value" : "1"
+                },
+                "color" : {
+                  "value" : "{color.surface.@.value}"
+                }
+              }
+            },
+            "hover" : {
+              "page-link" : {
+                "background" : {
+                  "value" : "{color.primary.@.value}"
+                },
+                "color" : {
+                  "value" : "{color.surface.@.value}"
+                },
+                "opacity" : {
+                  "value" : "1"
+                }
+              }
+            }
+          },
+          "page-link" : {
+            "background" : {
+              "value" : "{color.background.@.value}"
+            },
+            "radius" : {
+              "value" : "{radius.sm.value}"
+            }
+          }
+        }
+      }
+    }
+  }
+}
